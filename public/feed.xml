@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-28T21:08:41.167Z</updated>
+  <updated>2026-11-28T22:08:42.447Z</updated>
   <entry>
-    <title>llama.cpp b12839 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12839"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12839</id>
-    <updated>2026-11-28T20:33:31.000Z</updated>
+    <title>llama.cpp b12842 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12842"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12842</id>
+    <updated>2026-11-28T22:02:57.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>HIP: implement a ddp path for sum reduction operator ( #32215 ) HIP: implement a ddp path for sum reduction operator Support wdiths 4,8,16 Might as well support width 2 also Fix width 8 case hip: change from ddp move to dpp update hip: static assert hip: change width == 32 to ds_swizzle hip: when lane0 only is used, ha — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>unicode : speed up tokenization ( #33164 ) unicode : speed up tokenization unicode : remove always-true asserts, pass byte_encode explicitly in test unicode : remove always-true asserts, pass byte_encode explicitly in test Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73543 — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
@@ -40,7 +40,7 @@
     <updated>2026-11-28T11:57:04.000Z</updated>
     <author><name>HN: LLM (100+ points)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 220 # Comments: 61 — Also covered by: Lemmy c/localllama</summary>
+    <summary>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 235 # Comments: 69 — Also covered by: Lemmy c/localllama</summary>
   </entry>
   <entry>
     <title>New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</title>
@@ -151,6 +151,15 @@
     <summary>BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major quantum programming frameworks and will be released as open-source software, representing a significant advancement in </summary>
   </entry>
   <entry>
+    <title>b12843: Honor --chunks when using llama-perplexity with --kl-divergence (#32257)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12843"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12843</id>
+    <updated>2026-11-28T22:03:31.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="GITHUB REPOS"/>
+    <summary>Honour --chunks when using --kl-divergence Fix formatting</summary>
+  </entry>
+  <entry>
     <title>Google Deepmind's &quot;Humanity's First Exam&quot; shows top AI models still fail simple everyday tasks under repeated runs</title>
     <link href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs"/>
     <id>https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs</id>
@@ -169,13 +178,13 @@
     <summary>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</summary>
   </entry>
   <entry>
-    <title>Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)</title>
-    <link href="https://www.techmeme.com/261128/p9"/>
-    <id>https://www.techmeme.com/261128/p9</id>
-    <updated>2026-11-28T19:30:01.000Z</updated>
+    <title>Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)</title>
+    <link href="https://www.techmeme.com/261128/p10"/>
+    <id>https://www.techmeme.com/261128/p10</id>
+    <updated>2026-11-28T21:20:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.</summary>
+    <summary>Washington Post : Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program — In the early days of the Iran war, Musk was furious to learn of violations of his satellite internet service both by Tehran and the Pentagon</summary>
   </entry>
   <entry>
     <title>b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)</title>
@@ -193,7 +202,16 @@
     <updated>2026-11-28T12:57:32.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by e0qdk to localllama 39 points | 7 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
+    <summary>submitted by e0qdk to localllama 40 points | 7 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
+  </entry>
+  <entry>
+    <title>Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)</title>
+    <link href="https://www.techmeme.com/261128/p9"/>
+    <id>https://www.techmeme.com/261128/p9</id>
+    <updated>2026-11-28T19:30:01.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.</summary>
   </entry>
   <entry>
     <title>Busiest Weekend For Holiday Shopping</title>
@@ -205,13 +223,13 @@
     <summary>The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence Schrad, The Metropolitan Museum of Art Direc</summary>
   </entry>
   <entry>
-    <title>Travel Demand Holds Despite Higher Prices</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video</id>
-    <updated>2026-11-28T14:08:59.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term</id>
+    <updated>2026-11-28T20:38:25.000Z</updated>
+    <author><name>GN: AI x SEC/FINRA</name></author>
     <category term="AI FINANCE"/>
-    <summary>Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Katie Mastro tell hosts</summary>
+    <summary>Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term Bloomberg</summary>
   </entry>
   <entry>
     <title>Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano</title>
@@ -250,29 +268,12 @@
     <summary>Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom — Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge in air travel and military spending</summary>
   </entry>
   <entry>
-    <title>the logit lens zoo</title>
-    <link href="https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo"/>
-    <id>https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo</id>
-    <updated>2026-11-28T19:31:04.000Z</updated>
+    <title>Is Claude Really a Saboteur?</title>
+    <link href="https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur"/>
+    <id>https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur</id>
+    <updated>2026-11-28T21:56:35.000Z</updated>
     <author><name>LessWrong</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>In this post I try to explain a whole host of logit lens variants. If you have a specific lens you'd like to understand, this post's best read in order according to the graph of contents. Otherwise, you can read this top-to-bottom; I've arranged the sections such that a lens' prerequisites precede it. You may or may no</summary>
-  </entry>
-  <entry>
-    <title>Some unorthodox flexitarian tips that I cannot recommend to anyone</title>
-    <link href="https://www.lesswrong.com/posts/MvLeLDawXGwkeSafK/some-unorthodox-flexitarian-tips-that-i-cannot-recommend-to"/>
-    <id>https://www.lesswrong.com/posts/MvLeLDawXGwkeSafK/some-unorthodox-flexitarian-tips-that-i-cannot-recommend-to</id>
-    <updated>2026-11-28T16:51:38.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>If you worry about animal suffering, you know that factory-farmed meat and animal products are truly horrific . The simple, intuitive response is to become vegan to reduce your personal contributions to the cosmic horror. Unfortunately, that sounds hard, and you need something sustainable. Maybe it's even bad for your </summary>
-  </entry>
-  <entry>
-    <title>Conducting The First Live Enterprise Comparison Between Agents and Human Professionals</title>
-    <link href="https://www.grayswan.ai/blog/conducting-the-first-live-enterprise-comparison-between-agents-and-human-professionals"/>
-    <id>https://www.grayswan.ai/blog/conducting-the-first-live-enterprise-comparison-between-agents-and-human-professionals</id>
-    <updated>2026-11-28T21:08:18.543Z</updated>
-    <author><name>Gray Swan</name></author>
-    <category term="AI SECURITY"/>
+    <summary>Over the last 24 hours, allegations that Anthropic models sabotage or sandbag on AI R&amp;D have run rampant on twitter. I think there is a lot of hysteria, but also some legitimate concerns specifically for Fable 5.2. Separating capabilities from alignment I think it’s important to separate a lack of capabilities from a l</summary>
   </entry>
 </feed>
