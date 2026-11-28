@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-28T22:08:42.447Z</updated>
+  <updated>2026-11-28T23:08:35.923Z</updated>
   <entry>
-    <title>llama.cpp b12842 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12842"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12842</id>
-    <updated>2026-11-28T22:02:57.000Z</updated>
+    <title>llama.cpp b12843 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12843"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12843</id>
+    <updated>2026-11-28T22:35:15.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>unicode : speed up tokenization ( #33164 ) unicode : speed up tokenization unicode : remove always-true asserts, pass byte_encode explicitly in test unicode : remove always-true asserts, pass byte_encode explicitly in test Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73543 — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>Honor --chunks when using llama-perplexity with --kl-divergence ( #32257 ) Honour --chunks when using --kl-divergence Fix formatting Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73549744 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) D — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
@@ -34,13 +34,31 @@
     <summary>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</summary>
   </entry>
   <entry>
+    <title>OpenAI Somewhat Embeds Good Evaluators</title>
+    <link href="https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"/>
+    <id>https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators</id>
+    <updated>2026-11-28T15:50:58.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This is one of those situations where we must both — Also covered by: Don't Worry About the Vase (Zvi)</summary>
+  </entry>
+  <entry>
     <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
     <link href="https://malspark.com/blog/malicious-gguf-models-hugging-face"/>
     <id>https://malspark.com/blog/malicious-gguf-models-hugging-face</id>
     <updated>2026-11-28T11:57:04.000Z</updated>
     <author><name>HN: LLM (100+ points)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 235 # Comments: 69 — Also covered by: Lemmy c/localllama</summary>
+    <summary>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 239 # Comments: 73 — Also covered by: Lemmy c/localllama</summary>
+  </entry>
+  <entry>
+    <title>ollama v0.40.20 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</id>
+    <updated>2026-11-28T23:06:39.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>What's Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0</summary>
   </entry>
   <entry>
     <title>New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</title>
@@ -48,7 +66,7 @@
     <id>https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check</id>
     <updated>2026-11-28T18:46:09.000Z</updated>
     <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
+    <category term="AGENTS &amp; TOOLS"/>
     <summary>The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated</summary>
   </entry>
   <entry>
@@ -97,15 +115,6 @@
     <summary>To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone</summary>
   </entry>
   <entry>
-    <title>OpenAI Somewhat Embeds Good Evaluators</title>
-    <link href="https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"/>
-    <id>https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators</id>
-    <updated>2026-11-28T15:50:58.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This is one of those situations where we must both</summary>
-  </entry>
-  <entry>
     <title>College Board confirms data breach after unauthorized password changes</title>
     <link href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes"/>
     <id>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes</id>
@@ -151,24 +160,6 @@
     <summary>BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major quantum programming frameworks and will be released as open-source software, representing a significant advancement in </summary>
   </entry>
   <entry>
-    <title>b12843: Honor --chunks when using llama-perplexity with --kl-divergence (#32257)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12843"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12843</id>
-    <updated>2026-11-28T22:03:31.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="GITHUB REPOS"/>
-    <summary>Honour --chunks when using --kl-divergence Fix formatting</summary>
-  </entry>
-  <entry>
-    <title>Google Deepmind's &quot;Humanity's First Exam&quot; shows top AI models still fail simple everyday tasks under repeated runs</title>
-    <link href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs"/>
-    <id>https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs</id>
-    <updated>2026-11-28T11:12:30.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Google Deepmind tests the reliability of 18 AI models with &quot;Humanity's First Exam.&quot; Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't</summary>
-  </entry>
-  <entry>
     <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
     <link href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"/>
     <id>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</id>
@@ -202,7 +193,7 @@
     <updated>2026-11-28T12:57:32.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by e0qdk to localllama 40 points | 7 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
+    <summary>submitted by e0qdk to localllama 42 points | 8 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
   </entry>
   <entry>
     <title>Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)</title>
@@ -214,31 +205,30 @@
     <summary>The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.</summary>
   </entry>
   <entry>
-    <title>Busiest Weekend For Holiday Shopping</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video</id>
-    <updated>2026-11-28T16:16:58.000Z</updated>
+    <title>Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group</id>
+    <updated>2026-11-28T21:37:26.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence Schrad, The Metropolitan Museum of Art Direc</summary>
+    <summary>Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.</summary>
   </entry>
   <entry>
-    <title>Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term</id>
-    <updated>2026-11-28T20:38:25.000Z</updated>
+    <title>Trump says SEC chairman will soon make ‘Super Intelligence’ vocabulary mandatory</title>
+    <link href="https://www.washingtonexaminer.com/policy/technology/4816982/trump-sec-chairman-super-intelligence-vocabulary-mandatory"/>
+    <id>https://www.washingtonexaminer.com/policy/technology/4816982/trump-sec-chairman-super-intelligence-vocabulary-mandatory</id>
+    <updated>2026-11-28T22:53:15.000Z</updated>
     <author><name>GN: AI x SEC/FINRA</name></author>
     <category term="AI FINANCE"/>
-    <summary>Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term Bloomberg</summary>
+    <summary>Trump says SEC chairman will soon make ‘Super Intelligence’ vocabulary mandatory Washington Examiner — Also covered by: GN: AI x SEC/FINRA</summary>
   </entry>
   <entry>
-    <title>Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano</title>
-    <link href="https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano"/>
-    <id>https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano</id>
-    <updated>2026-11-26T22:06:40.000Z</updated>
-    <author><name>MarkTechPost</name></author>
+    <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+    <link href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"/>
+    <id>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</id>
+    <updated>2026-11-26T11:37:17.000Z</updated>
+    <author><name>Hugging Face Blog</name></author>
     <category term="RESEARCH"/>
-    <summary>Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .</summary>
   </entry>
   <entry>
     <title>Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028</title>
@@ -275,5 +265,14 @@
     <author><name>LessWrong</name></author>
     <category term="SAFETY &amp; POLICY"/>
     <summary>Over the last 24 hours, allegations that Anthropic models sabotage or sandbag on AI R&amp;D have run rampant on twitter. I think there is a lot of hysteria, but also some legitimate concerns specifically for Fable 5.2. Separating capabilities from alignment I think it’s important to separate a lack of capabilities from a l</summary>
+  </entry>
+  <entry>
+    <title>the logit lens zoo</title>
+    <link href="https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo"/>
+    <id>https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo</id>
+    <updated>2026-11-28T19:31:04.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>In this post I try to explain a whole host of logit lens variants. If you have a specific lens you'd like to understand, this post's best read in order according to the graph of contents. Otherwise, you can read this top-to-bottom; I've arranged the sections such that a lens' prerequisites precede it. You may or may no</summary>
   </entry>
 </feed>
