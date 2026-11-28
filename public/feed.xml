@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-28T20:08:40.677Z</updated>
+  <updated>2026-11-28T20:36:28.996Z</updated>
   <entry>
-    <title>llama.cpp b12835 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12835"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12835</id>
-    <updated>2026-11-28T17:11:24.000Z</updated>
+    <title>llama.cpp b12839 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12839"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12839</id>
+    <updated>2026-11-28T20:33:31.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>TP: can assign data to single device ( #32983 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73491336 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU)  — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>HIP: implement a ddp path for sum reduction operator ( #32215 ) HIP: implement a ddp path for sum reduction operator Support wdiths 4,8,16 Might as well support width 2 also Fix width 8 case hip: change from ddp move to dpp update hip: static assert hip: change width == 32 to ds_swizzle hip: when lane0 only is used, ha — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
@@ -25,6 +25,15 @@
     <summary>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</summary>
   </entry>
   <entry>
+    <title>OpenAI Somewhat Embeds Good Evaluators</title>
+    <link href="https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"/>
+    <id>https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators</id>
+    <updated>2026-11-28T15:50:58.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This is one of those situations where we must both — Also covered by: Don't Worry About the Vase (Zvi)</summary>
+  </entry>
+  <entry>
     <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
     <link href="https://malspark.com/blog/malicious-gguf-models-hugging-face"/>
     <id>https://malspark.com/blog/malicious-gguf-models-hugging-face</id>
@@ -32,15 +41,6 @@
     <author><name>HN: LLM (100+ points)</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 198 # Comments: 58 — Also covered by: Lemmy c/localllama</summary>
-  </entry>
-  <entry>
-    <title>OpenAI and Cisco introduce Shirudo</title>
-    <link href="https://openai.com/index/introducing-shirudo"/>
-    <id>https://openai.com/index/introducing-shirudo</id>
-    <updated>2026-11-23T21:20:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.</summary>
   </entry>
   <entry>
     <title>New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</title>
@@ -106,15 +106,6 @@
     <summary>To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone</summary>
   </entry>
   <entry>
-    <title>OpenAI Somewhat Embeds Good Evaluators</title>
-    <link href="https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators"/>
-    <id>https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators</id>
-    <updated>2026-11-28T15:50:58.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This is one of those situations where we must both</summary>
-  </entry>
-  <entry>
     <title>College Board confirms data breach after unauthorized password changes</title>
     <link href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes"/>
     <id>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes</id>
@@ -160,6 +151,15 @@
     <summary>Google Deepmind tests the reliability of 18 AI models with &quot;Humanity's First Exam.&quot; Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't</summary>
   </entry>
   <entry>
+    <title>Donald Knuth suspends error bounties due to an influx of AI-generated reports</title>
+    <link href="https://cs.stanford.edu/~knuth/moratorium.html"/>
+    <id>https://cs.stanford.edu/~knuth/moratorium.html</id>
+    <updated>2026-11-28T17:53:02.000Z</updated>
+    <author><name>HN: AI (150+ points)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 324 # Comments: 67</summary>
+  </entry>
+  <entry>
     <title>Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)</title>
     <link href="https://www.techmeme.com/261128/p9"/>
     <id>https://www.techmeme.com/261128/p9</id>
@@ -167,15 +167,6 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.</summary>
-  </entry>
-  <entry>
-    <title>With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth</title>
-    <link href="https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth"/>
-    <id>https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth</id>
-    <updated>2026-11-28T19:21:07.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>At San Francisco-based KB Financial Advisors, Landon Loveall has lately heard a recurring sentiment among the Anthropic employees who are considering becoming clients of his wealth management firm. While many of them profess “extreme confidence” in Anthropic, they also express a concerted interest in quickly turning th</summary>
   </entry>
   <entry>
     <title>b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)</title>
@@ -193,7 +184,7 @@
     <updated>2026-11-28T12:57:32.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by e0qdk to localllama 36 points | 7 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
+    <summary>submitted by e0qdk to localllama 39 points | 7 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
   </entry>
   <entry>
     <title>Busiest Weekend For Holiday Shopping</title>
@@ -275,5 +266,13 @@
     <author><name>LessWrong</name></author>
     <category term="SAFETY &amp; POLICY"/>
     <summary>If you worry about animal suffering, you know that factory-farmed meat and animal products are truly horrific . The simple, intuitive response is to become vegan to reduce your personal contributions to the cosmic horror. Unfortunately, that sounds hard, and you need something sustainable. Maybe it's even bad for your </summary>
+  </entry>
+  <entry>
+    <title>Conducting The First Live Enterprise Comparison Between Agents and Human Professionals</title>
+    <link href="https://www.grayswan.ai/blog/conducting-the-first-live-enterprise-comparison-between-agents-and-human-professionals"/>
+    <id>https://www.grayswan.ai/blog/conducting-the-first-live-enterprise-comparison-between-agents-and-human-professionals</id>
+    <updated>2026-11-28T20:36:14.560Z</updated>
+    <author><name>Gray Swan</name></author>
+    <category term="AI SECURITY"/>
   </entry>
 </feed>
