@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-30T19:12:48.422Z</updated>
+  <updated>2026-11-30T20:08:42.304Z</updated>
   <entry>
-    <title>llama.cpp b12867 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12867"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12867</id>
-    <updated>2026-11-30T18:56:10.000Z</updated>
+    <title>llama.cpp b12868 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12868"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12868</id>
+    <updated>2026-11-30T19:42:38.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>jinja : fix negative string indexing ( #33370 ) jinja : fix negative string indexing jinja : avoid redundant casts in negative index path Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/74233973 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl — Also covered by: ggml-org/whisper.cpp</summary>
+    <category term="MODEL RELEASES"/>
+    <summary>vulkan: improve CONV_2D/3D performance ( #32629 ) tests: add conv2d/conv3d cases from diffusion models I asked Claude to add more representative perf tests, to optimize against Assisted-by: Claude Opus 5.5 vulkan: Avoid private variables in coopmat2 callbacks There's a compiler bug where these can spill to local memory — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
@@ -43,13 +43,22 @@
     <summary>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</summary>
   </entry>
   <entry>
-    <title>b12868: vulkan: improve CONV_2D/3D performance (#32629)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12868"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12868</id>
-    <updated>2026-11-30T14:00:25.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>People must remain in control of the future</title>
+    <link href="https://openai.com/index/people-must-remain-in-control-of-the-future"/>
+    <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>tests: add conv2d/conv3d cases from diffusion models I asked Claude to add more representative perf tests, to optimize against Assisted-by: Claude Opus 5.5 vulkan: Avoid private variables in coopmat2 callbacks There's a compiler bug where these can spill to local memory, making the coopmat2 shader slower than coopmat1.</summary>
+    <summary>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
+  </entry>
+  <entry>
+    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</title>
+    <link href="https://sh.itjust.works/post/70613141"/>
+    <id>https://sh.itjust.works/post/70613141</id>
+    <updated>2026-11-28T14:58:10.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by JamonBear to localllama 118 points | 14 comments https://malspark.com/blog/malicious-gguf-models-hugging-face/ — Also covered by: HN: LLM (100+ points)</summary>
   </entry>
   <entry>
     <title>George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI &quot;that's clearly smarter than me&quot; in a year or two (George Hotz/the singularity is nearer)</title>
@@ -61,22 +70,22 @@
     <summary>George Hotz / the singularity is nearer : George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI “that's clearly smarter than me” in a year or two — Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense …</summary>
   </entry>
   <entry>
-    <title>DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning</title>
-    <link href="https://www.infoq.com/news/2026/11/doordash-decoupled-search"/>
-    <id>https://www.infoq.com/news/2026/11/doordash-decoupled-search</id>
-    <updated>2026-11-30T14:55:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
+    <title>SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August</title>
+    <link href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august"/>
+    <id>https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august</id>
+    <updated>2026-11-30T20:00:35.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by mo</summary>
+    <summary>SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in </summary>
   </entry>
   <entry>
-    <title>American Dream Bondholders to Get 37% of Interest Due to Them</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall</id>
-    <updated>2026-11-30T18:39:39.000Z</updated>
+    <title>Manufacturing Association Head Urges Permitting Bill Passage</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-11-30/manufacturing-group-head-urges-permitting-bill-passage-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-11-30/manufacturing-group-head-urges-permitting-bill-passage-video</id>
+    <updated>2026-11-30T19:29:20.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Holders of about $800 million of municipal bonds issued to finance the American Dream megamall and entertainment complex in New Jersey will receive about 37% of interest due Tuesday, according to a securities filing.</summary>
+    <summary>Jay Timmons, CEO of the National Association of Manufacturers, said that the US manufacturers could immediately save $4 billion on lost energy costs if Congress passes the permitting reform bill that is about to be taken up by the House Rules Committee. Timmons highlighted the bipartisan nature of the bill and efforts </summary>
   </entry>
   <entry>
     <title>AWS Launches AI Docs, Sheets and Slides Products</title>
@@ -115,13 +124,13 @@
     <summary>Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 6</summary>
   </entry>
   <entry>
-    <title>How to Prevent Indirect Prompt Injection in AI Agents Before You Ship</title>
-    <link href="https://startupfortune.com/how-to-prevent-indirect-prompt-injection-in-ai-agents-before-you-ship"/>
-    <id>https://startupfortune.com/how-to-prevent-indirect-prompt-injection-in-ai-agents-before-you-ship</id>
-    <updated>2026-11-30T12:31:02.000Z</updated>
+    <title>Mitigating the risks of prompt injection</title>
+    <link href="https://www.lewissilkin.com/insights/2026/11/30/mitigating-the-risks-of-prompt-injection-102ob9p"/>
+    <id>https://www.lewissilkin.com/insights/2026/11/30/mitigating-the-risks-of-prompt-injection-102ob9p</id>
+    <updated>2026-11-30T15:17:57.000Z</updated>
     <author><name>GN: Prompt Injection</name></author>
     <category term="AI SECURITY"/>
-    <summary>How to Prevent Indirect Prompt Injection in AI Agents Before You Ship Startup Fortune — Also covered by: GN: Prompt Injection</summary>
+    <summary>Mitigating the risks of prompt injection Lewis Silkin</summary>
   </entry>
   <entry>
     <title>College Board says ‘sophisticated AI tools’ used to breach user accounts</title>
@@ -151,13 +160,13 @@
     <summary>When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half of their AI pilots into everyday use over the previous year. Those findings, from Madrona’s report “Harnessing Enterprise</summary>
   </entry>
   <entry>
-    <title>My recent talks on the state of post-training &amp; open models</title>
-    <link href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post"/>
-    <id>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</id>
-    <updated>2026-11-30T14:15:28.000Z</updated>
-    <author><name>Interconnects (Lambert)</name></author>
+    <title>Anthropic to announce it has cracked advanced data protection encryption</title>
+    <link href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"/>
+    <id>https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers</id>
+    <updated>2026-11-30T18:30:45.000Z</updated>
+    <author><name>The Guardian AI</name></author>
     <category term="ANALYSIS"/>
-    <summary>Some things I’ve spent a lot of time on in the last few months.</summary>
+    <summary>AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Gua</summary>
   </entry>
   <entry>
     <title>Samsung to Unveil Its First Humanoid Robot at CES in January, Reports Say</title>
@@ -169,22 +178,22 @@
     <summary>Samsung showed a humanoid prototype focused on dexterous hands and factory tasks to its board last week and plans to unveil it at CES in January, Reuters and Bloomberg report.</summary>
   </entry>
   <entry>
-    <title>Anthropic to announce it has cracked advanced data protection encryption</title>
-    <link href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"/>
-    <id>https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers</id>
-    <updated>2026-11-30T18:30:45.000Z</updated>
+    <title>What is Anthropic’s encryption breakthrough and how will it affect data security?</title>
+    <link href="https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer"/>
+    <id>https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer</id>
+    <updated>2026-11-30T19:13:30.000Z</updated>
     <author><name>The Guardian AI</name></author>
-    <category term="QUANTUM"/>
-    <summary>AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers, the Guardian understands. The revelation came as the $1.3tn (£1tn) company behind the Cla</summary>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a “bombshell” revelation about encryption, the process</summary>
   </entry>
   <entry>
-    <title>b12865: model: add get_yarn_attn_factor (#33314)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12865"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12865</id>
-    <updated>2026-11-30T11:50:02.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>model: add get_yarn_attn_factor nits Assisted-by: Kimi K3.1 Pro deepseek2 : drop constant YaRN warning Assisted-by: Kimi K3.1 Pro</summary>
+    <title>p-e-w, developer of Heretic, has passed away.</title>
+    <link href="https://sh.itjust.works/post/70730149"/>
+    <id>https://sh.itjust.works/post/70730149</id>
+    <updated>2026-11-30T20:06:13.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by Schilling2304 to localllama 1 points | 0 comments https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal Another source (NSFW Image) Reddit discussion Hacker News discussion And many people thought from his last post he dying of terminal illness… RIP.</summary>
   </entry>
   <entry>
     <title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</title>
@@ -196,13 +205,13 @@
     <summary>Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation</summary>
   </entry>
   <entry>
-    <title>Heretic Author p-e-w's &quot;Farewell&quot; post</title>
-    <link href="https://sh.itjust.works/post/70607449"/>
-    <id>https://sh.itjust.works/post/70607449</id>
-    <updated>2026-11-28T12:57:32.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>submitted by e0qdk to localllama 56 points | 8 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
+    <title>DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning</title>
+    <link href="https://www.infoq.com/news/2026/11/doordash-decoupled-search"/>
+    <id>https://www.infoq.com/news/2026/11/doordash-decoupled-search</id>
+    <updated>2026-11-30T14:55:00.000Z</updated>
+    <author><name>InfoQ AI/ML</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by mo</summary>
   </entry>
   <entry>
     <title>AI agents can cut security corners—and you wouldn’t even notice</title>
@@ -214,13 +223,13 @@
     <summary>AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]</summary>
   </entry>
   <entry>
-    <title>One week, four new tools to help researchers study and build AI</title>
-    <link href="https://allenai.org/blog/beyond-the-model"/>
-    <id>https://allenai.org/blog/beyond-the-model</id>
-    <updated>2026-11-30T08:00:00.000Z</updated>
-    <author><name>Ai2 (Allen Institute)</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Beyond the Model is a series of releases spanning model training, scientific and web research agents, and multimodal AI, making the entire stack behind AI available to the research community.</summary>
+    <title>American Dream Bondholders to Get 37% of Interest Due to Them</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall</id>
+    <updated>2026-11-30T18:39:39.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Holders of about $800 million of municipal bonds issued to finance the American Dream megamall and entertainment complex in New Jersey will receive about 37% of interest due Tuesday, according to a securities filing.</summary>
   </entry>
   <entry>
     <title>California Targets Private Equity as Youth Sports Costs Soar</title>
@@ -232,15 +241,6 @@
     <summary>California officials have opened an investigation into private equity’s role in youth sports, examining whether investment firms may have played in driving up participation costs for families.</summary>
   </entry>
   <entry>
-    <title>Bloomingdale's CEO Says Top Customers Are Spending More</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-11-30/bloomingdale-s-ceo-says-top-customers-are-spending-more-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-11-30/bloomingdale-s-ceo-says-top-customers-are-spending-more-video</id>
-    <updated>2026-11-30T19:04:22.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Bloomingdale’s CEO Olivier Bron talks about the upcoming holiday shopping season, spending habits of customers, holiday decorations at the flagship store in New York, working with legacy brands, how AI is impacting shopping and growth of the parent company Macy's. He speaks to Bloomberg's Romaine Bostick in New York. (</summary>
-  </entry>
-  <entry>
     <title>Amazon starts rolling out AI office tools in December, betting AI will take over most document work</title>
     <link href="https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work"/>
     <id>https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work</id>
@@ -250,13 +250,13 @@
     <summary>AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .</summary>
   </entry>
   <entry>
-    <title>CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-11-30/ai-boom-has-upended-credit-s-playbook-for-market-stress-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-11-30/ai-boom-has-upended-credit-s-playbook-for-market-stress-video</id>
-    <updated>2026-11-30T17:33:48.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>Automation and more in GitHub Copilot for JetBrains</title>
+    <link href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"/>
+    <id>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</id>
+    <updated>2026-11-30T19:59:59.000Z</updated>
+    <author><name>GitHub Copilot Changelog</name></author>
     <category term="PRODUCTS"/>
-    <summary>Mega deals from companies like Alphabet Inc., Meta Platforms Inc. and Amazon.com Inc. have left the average risk premium of safer double-A rated companies in the US on the verge of surpassing their single-A peers for the first time ever. Bloomberg's Robert Schiffman joins to discuss. (Source: Bloomberg)</summary>
+    <summary>This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog .</summary>
   </entry>
   <entry>
     <title>Cybersecurity Monday: The COVID Moment Is Here</title>
