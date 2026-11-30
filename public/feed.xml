@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-30T01:38:50.416Z</updated>
+  <updated>2026-11-30T01:59:47.260Z</updated>
   <entry>
     <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
     <link href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"/>
@@ -76,7 +76,7 @@
     <updated>2026-11-30T00:09:43.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>South Korean stocks advanced after reports of the possible doubling of a market stabilization fund to around $15 billion, after months of wild volatility.</summary>
+    <summary>South Korean stocks advanced on reports of the possible doubling of a market stabilization fund to around $15 billion following months of wild volatility.</summary>
   </entry>
   <entry>
     <title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
@@ -178,6 +178,15 @@
     <summary>IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links. It outperforms existing methods by analyzing receiver telemetry against expected optical link behavior, even identifying attacks missed by supervised classifiers.</summary>
   </entry>
   <entry>
+    <title>b12855: server : include timings in Anthropic /v1/messages responses (#30244)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12855"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12855</id>
+    <updated>2026-11-30T01:31:01.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="GITHUB REPOS"/>
+    <summary>Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 for /v1/messages requests. Update test_compat_anthropic.py to expect tim</summary>
+  </entry>
+  <entry>
     <title>An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier</title>
     <link href="https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier"/>
     <id>https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier</id>
@@ -214,13 +223,13 @@
     <summary>Jagmeet Singh / TechCrunch : Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies — Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market …</summary>
   </entry>
   <entry>
-    <title>Heretic Author p-e-w's &quot;Farewell&quot; post</title>
-    <link href="https://sh.itjust.works/post/70607449"/>
-    <id>https://sh.itjust.works/post/70607449</id>
-    <updated>2026-11-28T12:57:32.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
+    <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
+    <link href="https://github.com/webbrain-one/webbrain"/>
+    <id>https://github.com/webbrain-one/webbrain</id>
+    <updated>2026-11-29T02:52:45.000Z</updated>
+    <author><name>HN: local LLM</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by e0qdk to localllama 53 points | 8 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
+    <summary>Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 28 # Comments: 13</summary>
   </entry>
   <entry>
     <title>cli-release/v0.0.295: 🐛 fix(mcp): give vision models the images MCP tools return (#24106)</title>
@@ -241,13 +250,13 @@
     <summary>🐛 fix(hetero): restore Claude Code launch source control 🐛 fix(hetero): type the mutable spawn environment</summary>
   </entry>
   <entry>
-    <title>Latest Oil Market News and Analysis for Nov. 30</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30</id>
-    <updated>2026-11-29T23:08:36.000Z</updated>
+    <title>China’s Factory Activity Extends Decline as Economic Woes Mount</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount</id>
+    <updated>2026-11-30T01:34:38.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut.</summary>
+    <summary>China’s factory activity contracted for the second straight month, a sign that a broader slowdown in the economy is becoming entrenched.</summary>
   </entry>
   <entry>
     <title>Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</title>
@@ -266,14 +275,5 @@
     <author><name>Quantum Computing Report</name></author>
     <category term="RESEARCH"/>
     <summary>Researchers from the U.S. Naval Research Laboratory and BlueQubit successfully developed and benchmarked a variational quantum workflow to solve the nonlinear one-dimensional Burgers' equation. Their method utilizes Carleman linearization, achieving polylogarithmic circuit-depth scaling on IBM quantum processors. This </summary>
-  </entry>
-  <entry>
-    <title>Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water</id>
-    <updated>2026-11-29T23:00:00.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
-    <category term="PRODUCTS"/>
-    <summary>A long slump in Hong Kong shares is casting a shadow over the city’s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.</summary>
   </entry>
 </feed>
