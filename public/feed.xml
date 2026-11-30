@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-30T04:08:48.817Z</updated>
+  <updated>2026-11-30T08:08:32.679Z</updated>
+  <entry>
+    <title>llama.cpp b12857 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12857"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12857</id>
+    <updated>2026-11-30T07:54:01.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>vulkan: fold verify tokens and GQA heads into one flash-attention row tile ( #30190 ) vulkan: fold verify tokens and GQA heads into one flash-attention row tile vulkan: enable shape-gated query-token folding vulkan: port folding to CM2 fa shader Update scaling of accumulator in flash_attn.comp Enhance ggml_vk_flash_att — Also covered by: ggml-org/whisper.cpp</summary>
+  </entry>
   <entry>
     <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
     <link href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"/>
@@ -23,6 +32,132 @@
     <author><name>TechCrunch Startups</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</summary>
+  </entry>
+  <entry>
+    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</title>
+    <link href="https://sh.itjust.works/post/70613141"/>
+    <id>https://sh.itjust.works/post/70613141</id>
+    <updated>2026-11-28T14:58:10.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>submitted by JamonBear to localllama 117 points | 14 comments https://malspark.com/blog/malicious-gguf-models-hugging-face/ — Also covered by: HN: LLM (100+ points)</summary>
+  </entry>
+  <entry>
+    <title>A Preregistered Replication of TreeOPSD on Qwen3-4B</title>
+    <link href="https://arxiv.org/abs/2611.35156"/>
+    <id>https://arxiv.org/abs/2611.35156</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootst</summary>
+  </entry>
+  <entry>
+    <title>UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor)</title>
+    <link href="https://www.techmeme.com/261130/p2"/>
+    <id>https://www.techmeme.com/261130/p2</id>
+    <updated>2026-11-30T06:15:00.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Matthew Martin / Semafor : UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches — UAE-based fintech Ziina raised $52 million from a US-led group of investors at a valuation above $500 million …</summary>
+  </entry>
+  <entry>
+    <title>UK Shares Climb as Global Risk Appetite Returns</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns</id>
+    <updated>2026-11-30T07:51:40.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Plus, Vistry says housing market has `weakened considerably’</summary>
+  </entry>
+  <entry>
+    <title>Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition</title>
+    <link href="https://arxiv.org/abs/2611.35000"/>
+    <id>https://arxiv.org/abs/2611.35000</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="RESEARCH"/>
+    <summary>arXiv:2611.35000v1 Announce Type: new Abstract: Traditional evaluation of language models (LM) for automatic speech recognition (ASR) uses either the information theoretic -motivated perplexity (PPL) or the word error rate (WER) --- measured by plugging the model in a speech recognizer. It is a well known fact that WER</summary>
+  </entry>
+  <entry>
+    <title>After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner</title>
+    <link href="https://arxiv.org/abs/2611.35069"/>
+    <id>https://arxiv.org/abs/2611.35069</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
+    <category term="HARDWARE"/>
+    <summary>arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no</summary>
+  </entry>
+  <entry>
+    <title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</title>
+    <link href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector"/>
+    <id>https://www.infoq.com/news/2026/11/pinecone-postgresql-vector</id>
+    <updated>2026-11-29T08:08:00.000Z</updated>
+    <author><name>InfoQ AI/ML</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation</summary>
+  </entry>
+  <entry>
+    <title>Alphabet-Sequence Analogical Reasoning Across Large Language Models</title>
+    <link href="https://arxiv.org/abs/2611.35158"/>
+    <id>https://arxiv.org/abs/2611.35158</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string an</summary>
+  </entry>
+  <entry>
+    <title>Agent security: prompt injection and permissions</title>
+    <link href="https://mlq.ai/academy/how-ai-agents-work/agent-security-prompt-injection"/>
+    <id>https://mlq.ai/academy/how-ai-agents-work/agent-security-prompt-injection</id>
+    <updated>2026-11-29T15:40:30.000Z</updated>
+    <author><name>GN: Prompt Injection</name></author>
+    <category term="AI SECURITY"/>
+    <summary>Agent security: prompt injection and permissions MLQ.ai</summary>
+  </entry>
+  <entry>
+    <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
+    <link href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"/>
+    <id>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</id>
+    <updated>2026-11-30T05:46:07.000Z</updated>
+    <author><name>The Hacker News</name></author>
+    <category term="CYBER THREATS"/>
+    <summary>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. &quot;An E</summary>
+  </entry>
+  <entry>
+    <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+    <link href="https://simonwillison.net/2026/Nov/29/lennys-podcast"/>
+    <id>https://simonwillison.net/2026/Nov/29/lennys-podcast</id>
+    <updated>2026-11-29T23:58:09.000Z</updated>
+    <author><name>Simon Willison</name></author>
+    <category term="ANALYSIS"/>
+    <summary>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to w</summary>
+  </entry>
+  <entry>
+    <title>Samsung Prepares First Humanoid Robot Reveal for CES in January</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january</id>
+    <updated>2026-11-30T07:23:28.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
+    <category term="ROBOTICS"/>
+    <summary>Samsung Electronics Co. is preparing to unveil its first humanoid robot as early as the CES technology show in January, marking its entry into a hot area of AI development, according to a person familiar with the plan.</summary>
+  </entry>
+  <entry>
+    <title>Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities</title>
+    <link href="https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities"/>
+    <id>https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities</id>
+    <updated>2026-11-30T01:29:30.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
+    <category term="QUANTUM"/>
+    <summary>Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities. They extended the coherence lifetime of a logical bosonic qubit beyond the best physical qubit in the same device, using microwave control drives and engineered dis</summary>
+  </entry>
+  <entry>
+    <title>TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations</title>
+    <link href="https://arxiv.org/abs/2611.34984"/>
+    <id>https://arxiv.org/abs/2611.34984</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>arXiv:2611.34984v1 Announce Type: new Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, ind</summary>
   </entry>
   <entry>
     <title>b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)</title>
@@ -43,157 +178,13 @@
     <summary>Kelcee Griffis / Bloomberg : Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO — Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.</summary>
   </entry>
   <entry>
-    <title>llama.cpp b12855 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12855"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12855</id>
-    <updated>2026-11-30T02:07:00.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>server : include timings in Anthropic /v1/messages responses ( #30244 ) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 </summary>
-  </entry>
-  <entry>
-    <title>lobe-chat v0.0.296 released</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.296"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.296</id>
-    <updated>2026-11-30T02:44:04.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>✨ feat(device-mcp): relay MCP elicitation from lh connect devices to …</summary>
-  </entry>
-  <entry>
-    <title>Blackstone Said to Near ShyaHsin Sale to CPE at $1 Billion Value</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/blackstone-said-to-near-shyahsin-sale-to-cpe-at-1-billion-value"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/blackstone-said-to-near-shyahsin-sale-to-cpe-at-1-billion-value</id>
-    <updated>2026-11-30T03:10:12.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Asian private equity firm CPE is nearing a deal to buy Blackstone Inc.-backed ShyaHsin Packaging, according to people familiar with the situation.</summary>
-  </entry>
-  <entry>
-    <title>Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立</title>
-    <link href="/sakana-defense/"/>
-    <id>/sakana-defense/</id>
-    <updated>2026-11-29T15:00:00.000Z</updated>
-    <author><name>Sakana AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>（English Announcement Below.） Sakana AI（本社：東京都港区）は11月27日、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」（以下、Sakana Defense）を設立しました。同領域に求められる極めて高度な開発力と情報保全体制を整備し、防衛・インテリジェンス領域を当社の主軸事業のひとつとして抜本的に強化することが目的です。Sakana Defenseの代表取締役社長には、Sakana AI共同創業者・社長の伊藤錬（いとう・れん）が、取締役COOには、Sakana AI防衛事業本部長の佐藤元紀（さとう・もとき）が就任しました。 写真左：伊藤錬、写真右：佐藤元紀 </summary>
-  </entry>
-  <entry>
-    <title>Webz.io launches self-service dark web APIs with free monthly credits</title>
-    <link href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits"/>
-    <id>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits</id>
-    <updated>2026-11-29T14:20:29.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]</summary>
-  </entry>
-  <entry>
-    <title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</title>
-    <link href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector"/>
-    <id>https://www.infoq.com/news/2026/11/pinecone-postgresql-vector</id>
-    <updated>2026-11-29T08:08:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation</summary>
-  </entry>
-  <entry>
-    <title>Motivated reasoning can transfer through supervised distillation</title>
-    <link href="https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"/>
-    <id>https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised</id>
-    <updated>2026-11-30T00:17:48.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Summary When trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning , a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B. Good news: we can make model organisms of motivated reasoning using just supervised distillation from a motivated rea</summary>
-  </entry>
-  <entry>
-    <title>Agent security: prompt injection and permissions</title>
-    <link href="https://mlq.ai/academy/how-ai-agents-work/agent-security-prompt-injection"/>
-    <id>https://mlq.ai/academy/how-ai-agents-work/agent-security-prompt-injection</id>
-    <updated>2026-11-29T15:40:30.000Z</updated>
-    <author><name>GN: Prompt Injection</name></author>
-    <category term="AI SECURITY"/>
-    <summary>Agent security: prompt injection and permissions MLQ.ai</summary>
-  </entry>
-  <entry>
-    <title>Defending against ARTEX with Microsoft Perception</title>
-    <link href="https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception"/>
-    <id>https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception</id>
-    <updated>2026-11-29T18:15:41.000Z</updated>
-    <author><name>Microsoft Security</name></author>
-    <category term="CYBER DEFENSE"/>
-    <summary>ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .</summary>
-  </entry>
-  <entry>
-    <title>India’s Astrobase raises $75M to build SpaceX-style reusable rockets</title>
-    <link href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets"/>
-    <id>https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets</id>
-    <updated>2026-11-30T00:00:00.000Z</updated>
-    <author><name>TechCrunch Startups</name></author>
-    <category term="FUNDING &amp; DEALS"/>
-    <summary>The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.</summary>
-  </entry>
-  <entry>
-    <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Nov/29/lennys-podcast"/>
-    <id>https://simonwillison.net/2026/Nov/29/lennys-podcast</id>
-    <updated>2026-11-29T23:58:09.000Z</updated>
-    <author><name>Simon Willison</name></author>
-    <category term="ANALYSIS"/>
-    <summary>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to w</summary>
-  </entry>
-  <entry>
-    <title>U.S. Black Friday Sales Online Top $13 Billion</title>
-    <link href="https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion"/>
-    <id>https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion</id>
-    <updated>2026-11-29T14:39:48.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="ROBOTICS"/>
-    <summary>American shoppers poured $13.1 billion into online stores on Friday, a record amount that came amid a growing slowdown in shopping at physical stores, the Associated Press reported. The figure exceeded the forecast from Adobe Analytics, which tracks e-commerce, and represents a 11% increase from ...</summary>
-  </entry>
-  <entry>
-    <title>IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution</title>
-    <link href="https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution"/>
-    <id>https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution</id>
-    <updated>2026-11-29T03:39:13.000Z</updated>
-    <author><name>Quantum Computing Report</name></author>
-    <category term="QUANTUM"/>
-    <summary>IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links. It outperforms existing methods by analyzing receiver telemetry against expected optical link behavior, even identifying attacks missed by supervised classifiers.</summary>
-  </entry>
-  <entry>
-    <title>An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier</title>
-    <link href="https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier"/>
-    <id>https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier</id>
-    <updated>2026-11-29T19:04:31.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a &quot;Forthcoming statement&quot; that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't pu</summary>
-  </entry>
-  <entry>
-    <title>Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows</title>
-    <link href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows"/>
-    <id>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows</id>
-    <updated>2026-11-29T11:12:57.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on </summary>
-  </entry>
-  <entry>
-    <title>Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)</title>
-    <link href="https://www.techmeme.com/261129/p15"/>
-    <id>https://www.techmeme.com/261129/p15</id>
-    <updated>2026-11-29T22:25:00.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes</title>
+    <link href="https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"/>
+    <id>https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes</id>
+    <updated>2026-11-30T08:00:33.000Z</updated>
+    <author><name>The Guardian AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Greg Otto / CyberScoop : Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, though no public ev</summary>
-  </entry>
-  <entry>
-    <title>Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)</title>
-    <link href="https://www.techmeme.com/261129/p19"/>
-    <id>https://www.techmeme.com/261129/p19</id>
-    <updated>2026-11-30T03:40:01.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Juro Osawa / The Information : Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 — AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region …</summary>
+    <summary>Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright </summary>
   </entry>
   <entry>
     <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
@@ -205,75 +196,84 @@
     <summary>Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 29 # Comments: 13</summary>
   </entry>
   <entry>
-    <title>cli-release/v0.0.295: 🐛 fix(mcp): give vision models the images MCP tools return (#24106)</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.295"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.295</id>
-    <updated>2026-11-30T00:42:43.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
+    <title>Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems</title>
+    <link href="https://arxiv.org/abs/2611.35150"/>
+    <id>https://arxiv.org/abs/2611.35150</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>🐛 fix(mcp): give vision models the images MCP tools return An MCP tool's image block was uploaded and linked as ![](url) text, but never put on state.images , so the context builder sent the model only the link (which it cannot open). device-mcp runtime, MCPService, cloud MCP (agent runtime and market router): carry u</summary>
+    <summary>arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injectio</summary>
   </entry>
   <entry>
-    <title>cli-release/v0.0.289: 🐛 fix(hetero): restore Claude Code launch source control (#24105)</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.289"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.289</id>
-    <updated>2026-11-29T15:25:44.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
+    <title>Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference</title>
+    <link href="https://arxiv.org/abs/2611.34954"/>
+    <id>https://arxiv.org/abs/2611.34954</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>🐛 fix(hetero): restore Claude Code launch source control 🐛 fix(hetero): type the mutable spawn environment</summary>
+    <summary>arXiv:2611.34954v1 Announce Type: new Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how</summary>
   </entry>
   <entry>
-    <title>Copper Extends Gains After Last Week’s Surge From 11-Month Low</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/copper-extends-gains-after-last-week-s-surge-from-11-month-low"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/copper-extends-gains-after-last-week-s-surge-from-11-month-low</id>
-    <updated>2026-11-30T04:00:30.000Z</updated>
+    <title>Morgan Stanley Calls Bottom for China Stocks on Beijing Support</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support</id>
+    <updated>2026-11-30T07:51:09.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Copper edged higher in early trading on Monday, after big swings last week that saw prices rebound sharply in the last two sessions from an 11-month low.</summary>
+    <summary>Chinese stocks have likely hit bottom and are set for a near-term rebound as Beijing moves more forcefully to prop up the market, according to Morgan Stanley.</summary>
   </entry>
   <entry>
-    <title>Japan’s Two-Year Bond Sale Demand Weaker Than 12-Month Average</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average</id>
-    <updated>2026-11-30T03:39:12.000Z</updated>
+    <title>JPMorgan’s Batra Sees AI Rally Extending Into 2027</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video</id>
+    <updated>2026-11-30T07:41:02.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Japan’s two-year government bond auction on Thursday saw weaker demand than the 12-month average as investors remained wary of further yield increases amid heightened market volatility.</summary>
+    <summary>Rajiv Batra says demand continues to outpace supply and the AI cycle shows few signs of peaking. He remains overweight Korea and Taiwan, where earnings growth is expected to outpace India. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
-    <link href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser"/>
-    <id>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser</id>
-    <updated>2026-11-29T05:22:39.000Z</updated>
-    <author><name>MarkTechPost</name></author>
+    <title>ForecastBench-Sim: Forecasting Simulated Worlds</title>
+    <link href="https://arxiv.org/abs/2611.35160"/>
+    <id>https://arxiv.org/abs/2611.35160</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
     <category term="RESEARCH"/>
-    <summary>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .</summary>
+    <summary>arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfac</summary>
   </entry>
   <entry>
-    <title>Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</title>
-    <link href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai"/>
-    <id>https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai</id>
-    <updated>2026-11-28T09:45:33.000Z</updated>
-    <author><name>MarkTechPost</name></author>
-    <category term="RESEARCH"/>
-    <summary>Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B A</summary>
-  </entry>
-  <entry>
-    <title>Record Dangote Refinery IPO Offers Blueprint for Africa Listings</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/record-dangote-refinery-ipo-offers-blueprint-for-africa-listings"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/record-dangote-refinery-ipo-offers-blueprint-for-africa-listings</id>
-    <updated>2026-11-30T01:30:00.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>Webz.io launches self-service dark web APIs with free monthly credits</title>
+    <link href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits"/>
+    <id>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits</id>
+    <updated>2026-11-29T14:20:29.000Z</updated>
+    <author><name>BleepingComputer</name></author>
     <category term="PRODUCTS"/>
-    <summary>The listing of billionaire Aliko Dangote’s mega oil refinery on Tuesday is set to provide a template for companies seeking to tap the continent’s wealth to finance growth.</summary>
+    <summary>Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]</summary>
   </entry>
   <entry>
-    <title>Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water</id>
-    <updated>2026-11-29T23:00:00.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
+    <link href="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"/>
+    <id>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</id>
+    <updated>2026-11-28T18:54:58.000Z</updated>
+    <author><name>The Verge AI</name></author>
     <category term="PRODUCTS"/>
-    <summary>A long slump in Hong Kong shares is casting a shadow over the city’s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.</summary>
+    <summary>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]</summary>
+  </entry>
+  <entry>
+    <title>Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability</title>
+    <link href="https://arxiv.org/abs/2611.35153"/>
+    <id>https://arxiv.org/abs/2611.35153</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="HARDWARE"/>
+    <summary>arXiv:2611.35153v1 Announce Type: new Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However, the inherent requirement of DP for noise injection presents problems for coherent text outputs. Grounded in the theoretic</summary>
+  </entry>
+  <entry>
+    <title>Losing Sight of the Image in Long Chart Extraction</title>
+    <link href="https://arxiv.org/abs/2611.35166"/>
+    <id>https://arxiv.org/abs/2611.35166</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="HARDWARE"/>
+    <summary>arXiv:2611.35166v1 Announce Type: new Abstract: Vision-language models (VLMs) are increasingly used to turn scientific figures into structured data, a task that requires long outputs grounded in a single image. Chart digitization makes this grounding measurable, because every emitted coordinate has a verifiable referen</summary>
   </entry>
 </feed>
