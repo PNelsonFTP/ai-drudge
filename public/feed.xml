@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-30T11:48:30.407Z</updated>
+  <updated>2026-11-30T12:08:35.864Z</updated>
   <entry>
-    <title>llama.cpp b12859 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12859"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</id>
-    <updated>2026-11-30T11:34:55.000Z</updated>
+    <title>llama.cpp b12860 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12860"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12860</id>
+    <updated>2026-11-30T10:03:35.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>ggml : clean up FA bias API ( #33178 ) ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>metal : one thread per row for soft_max and sum_rows on short rows (#… — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
@@ -105,13 +105,13 @@
     <summary>Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times .</summary>
   </entry>
   <entry>
-    <title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</title>
-    <link href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector"/>
-    <id>https://www.infoq.com/news/2026/11/pinecone-postgresql-vector</id>
-    <updated>2026-11-29T08:08:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
+    <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
+    <link href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"/>
+    <id>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</id>
+    <updated>2026-11-30T12:04:14.000Z</updated>
+    <author><name>The Hacker News</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation</summary>
+    <summary>China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. &quot;The platform and related projects have been permanently r</summary>
   </entry>
   <entry>
     <title>Alphabet-Sequence Analogical Reasoning Across Large Language Models</title>
@@ -124,21 +124,12 @@
   </entry>
   <entry>
     <title>What Is Prompt Injection? Attacks, Examples and Defenses</title>
-    <link href="https://mlq.ai/glossary/prompt-injection"/>
-    <id>https://mlq.ai/glossary/prompt-injection</id>
+    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdmVrVXhwUV9Hc2kyY2J6YzUxa2tyaHNha3BPUkc2bEw4U1RRSWVwZnNjRE5oRE5DXzB1RERCRVBhQmxqcmhWSTFGdVFTMTRobGVj"/>
+    <id>https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdmVrVXhwUV9Hc2kyY2J6YzUxa2tyaHNha3BPUkc2bEw4U1RRSWVwZnNjRE5oRE5DXzB1RERCRVBhQmxqcmhWSTFGdVFTMTRobGVj</id>
     <updated>2026-11-29T20:48:51.000Z</updated>
     <author><name>GN: Prompt Injection</name></author>
     <category term="AI SECURITY"/>
     <summary>What Is Prompt Injection? Attacks, Examples and Defenses MLQ.ai</summary>
-  </entry>
-  <entry>
-    <title>RuneScape dev discloses breach, warns players to change passwords</title>
-    <link href="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach"/>
-    <id>https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach</id>
-    <updated>2026-11-30T10:10:14.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="CYBER THREATS"/>
-    <summary>Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]</summary>
   </entry>
   <entry>
     <title>After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner</title>
@@ -177,22 +168,31 @@
     <summary>arXiv:2611.34984v1 Announce Type: new Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, ind</summary>
   </entry>
   <entry>
-    <title>AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)</title>
-    <link href="https://www.techmeme.com/261130/p8"/>
-    <id>https://www.techmeme.com/261130/p8</id>
-    <updated>2026-11-30T10:45:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>DeepSeek Commissions AI Safety Assessment of Its Model</title>
+    <link href="https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model"/>
+    <id>https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model</id>
+    <updated>2026-11-30T10:06:09.000Z</updated>
+    <author><name>The Information</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Todd Bishop / GeekWire : AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google — LAS VEGAS — Amazon Web Services is pushing further than ever into the everyday software of office work, unveiling its own AI-native doc</summary>
+    <summary>Chinese AI developer DeepSeek turned to an AI safety firm to run assessments of its model released in August, in a move that reflects growing awareness of AI risks in China’s tech sector. Beijing-based Concordia AI, the firm that conducted the risk assessment , said DeepSeek’s V4 Pro 0813 ...</summary>
   </entry>
   <entry>
-    <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
-    <link href="https://github.com/webbrain-one/webbrain"/>
-    <id>https://github.com/webbrain-one/webbrain</id>
-    <updated>2026-11-29T02:52:45.000Z</updated>
-    <author><name>HN: local LLM</name></author>
+    <title>Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</title>
+    <link href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector"/>
+    <id>https://www.infoq.com/news/2026/11/pinecone-postgresql-vector</id>
+    <updated>2026-11-29T08:08:00.000Z</updated>
+    <author><name>InfoQ AI/ML</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 29 # Comments: 13</summary>
+    <summary>Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation</summary>
+  </entry>
+  <entry>
+    <title>Heretic Author p-e-w's &quot;Farewell&quot; post</title>
+    <link href="https://sh.itjust.works/post/70607449"/>
+    <id>https://sh.itjust.works/post/70607449</id>
+    <updated>2026-11-28T12:57:32.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by e0qdk to localllama 55 points | 8 comments https://github.com/p-e-w/heretic/issues/601 In case you don’t want to click through, here is the text of the announcement: Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, whi</summary>
   </entry>
   <entry>
     <title>Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems</title>
@@ -213,22 +213,22 @@
     <summary>arXiv:2611.34954v1 Announce Type: new Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how</summary>
   </entry>
   <entry>
-    <title>Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik</id>
-    <updated>2026-11-30T11:10:23.000Z</updated>
+    <title>Congo State Gold Trader Wants to Double Purchases Next Year</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/congo-state-gold-trader-wants-to-double-purchases-next-year"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/congo-state-gold-trader-wants-to-double-purchases-next-year</id>
+    <updated>2026-11-30T11:54:51.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Targa Resources Corp. is acquiring Kinetik Holdings Inc., a listed pipeline company part-owned by Blackstone Inc., for $13.3 billion to expand in the Permian Basin.</summary>
+    <summary>Democratic Republic of Congo’s state gold trader intends to more than double purchases next year as the country steps up efforts to curb smuggling and bring its vast artisanal gold industry into the formal economy.</summary>
   </entry>
   <entry>
-    <title>Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms</id>
-    <updated>2026-11-30T11:22:37.000Z</updated>
+    <title>Inflation-Linked Bond Bets Sour as Returns Lag Most Since 2022</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/inflation-linked-bond-bets-sour-as-returns-lag-most-since-2022"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/inflation-linked-bond-bets-sour-as-returns-lag-most-since-2022</id>
+    <updated>2026-11-30T11:50:55.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Emerging-market stocks rose for a third day as investors continued to snap up cheaper technology stocks following a selloff earlier this month, while India’s rupee outperformed.</summary>
+    <summary>Bonds designed to shield investors from inflation underperformed conventional government debt this month by the widest margin in four years as talk of an economic slowdown supplants fear of rising prices.</summary>
   </entry>
   <entry>
     <title>ForecastBench-Sim: Forecasting Simulated Worlds</title>
@@ -238,6 +238,24 @@
     <author><name>arXiv cs.AI</name></author>
     <category term="RESEARCH"/>
     <summary>arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfac</summary>
+  </entry>
+  <entry>
+    <title>cli-release/v0.0.302: 🔨 chore(model-bank): Gemini 4 Argon/Carbon standard pricing (#24130)</title>
+    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.302"/>
+    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.302</id>
+    <updated>2026-11-30T09:03:12.000Z</updated>
+    <author><name>lobehub/lobe-chat</name></author>
+    <category term="PRODUCTS"/>
+    <summary>🔨 chore(model-bank): update Gemini 4 Argon/Carbon to standard pricing Google's introductory $2 / $10 / $0.10 rates ended 2026-11-30; standard $4 input, $20 output and $0.20 cached input apply from 2026-12-01. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com</summary>
+  </entry>
+  <entry>
+    <title>Webz.io launches self-service dark web APIs with free monthly credits</title>
+    <link href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits"/>
+    <id>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits</id>
+    <updated>2026-11-29T14:20:29.000Z</updated>
+    <author><name>BleepingComputer</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]</summary>
   </entry>
   <entry>
     <title>Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability</title>
@@ -256,23 +274,5 @@
     <author><name>MarkTechPost</name></author>
     <category term="OPEN SOURCE"/>
     <summary>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .</summary>
-  </entry>
-  <entry>
-    <title>CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation</title>
-    <link href="https://arxiv.org/abs/2611.34961"/>
-    <id>https://arxiv.org/abs/2611.34961</id>
-    <updated>2026-11-30T05:00:00.000Z</updated>
-    <author><name>arXiv cs.LG</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>arXiv:2611.34961v1 Announce Type: new Abstract: The electrocardiogram (ECG) is the most widely used cardiac diagnostic tool, but it reflects cardiac structure and function only indirectly. Aligning ECG and cardiac magnetic resonance (CMR) representations offers a way to transfer imaging-derived structural knowledge int</summary>
-  </entry>
-  <entry>
-    <title>DeepSeek Commissions AI Safety Assessment of Its Model</title>
-    <link href="https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model"/>
-    <id>https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model</id>
-    <updated>2026-11-30T10:06:09.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Chinese AI developer DeepSeek turned to an AI safety firm to run assessments of its model released in August, in a move that reflects growing awareness of AI risks in China’s tech sector. Beijing-based Concordia AI, the firm that conducted the risk assessment , said DeepSeek’s V4 Pro 0813 ...</summary>
   </entry>
 </feed>
