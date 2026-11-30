@@ -5,24 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-11-30T10:38:28.385Z</updated>
+  <updated>2026-11-30T11:48:30.407Z</updated>
   <entry>
-    <title>llama.cpp b12858 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12858"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12858</id>
-    <updated>2026-11-30T08:30:53.000Z</updated>
+    <title>llama.cpp b12859 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12859"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</id>
+    <updated>2026-11-30T11:34:55.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>sycl: convert f32 to f8_e4m3 without frexpf in device code ( #33035 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73952209 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel ( — Also covered by: ggml-org/whisper.cpp</summary>
-  </entry>
-  <entry>
-    <title>Louis-Vincent Gave on the New State of US-China Relations</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230</id>
-    <updated>2026-11-30T09:00:07.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Can policymakers revive the stock market boom? — Also covered by: Bloomberg Tech</summary>
+    <summary>ggml : clean up FA bias API ( #33178 ) ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
@@ -34,15 +25,6 @@
     <summary>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</summary>
   </entry>
   <entry>
-    <title>Monthly Roundup #48: November 2026</title>
-    <link href="https://thezvi.substack.com/p/monthly-roundup-48-november-2026"/>
-    <id>https://thezvi.substack.com/p/monthly-roundup-48-november-2026</id>
-    <updated>2026-11-29T17:46:33.000Z</updated>
-    <author><name>Don't Worry About the Vase (Zvi)</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Yes, the world of non-AI things continues, for now, to exist. — Also covered by: Air Street Press (Benaich)</summary>
-  </entry>
-  <entry>
     <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
     <link href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"/>
     <id>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work</id>
@@ -52,31 +34,48 @@
     <summary>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</summary>
   </entry>
   <entry>
+    <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</title>
+    <link href="https://sh.itjust.works/post/70613141"/>
+    <id>https://sh.itjust.works/post/70613141</id>
+    <updated>2026-11-28T14:58:10.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>submitted by JamonBear to localllama 117 points | 14 comments https://malspark.com/blog/malicious-gguf-models-hugging-face/ — Also covered by: HN: LLM (100+ points)</summary>
+  </entry>
+  <entry>
+    <title>Edge AI in wonderland</title>
+    <link href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"/>
+    <id>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</id>
+    <updated>2026-11-30T11:16:32.000Z</updated>
+    <author><name>Hugging Face Blog</name></author>
+    <category term="MODEL RELEASES"/>
+  </entry>
+  <entry>
+    <title>UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to $250M+ (Mike Wheatley/SiliconANGLE)</title>
+    <link href="https://www.techmeme.com/261130/p9"/>
+    <id>https://www.techmeme.com/261130/p9</id>
+    <updated>2026-11-30T10:55:02.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Mike Wheatley / SiliconANGLE : UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to $250M+ — Quantum computers are one of the few technologies with the potential to match the impact of artificial intelligence on the global eco</summary>
+  </entry>
+  <entry>
     <title>A Preregistered Replication of TreeOPSD on Qwen3-4B</title>
     <link href="https://arxiv.org/abs/2611.35156"/>
     <id>https://arxiv.org/abs/2611.35156</id>
     <updated>2026-11-30T05:00:00.000Z</updated>
     <author><name>arXiv cs.AI</name></author>
-    <category term="MODEL RELEASES"/>
+    <category term="AGENTS &amp; TOOLS"/>
     <summary>arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootst</summary>
   </entry>
   <entry>
-    <title>UAE-based fintech Ziina raised $52M led by Altos and Spice Expeditions at a $500M+ valuation to fund a Middle East expansion and new banking product launches (Matthew Martin/Semafor)</title>
-    <link href="https://www.techmeme.com/261130/p2"/>
-    <id>https://www.techmeme.com/261130/p2</id>
-    <updated>2026-11-30T06:15:00.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Matthew Martin / Semafor : UAE-based fintech Ziina raised $52M led by Altos and Spice Expeditions at a $500M+ valuation to fund a Middle East expansion and new banking product launches — UAE-based fintech Ziina raised $52 million from a US-led group of investors at a valuation above $500 million …</summary>
-  </entry>
-  <entry>
-    <title>Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026</id>
-    <updated>2026-11-30T09:02:56.000Z</updated>
+    <title>South Africa Bonds Rally After S&amp;P Restores Investment Grade</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/south-africa-bonds-rally-after-s-p-restores-investment-grade"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/south-africa-bonds-rally-after-s-p-restores-investment-grade</id>
+    <updated>2026-11-30T11:27:46.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>WHI Holdings Inc. and its backers are downsizing the biggest initial public offering in Japan in a year, a sign of subdued demand for the human resources software developer’s shares.</summary>
+    <summary>South Africa’s benchmark government bond yield fell to the lowest level in two weeks after S&amp;P Global Ratings restored the country’s local-currency debt rating to investment grade for the first time since 2017.</summary>
   </entry>
   <entry>
     <title>Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition</title>
@@ -86,6 +85,15 @@
     <author><name>arXiv cs.CL</name></author>
     <category term="RESEARCH"/>
     <summary>arXiv:2611.35000v1 Announce Type: new Abstract: Traditional evaluation of language models (LM) for automatic speech recognition (ASR) uses either the information theoretic -motivated perplexity (PPL) or the word error rate (WER) --- measured by plugging the model in a speech recognizer. It is a well known fact that WER</summary>
+  </entry>
+  <entry>
+    <title>Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)</title>
+    <link href="https://www.techmeme.com/261130/p13"/>
+    <id>https://www.techmeme.com/261130/p13</id>
+    <updated>2026-11-30T11:40:01.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Andy Greenberg / Wired : Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second — Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities</summary>
   </entry>
   <entry>
     <title>CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI</title>
@@ -142,31 +150,22 @@
     <summary>arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no</summary>
   </entry>
   <entry>
-    <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
-    <link href="https://simonwillison.net/2026/Nov/29/lennys-podcast"/>
-    <id>https://simonwillison.net/2026/Nov/29/lennys-podcast</id>
-    <updated>2026-11-29T23:58:09.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <title>📈 What 300 years of tech booms tell us about AI</title>
+    <link href="https://www.exponentialview.co/p/monday-data-300-years-tech-booms"/>
+    <id>https://www.exponentialview.co/p/monday-data-300-years-tech-booms</id>
+    <updated>2026-11-30T11:08:09.000Z</updated>
+    <author><name>Exponential View (Azhar)</name></author>
     <category term="ANALYSIS"/>
-    <summary>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to w</summary>
+    <summary>Three in four technology booms that needed a physical buildout ended in a bust...</summary>
   </entry>
   <entry>
-    <title>U.S. Black Friday Sales Online Top $13 Billion</title>
-    <link href="https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion"/>
-    <id>https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion</id>
-    <updated>2026-11-29T14:39:48.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>P&amp;G’s AI Overhaul Brings Robots, Digital Twins and Job Cuts</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-11-30/p-g-s-ai-overhaul-brings-robots-digital-twins-and-job-cuts"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-11-30/p-g-s-ai-overhaul-brings-robots-digital-twins-and-job-cuts</id>
+    <updated>2026-11-30T11:28:01.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
     <category term="ROBOTICS"/>
-    <summary>American shoppers poured $13.1 billion into online stores on Friday, a record amount that came amid a growing slowdown in shopping at physical stores, the Associated Press reported. The figure exceeded the forecast from Adobe Analytics, which tracks e-commerce, and represents a 11% increase from ...</summary>
-  </entry>
-  <entry>
-    <title>French National Quantum Update: November 2026</title>
-    <link href="https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026"/>
-    <id>https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026</id>
-    <updated>2026-11-30T09:25:58.000Z</updated>
-    <author><name>The Quantum Insider</name></author>
-    <category term="QUANTUM"/>
-    <summary>Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice &amp; Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French companies also expanded their</summary>
+    <summary>The company is pushing into AI, robotics and digital twinning to fend off myriad pressures.</summary>
   </entry>
   <entry>
     <title>TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations</title>
@@ -178,40 +177,22 @@
     <summary>arXiv:2611.34984v1 Announce Type: new Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, ind</summary>
   </entry>
   <entry>
-    <title>DeepSeek Commissions AI Safety Assessment of Its Model</title>
-    <link href="https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model"/>
-    <id>https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model</id>
-    <updated>2026-11-30T10:06:09.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Chinese AI developer DeepSeek turned to an AI safety firm to run assessments of its model released in August, in a move that reflects growing awareness of AI risks in China’s tech sector. Beijing-based Concordia AI, the firm that conducted the risk assessment , said DeepSeek’s V4 Pro 0813 ...</summary>
-  </entry>
-  <entry>
-    <title>A profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants (Ashlee Vance/LIFE Magazine)</title>
-    <link href="https://www.techmeme.com/261130/p5"/>
-    <id>https://www.techmeme.com/261130/p5</id>
-    <updated>2026-11-30T09:20:31.000Z</updated>
+    <title>AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)</title>
+    <link href="https://www.techmeme.com/261130/p8"/>
+    <id>https://www.techmeme.com/261130/p8</id>
+    <updated>2026-11-30T10:45:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Ashlee Vance / LIFE Magazine : A profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants — A 2016 accident left Noland Arbaugh as a quadriplegic, paralyzed from the neck down. In 2024, he became the first patient …</summary>
+    <summary>Todd Bishop / GeekWire : AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google — LAS VEGAS — Amazon Web Services is pushing further than ever into the everyday software of office work, unveiling its own AI-native doc</summary>
   </entry>
   <entry>
-    <title>Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times)</title>
-    <link href="https://www.techmeme.com/261130/p4"/>
-    <id>https://www.techmeme.com/261130/p4</id>
-    <updated>2026-11-30T08:47:52.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Financial Times : Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year — Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US</summary>
-  </entry>
-  <entry>
-    <title>b12859: ggml : clean up FA bias API (#33178)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12859"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</id>
-    <updated>2026-11-30T07:39:56.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
+    <link href="https://github.com/webbrain-one/webbrain"/>
+    <id>https://github.com/webbrain-one/webbrain</id>
+    <updated>2026-11-29T02:52:45.000Z</updated>
+    <author><name>HN: local LLM</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA kerne</summary>
+    <summary>Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 29 # Comments: 13</summary>
   </entry>
   <entry>
     <title>Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems</title>
@@ -232,22 +213,22 @@
     <summary>arXiv:2611.34954v1 Announce Type: new Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how</summary>
   </entry>
   <entry>
-    <title>US tech stocks set to rise at end of bruising month</title>
-    <link href="https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1</id>
-    <updated>2026-11-30T10:31:08.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="AI FINANCE"/>
-    <summary>November has been marked by volatile trading as conviction in AI trade comes under strain</summary>
-  </entry>
-  <entry>
-    <title>UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles</id>
-    <updated>2026-11-30T10:15:10.000Z</updated>
+    <title>Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik</id>
+    <updated>2026-11-30T11:10:23.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.</summary>
+    <summary>Targa Resources Corp. is acquiring Kinetik Holdings Inc., a listed pipeline company part-owned by Blackstone Inc., for $13.3 billion to expand in the Permian Basin.</summary>
+  </entry>
+  <entry>
+    <title>Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms"/>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms</id>
+    <updated>2026-11-30T11:22:37.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Emerging-market stocks rose for a third day as investors continued to snap up cheaper technology stocks following a selloff earlier this month, while India’s rupee outperformed.</summary>
   </entry>
   <entry>
     <title>ForecastBench-Sim: Forecasting Simulated Worlds</title>
@@ -259,21 +240,39 @@
     <summary>arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfac</summary>
   </entry>
   <entry>
-    <title>cli-release/v0.0.302: 🔨 chore(model-bank): Gemini 4 Argon/Carbon standard pricing (#24130)</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.302"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.302</id>
-    <updated>2026-11-30T09:03:12.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
-    <category term="PRODUCTS"/>
-    <summary>🔨 chore(model-bank): update Gemini 4 Argon/Carbon to standard pricing Google's introductory $2 / $10 / $0.10 rates ended 2026-11-30; standard $4 input, $20 output and $0.20 cached input apply from 2026-12-01. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com</summary>
+    <title>Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability</title>
+    <link href="https://arxiv.org/abs/2611.35153"/>
+    <id>https://arxiv.org/abs/2611.35153</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="HARDWARE"/>
+    <summary>arXiv:2611.35153v1 Announce Type: new Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However, the inherent requirement of DP for noise injection presents problems for coherent text outputs. Grounded in the theoretic</summary>
   </entry>
   <entry>
-    <title>Webz.io launches self-service dark web APIs with free monthly credits</title>
-    <link href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits"/>
-    <id>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits</id>
-    <updated>2026-11-29T14:20:29.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]</summary>
+    <title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
+    <link href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser"/>
+    <id>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser</id>
+    <updated>2026-11-29T05:22:39.000Z</updated>
+    <author><name>MarkTechPost</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .</summary>
+  </entry>
+  <entry>
+    <title>CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation</title>
+    <link href="https://arxiv.org/abs/2611.34961"/>
+    <id>https://arxiv.org/abs/2611.34961</id>
+    <updated>2026-11-30T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>arXiv:2611.34961v1 Announce Type: new Abstract: The electrocardiogram (ECG) is the most widely used cardiac diagnostic tool, but it reflects cardiac structure and function only indirectly. Aligning ECG and cardiac magnetic resonance (CMR) representations offers a way to transfer imaging-derived structural knowledge int</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek Commissions AI Safety Assessment of Its Model</title>
+    <link href="https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model"/>
+    <id>https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model</id>
+    <updated>2026-11-30T10:06:09.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>Chinese AI developer DeepSeek turned to an AI safety firm to run assessments of its model released in August, in a move that reflects growing awareness of AI risks in China’s tech sector. Beijing-based Concordia AI, the firm that conducted the risk assessment , said DeepSeek’s V4 Pro 0813 ...</summary>
   </entry>
 </feed>
