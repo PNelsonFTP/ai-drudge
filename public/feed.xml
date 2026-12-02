@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-02T21:10:43.118Z</updated>
+  <updated>2026-12-02T22:08:42.505Z</updated>
+  <entry>
+    <title>llama.cpp b12931 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12931"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12931</id>
+    <updated>2026-12-02T21:26:40.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>rpc : add SUPPORTS_OP command ( #32532 ) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama's fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_SUPPORTS_OP, which takes a serialized gr — Also covered by: ggml-org/whisper.cpp</summary>
+  </entry>
   <entry>
     <title>The demand for frontier intelligence</title>
     <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
@@ -14,15 +23,6 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</summary>
-  </entry>
-  <entry>
-    <title>llama.cpp b12930 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12930"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12930</id>
-    <updated>2026-12-02T18:35:50.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>vulkan: update topk_moe to handle bias rather than clamp ( #32957 ) vulkan: update topk_moe to handle bias rather than clamp use log1p in topk_moe Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75355194 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleid — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Business Insider to cut a quarter of staff as AI disrupts website traffic</title>
@@ -70,6 +70,24 @@
     <summary>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</summary>
   </entry>
   <entry>
+    <title>Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</title>
+    <link href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed"/>
+    <id>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed</id>
+    <updated>2026-12-02T21:42:03.000Z</updated>
+    <author><name>TechCrunch Startups</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents. — Also covered by: Reuters AI (Google News)</summary>
+  </entry>
+  <entry>
+    <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
+    <link href="https://openai.com/index/expanding-our-salesforce-partnership"/>
+    <id>https://openai.com/index/expanding-our-salesforce-partnership</id>
+    <updated>2026-12-02T01:05:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</summary>
+  </entry>
+  <entry>
     <title>Haiqu Launches Orqid Toolkit and Open QECX Exchange Standard for Early Fault-Tolerant Quantum Applications Research</title>
     <link href="https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research"/>
     <id>https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research</id>
@@ -77,15 +95,6 @@
     <author><name>Quantum Computing Report</name></author>
     <category term="PRODUCTS"/>
     <summary>Haiqu has launched Orqid, a modular software toolkit, and QECX, an open-source exchange standard, to streamline quantum error correction (QEC) workflows for early fault-tolerant quantum computing (EFTQC). Orqid unifies QEC code design, compilation, noise modeling, and decoding, while QECX provides a machine-readable sp — Also covered by: The Quantum Insider</summary>
-  </entry>
-  <entry>
-    <title>NSA urges post-quantum cryptography ASAP</title>
-    <link href="https://www.lesswrong.com/posts/uJGYGvSnfkAvJo5Ag/nsa-urges-post-quantum-cryptography-asap"/>
-    <id>https://www.lesswrong.com/posts/uJGYGvSnfkAvJo5Ag/nsa-urges-post-quantum-cryptography-asap</id>
-    <updated>2026-12-02T19:36:39.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>A pretty strong bit of evidence for &quot;AIs recently showed that factorization and/or elliptic curves are in P&quot; (which doesn't mean that they have explicit practical algorithms yet, but learning they're in P even theoretically is a four-alarm fire for cryptography). Discuss</summary>
   </entry>
   <entry>
     <title>qwen-code v0.29.2 released</title>
@@ -115,13 +124,13 @@
     <summary>We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.</summary>
   </entry>
   <entry>
-    <title>Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree</id>
-    <updated>2026-12-02T20:59:22.000Z</updated>
+    <title>Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal</id>
+    <updated>2026-12-02T21:26:24.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Amazon.com Inc.’s $13 billion convertible bond sale joins a rush of tech firms knocking down long-held records in equity and equity-linked fundraising, adding to an already-historic campaign to fund a wave of artificial intelligence spending plans.</summary>
+    <summary>Brazilian alternative asset manager Patria Investments Ltd completed its acquisition of UnitedHealth Group Inc.’s healthcare businesses in Chile and Colombia in a deal valued at about $1 billion, expanding its regional presence as the US insurer retreats from South America.</summary>
   </entry>
   <entry>
     <title>transformers v5.25.1 released</title>
@@ -169,22 +178,22 @@
     <summary>arXiv:2612.00254v1 Announce Type: new Abstract: Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of papers from one search </summary>
   </entry>
   <entry>
-    <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
-    <link href="https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data"/>
-    <id>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data</id>
-    <updated>2026-12-02T19:30:57.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>Flock announces major staff reduction amid ongoing backlash</title>
+    <link href="https://therecord.media/flock-safety-cameras-layoffs"/>
+    <id>https://therecord.media/flock-safety-cameras-layoffs</id>
+    <updated>2026-12-02T21:30:00.000Z</updated>
+    <author><name>The Record</name></author>
     <category term="CYBER THREATS"/>
-    <summary>Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]</summary>
+    <summary>Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.</summary>
   </entry>
   <entry>
-    <title>Expect Pause In New Data Center Builds: Grippi</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-02/expect-pause-in-new-data-center-builds-grippi-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-02/expect-pause-in-new-data-center-builds-grippi-video</id>
-    <updated>2026-12-02T20:35:04.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Cognex Completes $500 Million Acquisition of RealSense, Intel's Former Depth-Camera Unit</title>
+    <link href="https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition"/>
+    <id>https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition</id>
+    <updated>2026-12-02T16:33:41.000Z</updated>
+    <author><name>Humanoids Daily</name></author>
     <category term="FUNDING &amp; DEALS"/>
-    <summary>Kristy Grippi, head of equity capital markets at Evercore, joins Dani Burger on “Bloomberg Deals.” They discuss the massive IPOs in 2026, the pipeline for 2027, and industrials. (Source: Bloomberg)</summary>
+    <summary>The machine-vision company closed its all-cash deal for the depth-camera maker that Intel spun out in July 2025. RealSense keeps its brand and its Haifa engineering team, and drops plans for a 2028 IPO.</summary>
   </entry>
   <entry>
     <title>Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions</title>
@@ -194,15 +203,6 @@
     <author><name>Interconnects (Lambert)</name></author>
     <category term="ANALYSIS"/>
     <summary>Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.</summary>
-  </entry>
-  <entry>
-    <title>Cognex Completes $500 Million Acquisition of RealSense, Intel's Former Depth-Camera Unit</title>
-    <link href="https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition"/>
-    <id>https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition</id>
-    <updated>2026-12-02T16:33:41.000Z</updated>
-    <author><name>Humanoids Daily</name></author>
-    <category term="ROBOTICS"/>
-    <summary>The machine-vision company closed its all-cash deal for the depth-camera maker that Intel spun out in July 2025. RealSense keeps its brand and its Haifa engineering team, and drops plans for a 2028 IPO.</summary>
   </entry>
   <entry>
     <title>NSA urges a faster shift to post-quantum cryptography for national security systems, saying adversaries are already collecting encrypted data to decrypt later (David DiMolfetta/Nextgov/FCW)</title>
@@ -223,13 +223,22 @@
     <summary>Genesis Molecular AI is expanding its ongoing partnership with the pharma company Gilead Sciences, in a further sign of the boom in efforts to use AI for drug discovery . Under their agreement, San Mateo, Calif.-based Genesis will receive $25 million upfront from Gilead for doing preliminary work ...</summary>
   </entry>
   <entry>
-    <title>Sources: Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity (Bloomberg)</title>
-    <link href="https://www.techmeme.com/261202/p35"/>
-    <id>https://www.techmeme.com/261202/p35</id>
-    <updated>2026-12-02T19:40:01.000Z</updated>
+    <title>California sues Kalshi, saying it violates state penal law by engaging in illegal sports betting and bookmaking; Kalshi estimates it has ~3M users in the state (Jonathan Stempel/Reuters)</title>
+    <link href="https://www.techmeme.com/261202/p38"/>
+    <id>https://www.techmeme.com/261202/p38</id>
+    <updated>2026-12-02T21:30:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Bloomberg : Sources: Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity — Meta Platforms Inc. is nearing a deal to rent artificial intelligence chips from Crux AI, the computing company backed by Blackstone Inc …</summary>
+    <summary>Jonathan Stempel / Reuters : California sues Kalshi, saying it violates state penal law by engaging in illegal sports betting and bookmaking; Kalshi estimates it has ~3M users in the state — California sued Kalshi on Wednesday for allegedly flouting its gambling laws, becoming the latest and largest US state to sue the</summary>
+  </entry>
+  <entry>
+    <title>b12932: ggml : rename the mul_mat scale arguments after their operands (#33431)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12932"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12932</id>
+    <updated>2026-12-02T08:55:34.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they scale instead: scale_a and scale_b, scale_as and scale_b. This matches the internal ggml_get_src_scale(op, i) help</summary>
   </entry>
   <entry>
     <title>AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data</title>
@@ -238,16 +247,7 @@
     <updated>2026-12-02T18:55:15.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by ThelastfingerofH to localllama 3 points | 2 comments https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063</summary>
-  </entry>
-  <entry>
-    <title>Hardware priorities for running models locally</title>
-    <link href="https://sh.itjust.works/post/70835393"/>
-    <id>https://sh.itjust.works/post/70835393</id>
-    <updated>2026-12-02T20:21:04.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>submitted by rustydrd to localllama 3 points | 3 comments I’m currently looking for a new laptop that I would like to use for running local models for certain work tasks. I am currently using subscriptions, and local models will be new to me, so I know little about what hardware to prioritize to make this somewhat futu</summary>
+    <summary>submitted by ThelastfingerofH to localllama 5 points | 4 comments https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063</summary>
   </entry>
   <entry>
     <title>Devin Gets a GPU</title>
@@ -268,12 +268,12 @@
     <summary>We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost.</summary>
   </entry>
   <entry>
-    <title>Huang vows to ‘keep national security in mind’ after Washington grilling</title>
-    <link href="https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1</id>
-    <updated>2026-12-02T21:01:18.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Duffy Says More L3Harris Oversight Needed After FAA Outage</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/duffy-says-l3harris-oversight-needed-after-faa-outage-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/duffy-says-l3harris-oversight-needed-after-faa-outage-video</id>
+    <updated>2026-12-02T21:39:55.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy</summary>
+    <summary>Transportation Secretary Sean Duffy told senators that the FAA needs to improve its oversight of contractors such as L3Harris after an equipment failure prompted a nationwide grounding of flights last month. (Source: Bloomberg)</summary>
   </entry>
 </feed>
