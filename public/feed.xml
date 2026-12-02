@@ -5,12 +5,12 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-02T14:09:00.940Z</updated>
+  <updated>2026-12-02T14:10:03.754Z</updated>
   <entry>
     <title>llama.cpp b12927 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12927"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12927</id>
-    <updated>2026-12-02T14:08:25.000Z</updated>
+    <updated>2026-12-02T14:09:47.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
     <summary>CUDA: fix grid-stride loop step in k_get_rows ( #33140 ) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iterations and overlapping writes when ne00  — Also covered by: ggml-org/whisper.cpp</summary>
