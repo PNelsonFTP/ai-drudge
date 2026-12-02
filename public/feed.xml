@@ -5,24 +5,33 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-02T14:10:03.754Z</updated>
+  <updated>2026-12-02T15:08:41.717Z</updated>
   <entry>
     <title>llama.cpp b12927 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12927"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12927</id>
-    <updated>2026-12-02T14:09:47.000Z</updated>
+    <updated>2026-12-02T14:11:25.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
     <summary>CUDA: fix grid-stride loop step in k_get_rows ( #33140 ) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iterations and overlapping writes when ne00  — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
-    <title>Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</title>
-    <link href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents"/>
-    <id>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents</id>
-    <updated>2026-12-02T13:00:00.000Z</updated>
+    <title>Bringing dots to more people in ChatGPT</title>
+    <link href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
+    <id>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</id>
+    <updated>2026-12-02T00:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+    <link href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"/>
+    <id>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus</id>
+    <updated>2026-12-02T14:35:00.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.</summary>
+    <summary>OpenAI is also updating ChatGPT mobile app's design with a tab for dots — Also covered by: Bloomberg Tech</summary>
   </entry>
   <entry>
     <title>Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding</title>
@@ -43,30 +52,12 @@
     <summary>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</summary>
   </entry>
   <entry>
-    <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
-    <link href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates"/>
-    <id>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates</id>
-    <updated>2026-12-01T21:59:05.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...] — Also covered by: The Hacker News</summary>
-  </entry>
-  <entry>
-    <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-    <link href="https://huggingface.co/blog/allenai/dr-tulu2"/>
-    <id>https://huggingface.co/blog/allenai/dr-tulu2</id>
-    <updated>2026-12-01T15:56:55.000Z</updated>
-    <author><name>Hugging Face Blog</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Also covered by: Ai2 (Allen Institute)</summary>
-  </entry>
-  <entry>
     <title>qwen-code v0.29.2 released</title>
     <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2"/>
     <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2</id>
     <updated>2026-12-02T00:55:24.000Z</updated>
     <author><name>QwenLM/qwen-code</name></author>
-    <category term="MODEL RELEASES"/>
+    <category term="GITHUB REPOS"/>
     <summary>Highlights New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. ( #18674 ) Web Shell Settings → Models now supports per-model thinking, effort and context window defaults, with source display and reset to inherit. ( #18529 ) Independent to — Also covered by: anthropics/claude-code, QwenLM/qwen-code</summary>
   </entry>
   <entry>
@@ -79,22 +70,21 @@
     <summary>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
   </entry>
   <entry>
-    <title>Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028</title>
-    <link href="https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028"/>
-    <id>https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028</id>
-    <updated>2026-12-02T12:41:00.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
+    <link href="https://mistral.ai/news/keyrings-textorca-watermark"/>
+    <id>https://mistral.ai/news/keyrings-textorca-watermark</id>
+    <updated>2026-12-02T10:46:44.000Z</updated>
+    <author><name>Mistral AI</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The ar</summary>
   </entry>
   <entry>
-    <title>Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app (Jack Ewing/New York Times)</title>
-    <link href="https://www.techmeme.com/261202/p15"/>
-    <id>https://www.techmeme.com/261202/p15</id>
-    <updated>2026-12-02T13:15:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>AWS is making Anthropic Claude available on-premises for the first time</title>
+    <link href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"/>
+    <id>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</id>
+    <updated>2026-12-02T14:00:00.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Jack Ewing / New York Times : Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app — Autonomous transportation is becoming commonplace, at least in cities that don't have severe winters like Las Vegas, which will no</summary>
+    <summary>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.</summary>
   </entry>
   <entry>
     <title>transformers v5.25.0 released</title>
@@ -106,13 +96,13 @@
     <summary>Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters an</summary>
   </entry>
   <entry>
-    <title>2027 Growth Slowing Down, Not Collapsing, Goldman’s Oppenheimer Says</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-02/2027-growth-slowing-down-not-collapsing-goldman-sachs-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-02/2027-growth-slowing-down-not-collapsing-goldman-sachs-video</id>
-    <updated>2026-12-02T13:55:22.000Z</updated>
+    <title>David Rubenstein Reflects on Warren Buffett's Legacy</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/david-rubenstein-reflects-on-warren-buffett-s-legacy-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/david-rubenstein-reflects-on-warren-buffett-s-legacy-video</id>
+    <updated>2026-12-02T14:41:27.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Peter Oppenheimer, chief global equity strategist at Goldman Sachs, sees the backdrop for 2027 “reasonably constructive for risk assets overall” as he expects growth to slow in his outlook for the year ahead. (Source: Bloomberg)</summary>
+    <summary>David Rubenstein, Carlyle Group co-chairman and host of &quot;The David Rubenstein Show,&quot; reflects on the legacy of Warren Buffett. Speaking on &quot;Bloomberg Surveillance,&quot; Rubenstein says, &quot;We'll never see somebody quite like him again.&quot; (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>pull_request_target enforcement begins December 2</title>
@@ -122,6 +112,15 @@
     <author><name>GitHub Copilot Changelog</name></author>
     <category term="PRODUCTS"/>
     <summary>Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog .</summary>
+  </entry>
+  <entry>
+    <title>Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028</title>
+    <link href="https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028"/>
+    <id>https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028</id>
+    <updated>2026-12-02T12:41:00.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="HARDWARE"/>
+    <summary>AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The ar</summary>
   </entry>
   <entry>
     <title>Learning Latent Moral Endorsement</title>
@@ -142,22 +141,21 @@
     <summary>arXiv:2612.00254v1 Announce Type: new Abstract: Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of papers from one search </summary>
   </entry>
   <entry>
-    <title>German public transportation apps disrupted for week after suspected cyberattack</title>
-    <link href="https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted"/>
-    <id>https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted</id>
-    <updated>2026-12-02T13:39:00.000Z</updated>
+    <title>AI cyberattacks are getting more capable, warns UK security institute</title>
+    <link href="https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra"/>
+    <id>https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra</id>
+    <updated>2026-12-02T14:02:00.000Z</updated>
     <author><name>The Record</name></author>
     <category term="CYBER THREATS"/>
-    <summary>INIT Cloud Solutions, the technology company behind some major German transportation ticketing services, confirmed a security incident.</summary>
+    <summary>Britain’s AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra in its cyber range and they solved the challenge &quot;in every completed run.&quot;</summary>
   </entry>
   <entry>
-    <title>HPE warns of hardcoded credentials in Networking COP platform</title>
-    <link href="https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials"/>
-    <id>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials</id>
-    <updated>2026-12-02T11:31:04.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>Content authenticity and detection tools for generative AI transparency</title>
+    <link href="https://mistral.ai/news/content-authenticity"/>
+    <id>https://mistral.ai/news/content-authenticity</id>
+    <updated>2026-12-02T10:43:32.000Z</updated>
+    <author><name>Mistral AI</name></author>
     <category term="CYBER DEFENSE"/>
-    <summary>Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]</summary>
   </entry>
   <entry>
     <title>Biotech Megarounds Are On The Rise, Boosted By AI</title>
@@ -178,40 +176,22 @@
     <summary>Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video dem</summary>
   </entry>
   <entry>
-    <title>RealSense left one big company. Why is it joining another?</title>
-    <link href="https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another"/>
-    <id>https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another</id>
-    <updated>2026-12-02T13:00:33.000Z</updated>
-    <author><name>The Robot Report</name></author>
+    <title>Metalcasting startup Rangeview, which uses robotic automation and 3D-prints molds to bypass steel dies and cut lead times, raised a $43M Series A led by Sequoia (Morgan Chittum/Fortune)</title>
+    <link href="https://www.techmeme.com/261202/p21"/>
+    <id>https://www.techmeme.com/261202/p21</id>
+    <updated>2026-12-02T14:25:00.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="ROBOTICS"/>
-    <summary>Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028. The post RealSense left one big company. Why is it joining another? appeared first on The Robot Report .</summary>
+    <summary>Morgan Chittum / Fortune : Metalcasting startup Rangeview, which uses robotic automation and 3D-prints molds to bypass steel dies and cut lead times, raised a $43M Series A led by Sequoia — Morgan Chittum here. Rangeview founder Cameron Schiller is, for lack of a better phrase, an “old soul.”</summary>
   </entry>
   <entry>
-    <title>Kvantify Launches Qrunch 2 to Advance Quantum-Enabled Applications for Drug Discovery</title>
-    <link href="https://thequantuminsider.com/2026/12/02/kvantify-launches-qrunch-2-nvidia-gpu-acceleration"/>
-    <id>https://thequantuminsider.com/2026/12/02/kvantify-launches-qrunch-2-nvidia-gpu-acceleration</id>
-    <updated>2026-12-02T12:52:34.000Z</updated>
+    <title>Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research</title>
+    <link href="https://thequantuminsider.com/2026/12/02/haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-tolerant-quantum-applications-research"/>
+    <id>https://thequantuminsider.com/2026/12/02/haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-tolerant-quantum-applications-research</id>
+    <updated>2026-12-02T14:18:46.000Z</updated>
     <author><name>The Quantum Insider</name></author>
     <category term="QUANTUM"/>
-    <summary>Insider Brief PRESS RELEASE — Kvantify today launched Qrunch 2, the latest version of its software for applying quantum computing to molecular discovery. Qrunch 2 provides GPU-acceleration for quantum algorithms for chemistry, by leveraging the NVIDIA cuQuantum SDK. Kvantify and Servier will use Qrunch 2 to explore how</summary>
-  </entry>
-  <entry>
-    <title>ollama v0.40.20 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</id>
-    <updated>2026-12-02T03:37:31.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>What's Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0</summary>
-  </entry>
-  <entry>
-    <title>Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment</title>
-    <link href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment"/>
-    <id>https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment</id>
-    <updated>2026-12-02T12:42:42.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that h</summary>
+    <summary>Insider Brief PRESS RELEASE — Haiqu today announced the release of Orqid, a software toolkit that makes it faster and easier for researchers to combine quantum error correction (QEC) codes with algorithms and test how they will perform on near-term quantum hardware. QEC is widely seen as essential for building fault-to</summary>
   </entry>
   <entry>
     <title>Ora, which helps websites optimize their infrastructure for AI agents, emerges from stealth with $75M across seed and Series A at a $435M post-money valuation (Jagmeet Singh/TechCrunch)</title>
@@ -221,15 +201,6 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Jagmeet Singh / TechCrunch : Ora, which helps websites optimize their infrastructure for AI agents, emerges from stealth with $75M across seed and Series A at a $435M post-money valuation — As Silicon Valley races to build more capable AI agents, the internet itself needs to adapt to let them complete tasks on users' b</summary>
-  </entry>
-  <entry>
-    <title>Prepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027 (Maria Curi/Axios)</title>
-    <link href="https://www.techmeme.com/261202/p19"/>
-    <id>https://www.techmeme.com/261202/p19</id>
-    <updated>2026-12-02T14:01:43.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Maria Curi / Axios : Prepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027 — Sen. Bernie Sanders (I-Vt.) will declare AI a national emergency on the Senate floor Wednesday and call for immediate action …</summary>
   </entry>
   <entry>
     <title>b12928: CUDA: do not use __restrict__ in FA vec helpers with PDL (#33384)</title>
@@ -250,30 +221,57 @@
     <summary>add: model clef-omni Co-authored-by: WestWaters 100190545+WestWaters@users.noreply.github.com add: has_lm_head to prevent double loading output.weight fix: potential key/index error in _load_clef_hparams remove: trailing ggml_build_forward_expand(gf, cur), fix: provenance comment add: test_decision_media_order to show </summary>
   </entry>
   <entry>
+    <title>OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</title>
+    <link href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers"/>
+    <id>https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers</id>
+    <updated>2026-12-02T14:43:22.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthr</summary>
+  </entry>
+  <entry>
+    <title>Fed Shouldn’t Let the Economy ‘Rip’: Bill Dudley</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/fed-shouldn-t-let-the-economy-rip-bill-dudley-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/fed-shouldn-t-let-the-economy-rip-bill-dudley-video</id>
+    <updated>2026-12-02T14:27:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Bill Dudley, former New York Fed President and Bloomberg Opinion columnist, discusses the reasons why the Federal Reserve should hike rates at this month’s meeting and the importance of communication from Chairman Kevin Warsh. His opinions are his own (Source: Bloomberg)</summary>
+  </entry>
+  <entry>
+    <title>2027 Growth Slowing Down, Not Collapsing, Goldman’s Oppenheimer Says</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/2027-growth-slowing-down-not-collapsing-goldman-sachs-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/2027-growth-slowing-down-not-collapsing-goldman-sachs-video</id>
+    <updated>2026-12-02T13:55:22.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Peter Oppenheimer, chief global equity strategist at Goldman Sachs, sees the backdrop for 2027 “reasonably constructive for risk assets overall” as he expects growth to slow in his outlook for the year ahead. (Source: Bloomberg)</summary>
+  </entry>
+  <entry>
     <title>Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work</title>
     <link href="https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model"/>
     <id>https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model</id>
     <updated>2026-12-02T13:42:13.000Z</updated>
     <author><name>MarkTechPost</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
+    <category term="RESEARCH"/>
     <summary>Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existing business agent sy</summary>
   </entry>
   <entry>
-    <title>Política migratoria de Trump causaría primera caída poblacional en la historia de EE.UU.</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-02/politica-migratoria-de-trump-causaria-primera-caida-poblacional-en-la-historia-de-ee-uu"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-02/politica-migratoria-de-trump-causaria-primera-caida-poblacional-en-la-historia-de-ee-uu</id>
-    <updated>2026-12-02T13:54:27.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>¿Por qué EE.UU. podría perder población décadas antes de lo proyectado? El Censo preveía que no ocurriría antes de 2081. Las políticas migratorias de Trump adelantarían el escenario. (Source: Bloomberg)</summary>
+    <title>NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit</title>
+    <link href="https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"/>
+    <id>https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26</id>
+    <updated>2026-12-01T22:12:59.000Z</updated>
+    <author><name>NVIDIA Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing,</summary>
   </entry>
   <entry>
-    <title>French Conservative’s Rise Shifts Investors’ Election Calculus</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-02/french-conservative-s-rise-shifts-investors-election-calculus"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-02/french-conservative-s-rise-shifts-investors-election-calculus</id>
-    <updated>2026-12-02T13:50:50.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>A jump in polling for French conservative candidate David Lisnard is shaking up a presidential race so far dominated by political extremists, fueling a rebound in the country’s bonds.</summary>
+    <title>How Nordic Semiconductor is Building the Complete Wireless IoT Solution</title>
+    <link href="https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution"/>
+    <id>https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution</id>
+    <updated>2026-12-02T14:53:12.000Z</updated>
+    <author><name>EE Times</name></author>
+    <category term="HARDWARE"/>
+    <summary>Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times .</summary>
   </entry>
 </feed>
