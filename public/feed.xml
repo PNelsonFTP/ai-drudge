@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-02T03:08:35.339Z</updated>
+  <updated>2026-12-02T04:17:15.083Z</updated>
+  <entry>
+    <title>llama.cpp b12918 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12918"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12918</id>
+    <updated>2026-12-02T04:17:03.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>ggml-cuda : optimize mmvq nwarps for Pascal DP4A ( #25479 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/75006763 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu  — Also covered by: ggml-org/whisper.cpp</summary>
+  </entry>
   <entry>
     <title>Warren Buffett, the billionaire sage of investing, dies at age 96</title>
     <link href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"/>
@@ -14,15 +23,6 @@
     <author><name>CNBC Tech</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. — Also covered by: The Information</summary>
-  </entry>
-  <entry>
-    <title>llama.cpp b12913 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12913"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12913</id>
-    <updated>2026-12-02T03:00:44.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC 0 ( #33313 ) FlushVA encodes numlines - 1 in 4 bits (max 16 lines), so the 32-line Q4_0 panel flush in mul_mat_Q4_0_matrix_engine silently dropped lines 16..31. Add flush_to_l2_multi() in platform.h to chunk flushes by 16. L2-SCP also persists across — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>US parents sue Google to ‘eliminate’ Gemini AI technology from schools</title>
@@ -88,15 +88,6 @@
     <summary>Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder appeared first on Mar — Also covered by: Mistral AI</summary>
   </entry>
   <entry>
-    <title>Preventing AI research sabotage will be very hard</title>
-    <link href="https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will"/>
-    <id>https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will</id>
-    <updated>2026-12-02T02:08:29.000Z</updated>
-    <author><name>Redwood Research</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>AIs might want to sabotage our safety research. I don't think we'd be able to stop them. — Also covered by: LessWrong</summary>
-  </entry>
-  <entry>
     <title>People must remain in control of the future</title>
     <link href="https://openai.com/index/people-must-remain-in-control-of-the-future"/>
     <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
@@ -106,13 +97,13 @@
     <summary>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.20-rc1 released</title>
+    <title>ollama v0.40.20 released</title>
     <link href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1"/>
     <id>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</id>
-    <updated>2026-12-02T02:51:56.000Z</updated>
+    <updated>2026-12-02T03:37:31.000Z</updated>
     <author><name>ollama/ollama</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>MLX: version bump ( #20088 )</summary>
+    <summary>What's Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0</summary>
   </entry>
   <entry>
     <title>transformers v5.25.0 released</title>
@@ -142,13 +133,13 @@
     <summary>NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing,</summary>
   </entry>
   <entry>
-    <title>Why 2028 will be the AI election</title>
-    <link href="https://www.transformernews.ai/p/why-2028-will-be-the-ai-election"/>
-    <id>https://www.transformernews.ai/p/why-2028-will-be-the-ai-election</id>
-    <updated>2026-12-01T15:18:16.000Z</updated>
-    <author><name>Transformer</name></author>
+    <title>Working with agents on novel research tasks with tight deadlines</title>
+    <link href="https://www.lesswrong.com/posts/eYDkbCKEwcwZvN8D6/working-with-agents-on-novel-research-tasks-with-tight"/>
+    <id>https://www.lesswrong.com/posts/eYDkbCKEwcwZvN8D6/working-with-agents-on-novel-research-tasks-with-tight</id>
+    <updated>2026-12-02T04:00:58.000Z</updated>
+    <author><name>LessWrong</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>AI will define 2028 — and every candidate needs an answer</summary>
+    <summary>My Inkhaven post for today was going to be an analysis of certain elements of song structure in popular music. However, I dramatically overestimated the quality of state-of-the-art tooling for programmatically performing that analysis. I also ran into a problem that occurs moderately frequently in my day-to-day job: ag</summary>
   </entry>
   <entry>
     <title>Answering your questions about Anthropic's lattice cryptography results</title>
@@ -238,7 +229,16 @@
     <updated>2026-12-02T01:31:15.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by grillgamesh to localllama 3 points | 9 comments I come to you now at a dire time. I have been faffing about with local LLMs, and cannot for the life of me get them to go above 8 tokens/sec. I know in theory this hardware is capable of ~40-50ish tokens/sec. System Info: OS: Win11 build… whatever’s the lates</summary>
+    <summary>submitted by grillgamesh to localllama 5 points | 13 comments I come to you now at a dire time. I have been faffing about with local LLMs, and cannot for the life of me get them to go above 8 tokens/sec. I know in theory this hardware is capable of ~40-50ish tokens/sec. System Info: OS: Win11 build… whatever’s the late</summary>
+  </entry>
+  <entry>
+    <title>Training-Free Sparse Attention for Qwen3.5, Qwen3.5MoE, Nemotron3.5Lightning</title>
+    <link href="https://sh.itjust.works/post/70789358"/>
+    <id>https://sh.itjust.works/post/70789358</id>
+    <updated>2026-12-01T23:17:21.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by pepperfree to localllama 5 points | 0 comments https://github.com/pfnet-research/semantic-block-sparse-attention</summary>
   </entry>
   <entry>
     <title>AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work</title>
@@ -259,21 +259,21 @@
     <summary>Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidi</summary>
   </entry>
   <entry>
-    <title>Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields</id>
-    <updated>2026-12-02T03:01:18.000Z</updated>
+    <title>Buffett’s Life Went Well Beyond Investing</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/opinion-buffett-s-life-went-well-beyond-investing-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/opinion-buffett-s-life-went-well-beyond-investing-video</id>
+    <updated>2026-12-02T03:32:30.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.</summary>
+    <summary>No one won as big or for as long as Warren Buffett. The Oracle of Omaha spent his life showing that you don’t need a fancy Wall Street address to be a great investor, Bloomberg Opinion columnist Nir Kaissar explains. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope</id>
-    <updated>2026-12-02T02:56:27.000Z</updated>
+    <title>Zip Shares Slump on Payment Firm’s Plan to Spin Off US Business</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-02/zip-shares-slump-on-payment-firm-s-plan-to-spin-off-us-business"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-02/zip-shares-slump-on-payment-firm-s-plan-to-spin-off-us-business</id>
+    <updated>2026-12-02T03:17:38.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.</summary>
+    <summary>Shares of Australian payments firm Zip Co. slumped after the company said it’s considering listing its US business on the Nasdaq after a demerger.</summary>
   </entry>
 </feed>
