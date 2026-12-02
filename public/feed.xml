@@ -5,24 +5,33 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-01T21:26:12.963Z</updated>
+  <updated>2026-12-02T03:08:35.339Z</updated>
   <entry>
-    <title>Amazon Launches Open-Weight AI Model</title>
-    <link href="https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model"/>
-    <id>https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model</id>
-    <updated>2026-12-01T21:03:34.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>Warren Buffett, the billionaire sage of investing, dies at age 96</title>
+    <link href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"/>
+    <id>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</id>
+    <updated>2026-12-02T01:10:27.000Z</updated>
+    <author><name>CNBC Tech</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Amazon is jumping into the open-source AI sector, it announced at Amazon Web Services’ annual Re:Invent conference in Las Vegas. Amazon is launching an open-weight agentic reasoning model called Ergo in an effort to compete with Chinese-developed open-source models that have drawn a following ... — Also covered by: Reuters AI (Google News), Wired AI</summary>
+    <summary>An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. — Also covered by: The Information</summary>
   </entry>
   <entry>
-    <title>llama.cpp b12905 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12905"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12905</id>
-    <updated>2026-12-01T21:18:43.000Z</updated>
+    <title>llama.cpp b12913 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12913"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12913</id>
+    <updated>2026-12-02T03:00:44.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>cuda : use dst strides in unary_op_kernel_strided ( #33322 ) Index dst via dst-&gt;nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding. Assisted-by: Antigravity Website: https://llama.app Attest — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC 0 ( #33313 ) FlushVA encodes numlines - 1 in 4 bits (max 16 lines), so the 32-line Q4_0 panel flush in mul_mat_Q4_0_matrix_engine silently dropped lines 16..31. Add flush_to_l2_multi() in platform.h to chunk flushes by 16. L2-SCP also persists across — Also covered by: ggml-org/whisper.cpp</summary>
+  </entry>
+  <entry>
+    <title>US parents sue Google to ‘eliminate’ Gemini AI technology from schools</title>
+    <link href="https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"/>
+    <id>https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools</id>
+    <updated>2026-12-02T02:38:36.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an  — Also covered by: Reuters AI (Google News)</summary>
   </entry>
   <entry>
     <title>There’s a lot of open-source robotics data all of a sudden</title>
@@ -43,6 +52,15 @@
     <summary>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</summary>
   </entry>
   <entry>
+    <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
+    <link href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates"/>
+    <id>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates</id>
+    <updated>2026-12-01T21:59:05.000Z</updated>
+    <author><name>BleepingComputer</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...] — Also covered by: The Hacker News</summary>
+  </entry>
+  <entry>
     <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
     <link href="https://huggingface.co/blog/allenai/dr-tulu2"/>
     <id>https://huggingface.co/blog/allenai/dr-tulu2</id>
@@ -50,6 +68,15 @@
     <author><name>Hugging Face Blog</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Also covered by: Ai2 (Allen Institute)</summary>
+  </entry>
+  <entry>
+    <title>qwen-code v0.29.2 released</title>
+    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2"/>
+    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2</id>
+    <updated>2026-12-02T00:55:24.000Z</updated>
+    <author><name>QwenLM/qwen-code</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Highlights New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. ( #18674 ) Web Shell Settings → Models now supports per-model thinking, effort and context window defaults, with source display and reset to inherit. ( #18529 ) Independent to — Also covered by: anthropics/claude-code, QwenLM/qwen-code</summary>
   </entry>
   <entry>
     <title>Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder</title>
@@ -61,6 +88,15 @@
     <summary>Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder appeared first on Mar — Also covered by: Mistral AI</summary>
   </entry>
   <entry>
+    <title>Preventing AI research sabotage will be very hard</title>
+    <link href="https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will"/>
+    <id>https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will</id>
+    <updated>2026-12-02T02:08:29.000Z</updated>
+    <author><name>Redwood Research</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>AIs might want to sabotage our safety research. I don't think we'd be able to stop them. — Also covered by: LessWrong</summary>
+  </entry>
+  <entry>
     <title>People must remain in control of the future</title>
     <link href="https://openai.com/index/people-must-remain-in-control-of-the-future"/>
     <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
@@ -70,22 +106,13 @@
     <summary>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
   </entry>
   <entry>
-    <title>Mistral releases its first open multimodal embedding model and it rivals systems six times its size</title>
-    <link href="https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size"/>
-    <id>https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size</id>
-    <updated>2026-12-01T21:12:55.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>ollama v0.40.20-rc1 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</id>
+    <updated>2026-12-02T02:51:56.000Z</updated>
+    <author><name>ollama/ollama</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .</summary>
-  </entry>
-  <entry>
-    <title>AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)</title>
-    <link href="https://www.techmeme.com/261201/p47"/>
-    <id>https://www.techmeme.com/261201/p47</id>
-    <updated>2026-12-01T21:10:00.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Mark Sullivan / Fast Company : AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview — With AWS Greenlight, Amazon is betting that mathematical proofs can give businesses the confidence to entrust AI agents with crit</summary>
+    <summary>MLX: version bump ( #20088 )</summary>
   </entry>
   <entry>
     <title>transformers v5.25.0 released</title>
@@ -97,22 +124,22 @@
     <summary>Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters an</summary>
   </entry>
   <entry>
-    <title>South Africa Central Bank Moves to Unlock Billions for Short-Term Funding</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding</id>
-    <updated>2026-12-01T20:02:27.000Z</updated>
+    <title>Warren Buffet's Japan Investment Legacy</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video</id>
+    <updated>2026-12-02T02:54:49.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets.</summary>
+    <summary>In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</title>
-    <link href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"/>
-    <id>https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai</id>
-    <updated>2026-12-01T18:00:22.000Z</updated>
+    <title>NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit</title>
+    <link href="https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"/>
+    <id>https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26</id>
+    <updated>2026-12-01T22:12:59.000Z</updated>
     <author><name>NVIDIA Blog</name></author>
-    <category term="HARDWARE"/>
-    <summary>Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to N</summary>
+    <category term="PRODUCTS"/>
+    <summary>NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing,</summary>
   </entry>
   <entry>
     <title>Why 2028 will be the AI election</title>
@@ -133,40 +160,49 @@
     <summary>Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for thos</summary>
   </entry>
   <entry>
-    <title>Canada says AI-driven attack breached its export permit system</title>
-    <link href="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system"/>
-    <id>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system</id>
-    <updated>2026-12-01T18:07:57.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="CYBER THREATS"/>
-    <summary>Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]</summary>
-  </entry>
-  <entry>
-    <title>Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)</title>
-    <link href="https://www.techmeme.com/261201/p46"/>
-    <id>https://www.techmeme.com/261201/p46</id>
-    <updated>2026-12-01T20:55:01.000Z</updated>
+    <title>Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)</title>
+    <link href="https://www.techmeme.com/261201/p58"/>
+    <id>https://www.techmeme.com/261201/p58</id>
+    <updated>2026-12-02T00:55:01.000Z</updated>
     <author><name>Techmeme</name></author>
-    <category term="FUNDING &amp; DEALS"/>
-    <summary>J.D. Capelouto / Semafor : Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation — AI startup Kernel, which makes cloud-based browsers for AI agents to navigate websites and complete tasks, has secured $60 million …</summary>
+    <category term="CYBER THREATS"/>
+    <summary>Christopher Nardi / National Post : Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach — OTTAWA — Hackers managed to steal at least 125,000 files from an export permit system filled with sensitive commercial and mil</summary>
   </entry>
   <entry>
-    <title>AT Protocol: The Spaces Public Beta is Now Live</title>
-    <link href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces"/>
-    <id>https://simonwillison.net/2026/Dec/1/at-protocol-spaces</id>
-    <updated>2026-12-01T20:48:54.000Z</updated>
+    <title>Pushing the Boundaries of PPL: EDR Tampering via PPLhost</title>
+    <link href="https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost"/>
+    <id>https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost</id>
+    <updated>2026-12-01T23:00:43.000Z</updated>
+    <author><name>Palo Alto Unit 42</name></author>
+    <category term="CYBER DEFENSE"/>
+    <summary>We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .</summary>
+  </entry>
+  <entry>
+    <title>Drone Startup Chaos Industries in Talks for $8.25 Billion Valuation</title>
+    <link href="https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation"/>
+    <id>https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation</id>
+    <updated>2026-12-02T00:42:20.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="FUNDING &amp; DEALS"/>
+    <summary>Chaos Industries, a startup making networks of radar systems and autonomous drones that can intercept unmanned aircraft, is in talks to raise around $750 million at a valuation of $8.25 billion after the investment, according to two people with knowledge of the fundraise. Existing investor Valor Equity Partners is in t</summary>
+  </entry>
+  <entry>
+    <title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
+    <link href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"/>
+    <id>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</id>
+    <updated>2026-12-01T23:59:01.000Z</updated>
     <author><name>Simon Willison</name></author>
     <category term="ANALYSIS"/>
-    <summary>AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively </summary>
+    <summary>Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video dem</summary>
   </entry>
   <entry>
-    <title>Lute Raises $20 Million to Train Robot Models That Use Touch</title>
-    <link href="https://www.humanoidsdaily.com/news/lute-20-million-seed-tactile-robot-models"/>
-    <id>https://www.humanoidsdaily.com/news/lute-20-million-seed-tactile-robot-models</id>
-    <updated>2026-12-01T12:39:51.000Z</updated>
-    <author><name>Humanoids Daily</name></author>
+    <title>NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines</title>
+    <link href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"/>
+    <id>https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian</id>
+    <updated>2026-12-02T01:19:00.000Z</updated>
+    <author><name>NVIDIA Blog</name></author>
     <category term="ROBOTICS"/>
-    <summary>The Warsaw and San Mateo startup, led by K-Scale Labs co-founder Paweł Budzianowski, builds its own tactile sensors to collect touch data. Its first video-action model, Lute-0, beat π0.5 on five retail tasks in internal tests and already runs at a large European parts distributor.</summary>
+    <summary>The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Ro</summary>
   </entry>
   <entry>
     <title>Q-CTRL Expands Fire Opal into Fault-Tolerant Quantum Computing</title>
@@ -178,57 +214,40 @@
     <summary>LOS ANGELES, Dec. 1, 2026 — Q-CTRL today announced the launch of Fire Opal FTQC, a modular software suite that extends Q-CTRL’s leadership in using software to improve quantum computer performance for the era of large-scale machines running quantum error correction. The first FTQC capability released is a new algorithm</summary>
   </entry>
   <entry>
-    <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
-    <link href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"/>
-    <id>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</id>
-    <updated>2026-12-01T17:01:46.000Z</updated>
-    <author><name>Google DeepMind Blog</name></author>
+    <title>Mistral releases its first open multimodal embedding model and it rivals systems six times its size</title>
+    <link href="https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size"/>
+    <id>https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size</id>
+    <updated>2026-12-01T21:12:55.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
+    <summary>Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .</summary>
   </entry>
   <entry>
-    <title>Accurate scientific data curation and citation verification with Google Antigravity</title>
-    <link href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"/>
-    <id>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity</id>
-    <updated>2026-12-01T16:58:29.000Z</updated>
-    <author><name>Google DeepMind Blog</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</summary>
+    <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
+    <link href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year"/>
+    <id>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year</id>
+    <updated>2026-12-01T21:31:12.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.</summary>
   </entry>
   <entry>
-    <title>CairnMark: localhost chat app for llama.cpp</title>
-    <link href="https://sh.itjust.works/post/70780011"/>
-    <id>https://sh.itjust.works/post/70780011</id>
-    <updated>2026-12-01T19:49:08.000Z</updated>
+    <title>LLM Speed Issues on RTX 2080 8GB</title>
+    <link href="https://sh.itjust.works/post/70794080"/>
+    <id>https://sh.itjust.works/post/70794080</id>
+    <updated>2026-12-02T01:31:15.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Primere to localllama 1 points | 2 comments https://github.com/CosmicLaca/CairnMark Browser chat app on 127.0.0.1, data stays local. It shows the request body, token meter, and time meter on every reply, lets you re-send a prompt to another model as response tabs, and can undo context compaction. MCP: llam</summary>
+    <summary>submitted by grillgamesh to localllama 3 points | 9 comments I come to you now at a dire time. I have been faffing about with local LLMs, and cannot for the life of me get them to go above 8 tokens/sec. I know in theory this hardware is capable of ~40-50ish tokens/sec. System Info: OS: Win11 build… whatever’s the lates</summary>
   </entry>
   <entry>
-    <title>Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open</title>
-    <link href="https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding"/>
-    <id>https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding</id>
-    <updated>2026-12-01T00:00:00.000Z</updated>
-    <author><name>vLLM Blog</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements that enable independent draft attention architectures.</summary>
-  </entry>
-  <entry>
-    <title>Chile Central Bank Chief Says She’ll Resign in February</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february</id>
-    <updated>2026-12-01T21:10:35.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Chile central bank chief Rosanna Costa submitted her resignation and will leave the post on February 3, the monetary authority said in a statement Tuesday.</summary>
-  </entry>
-  <entry>
-    <title>NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing</id>
-    <updated>2026-12-01T20:09:57.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>A New York City agency approved the first in a series of bond sales to rebuild an aging 2,000-unit public-housing complex in Manhattan’s Chelsea neighborhood.</summary>
+    <title>AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work</title>
+    <link href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview"/>
+    <id>https://www.infoq.com/news/2026/12/aws-strands-rust-preview</id>
+    <updated>2026-12-01T19:50:00.000Z</updated>
+    <author><name>InfoQ AI/ML</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, review</summary>
   </entry>
   <entry>
     <title>Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models</title>
@@ -236,43 +255,25 @@
     <id>https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models</id>
     <updated>2026-12-01T17:08:05.000Z</updated>
     <author><name>The Decoder</name></author>
-    <category term="RESEARCH"/>
+    <category term="AGENTS &amp; TOOLS"/>
     <summary>Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidi</summary>
   </entry>
   <entry>
-    <title>AMD launches new Ryzen 8000 APUs for the AM5 socket</title>
-    <link href="https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu"/>
-    <id>https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu</id>
-    <updated>2026-12-01T21:00:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.</summary>
+    <title>Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields</id>
+    <updated>2026-12-02T03:01:18.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.</summary>
   </entry>
   <entry>
-    <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
-    <link href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"/>
-    <id>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust</id>
-    <updated>2026-12-01T17:45:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours</title>
-    <link href="https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"/>
-    <id>https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours</id>
-    <updated>2026-12-01T18:07:21.000Z</updated>
-    <author><name>The Guardian AI</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to</summary>
-  </entry>
-  <entry>
-    <title>Metastable transport, a toy model of exploitation</title>
-    <link href="https://www.lesswrong.com/posts/C495rJsAbP4stW78d/metastable-transport-a-toy-model-of-exploitation-1"/>
-    <id>https://www.lesswrong.com/posts/C495rJsAbP4stW78d/metastable-transport-a-toy-model-of-exploitation-1</id>
-    <updated>2026-12-01T21:10:07.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Introduction This essay will put us abstractly in the role of exploiter. This is in order to understand how exploiters work, in order to become more resistant to them and to help others avoid being exploited. Now: Suppose you want to get Bob to do X. However, if Bob understood clearly right now what X is, he would defi</summary>
+    <title>China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope</id>
+    <updated>2026-12-02T02:56:27.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.</summary>
   </entry>
 </feed>
