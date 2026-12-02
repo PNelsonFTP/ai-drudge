@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-02T17:08:52.542Z</updated>
+  <updated>2026-12-02T17:32:51.939Z</updated>
   <entry>
-    <title>llama.cpp b12927 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12927"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12927</id>
-    <updated>2026-12-02T14:11:25.000Z</updated>
+    <title>llama.cpp b12929 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12929"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12929</id>
+    <updated>2026-12-02T07:15:58.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>CUDA: fix grid-stride loop step in k_get_rows ( #33140 ) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y blockDim.x + threadIdx.x)), so the loop stride must be 2 gridDim.y blockDim.x instead of gridDim.y blockDim.x to avoid redundant iterations and overlapping writes when ne00  — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>CUDA: reject non-contiguous src in XIELU and LEAKY_RELU supports_op (… — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
@@ -25,6 +25,15 @@
     <summary>Also covered by: Ai2 (Allen Institute)</summary>
   </entry>
   <entry>
+    <title>Huang Makes Surprise Appearance at Nvidia GTC</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video</id>
+    <updated>2026-12-02T17:28:57.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>“Always keep national security in mind.” Nvidia’s Jensen Huang unexpectedly turned up at the company’s annual GTC expo in Washington on Wednesday and took the stage, less than a day after being questioned for more than 11 hours by US lawmakers. (Source: Bloomberg) — Also covered by: WSJ Tech</summary>
+  </entry>
+  <entry>
     <title>Bringing dots to more people in ChatGPT</title>
     <link href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
     <id>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</id>
@@ -32,15 +41,6 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI and AWS expand partnership at re:Invent</title>
-    <link href="https://openai.com/index/openai-aws-reinvent-2026"/>
-    <id>https://openai.com/index/openai-aws-reinvent-2026</id>
-    <updated>2026-12-01T16:30:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</summary>
   </entry>
   <entry>
     <title>Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding</title>
@@ -70,13 +70,40 @@
     <summary>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
   </entry>
   <entry>
-    <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
-    <link href="https://mistral.ai/news/glm-5-4"/>
-    <id>https://mistral.ai/news/glm-5-4</id>
-    <updated>2026-12-02T05:19:19.000Z</updated>
-    <author><name>Mistral AI</name></author>
+    <title>transformers v5.25.1 released</title>
+    <link href="https://github.com/huggingface/transformers/releases/tag/v5.25.1"/>
+    <id>https://github.com/huggingface/transformers/releases/tag/v5.25.1</id>
+    <updated>2026-12-02T17:30:34.000Z</updated>
+    <author><name>huggingface/transformers</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.</summary>
+    <summary>Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: Honor tokenizer-configured control-token sanitization in chat templates ( #51599 ) by @younggyoseo Fix Gemma 4 per-layer inputs under tensor parallelism ( #51566 ) by @dacorvo Fix activate_past_recordi</summary>
+  </entry>
+  <entry>
+    <title>Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)</title>
+    <link href="https://www.techmeme.com/261202/p30"/>
+    <id>https://www.techmeme.com/261202/p30</id>
+    <updated>2026-12-02T17:25:01.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half — Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video …</summary>
+  </entry>
+  <entry>
+    <title>Devin Gets a GPU</title>
+    <link href="https://devin.ai/blog/devin-gets-a-gpu"/>
+    <id>https://devin.ai/blog/devin-gets-a-gpu</id>
+    <updated>2026-12-02T16:00:00.000Z</updated>
+    <author><name>Devin (Cognition)</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Today, we’re launching GPU support for Devin’s Cloud VMs. Teams working on graphics, game development, machine learning, or scientific workloads can use NVIDIA T4s directly in Devin Cloud.</summary>
+  </entry>
+  <entry>
+    <title>Nasdaq CEO Sees Busy 2027 After IPO Breather</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video</id>
+    <updated>2026-12-02T17:10:17.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Bloomberg News' Dani Burger sits down with Nasdaq Chair and CEO Adena Friedman as she approaches a decade at the helm of Nasdaq. The conversation comes amid momentum in the IPO market following the blockbuster public debuts of Anthropic and SpaceX. (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers for the first time, available via AWS' AI Factories and Bedrock (Julie Bort/TechCrunch)</title>
@@ -84,26 +111,17 @@
     <id>https://www.techmeme.com/261202/p26</id>
     <updated>2026-12-02T16:15:00.000Z</updated>
     <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
+    <category term="HARDWARE"/>
     <summary>Julie Bort / TechCrunch : AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers for the first time, available via AWS' AI Factories and Bedrock — Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers …</summary>
   </entry>
   <entry>
-    <title>transformers v5.25.0 released</title>
-    <link href="https://github.com/huggingface/transformers/releases/tag/v5.25.0"/>
-    <id>https://github.com/huggingface/transformers/releases/tag/v5.25.0</id>
-    <updated>2026-12-01T18:05:19.000Z</updated>
-    <author><name>huggingface/transformers</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters an</summary>
-  </entry>
-  <entry>
-    <title>Google’s former top scientist raises $1.2bn for AI start-up</title>
-    <link href="https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1</id>
-    <updated>2026-12-02T15:01:42.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Investor in Jeffrey Dean’s Discovery Loop predicts it could be ‘the most valuable company in the world’</summary>
+    <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+    <link href="https://allenai.org/blog/molmoweb2"/>
+    <id>https://allenai.org/blog/molmoweb2</id>
+    <updated>2026-12-02T08:00:00.000Z</updated>
+    <author><name>Ai2 (Allen Institute)</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>MolmoWeb 2 is a family of open visual web agents trained with reinforcement learning to handle complex browsing tasks, with model weights, training data, and code for developers to build on.</summary>
   </entry>
   <entry>
     <title>Rep. Trahan: Voters want rules for AI. Democrats are ready to write them</title>
@@ -133,31 +151,22 @@
     <summary>Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.</summary>
   </entry>
   <entry>
-    <title>Biotech Megarounds Are On The Rise, Boosted By AI</title>
-    <link href="https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data"/>
-    <id>https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data</id>
-    <updated>2026-12-02T12:00:59.000Z</updated>
-    <author><name>Crunchbase News AI</name></author>
-    <category term="FUNDING &amp; DEALS"/>
-    <summary>This year has delivered a record-setting biotech round, and eight of the largest biotech funding rounds in the Crunchbase dataset closed in 2026 or 2025.</summary>
-  </entry>
-  <entry>
-    <title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
-    <link href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"/>
-    <id>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</id>
-    <updated>2026-12-01T23:59:01.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
+    <link href="https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web"/>
+    <id>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web</id>
+    <updated>2026-12-02T17:18:56.000Z</updated>
+    <author><name>BleepingComputer</name></author>
     <category term="ANALYSIS"/>
-    <summary>Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video dem</summary>
+    <summary>AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the &quot;checkpoint web&quot; and why AI agents need distinct identities, permissions, and accountability. [...]</summary>
   </entry>
   <entry>
-    <title>Objections to &quot;AI&quot;</title>
-    <link href="https://eugenrochko.com/robots"/>
-    <id>https://eugenrochko.com/robots</id>
-    <updated>2026-12-02T14:34:39.000Z</updated>
-    <author><name>HN: AI (150+ points)</name></author>
+    <title>Cognex Completes $500 Million Acquisition of RealSense, Intel's Former Depth-Camera Unit</title>
+    <link href="https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition"/>
+    <id>https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition</id>
+    <updated>2026-12-02T16:33:41.000Z</updated>
+    <author><name>Humanoids Daily</name></author>
     <category term="ROBOTICS"/>
-    <summary>Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 358 # Comments: 492</summary>
+    <summary>The machine-vision company closed its all-cash deal for the depth-camera maker that Intel spun out in July 2025. RealSense keeps its brand and its Haifa engineering team, and drops plans for a 2028 IPO.</summary>
   </entry>
   <entry>
     <title>Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research</title>
@@ -169,12 +178,13 @@
     <summary>Insider Brief PRESS RELEASE — Haiqu today announced the release of Orqid, a software toolkit that makes it faster and easier for researchers to combine quantum error correction (QEC) codes with algorithms and test how they will perform on near-term quantum hardware. QEC is widely seen as essential for building fault-to</summary>
   </entry>
   <entry>
-    <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
-    <link href="https://mistral.ai/news/keyrings-textorca-watermark"/>
-    <id>https://mistral.ai/news/keyrings-textorca-watermark</id>
-    <updated>2026-12-02T10:46:44.000Z</updated>
+    <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
+    <link href="https://mistral.ai/news/glm-5-4"/>
+    <id>https://mistral.ai/news/glm-5-4</id>
+    <updated>2026-12-02T05:19:19.000Z</updated>
     <author><name>Mistral AI</name></author>
     <category term="MODEL RELEASES"/>
+    <summary>Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.</summary>
   </entry>
   <entry>
     <title>The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (Luke Fountain/CNBC)</title>
@@ -184,15 +194,6 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Luke Fountain / CNBC : The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 — Commerce Secretary Howard Lutnick has agreed to appear under oath before the Senate Banking Committee on Dec. 17, the committee said Wednesday.</summary>
-  </entry>
-  <entry>
-    <title>AWS is making Anthropic Claude available on-premises for the first time</title>
-    <link href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"/>
-    <id>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time</id>
-    <updated>2026-12-02T14:00:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.</summary>
   </entry>
   <entry>
     <title>b12928: CUDA: do not use __restrict__ in FA vec helpers with PDL (#33384)</title>
@@ -222,31 +223,22 @@
     <summary>&quot;At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.&quot;</summary>
   </entry>
   <entry>
-    <title>OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</title>
-    <link href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers"/>
-    <id>https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers</id>
-    <updated>2026-12-02T14:43:22.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthr</summary>
+    <title>EDF Sees Annual Investment Rising to €30 Billion on New French Nuclear Projects</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-02/edf-sees-annual-investment-rising-to-30-billion-on-new-french-nuclear-projects"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-02/edf-sees-annual-investment-rising-to-30-billion-on-new-french-nuclear-projects</id>
+    <updated>2026-12-02T17:00:03.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Electricite de France SA said it will progressively expand its annual investment to €30 billion ($32.5 billion) as it expects to approve the construction of six atomic plants in the country in the coming days.</summary>
   </entry>
   <entry>
     <title>Huang urges faster AI development in first public appearance since Nvidia crisis</title>
-    <link href="https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb"/>
-    <id>https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb</id>
-    <updated>2026-12-02T16:14:02.000Z</updated>
+    <link href="https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1</id>
+    <updated>2026-12-02T17:24:23.000Z</updated>
     <author><name>FT Artificial Intelligence</name></author>
     <category term="AI FINANCE"/>
     <summary>Chief executive appeared to make light of brief exile from chipmaker at Washington conference</summary>
-  </entry>
-  <entry>
-    <title>Warren Buffett's Enduring Investing Legacy</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-enduring-investing-legacy-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-enduring-investing-legacy-video</id>
-    <updated>2026-12-02T16:56:17.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>“One of the legacies that I think Warren left us all with is to become an educated investor.” NYSE President Lynn Martin spoke with Dani Burger about the mark Warren Buffett left on the investing world (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work</title>
@@ -258,21 +250,30 @@
     <summary>Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existing business agent sy</summary>
   </entry>
   <entry>
-    <title>Billing usage report API limited to the past 24 months</title>
-    <link href="https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months"/>
-    <id>https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months</id>
-    <updated>2026-12-02T16:31:54.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .</summary>
+    <title>Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028</title>
+    <link href="https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028"/>
+    <id>https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028</id>
+    <updated>2026-12-02T12:41:00.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="HARDWARE"/>
+    <summary>AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The ar</summary>
   </entry>
   <entry>
-    <title>Usage reports now include a user ID column</title>
-    <link href="https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column"/>
-    <id>https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column</id>
-    <updated>2026-12-02T16:07:21.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog .</summary>
+    <title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
+    <link href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"/>
+    <id>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1</id>
+    <updated>2026-12-01T23:59:01.000Z</updated>
+    <author><name>Simon Willison</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video dem</summary>
+  </entry>
+  <entry>
+    <title>Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</title>
+    <link href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response"/>
+    <id>https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response</id>
+    <updated>2026-12-02T06:54:35.000Z</updated>
+    <author><name>MarkTechPost</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechP</summary>
   </entry>
 </feed>
