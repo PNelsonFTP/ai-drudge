@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-03T22:08:49.949Z</updated>
+  <updated>2026-12-03T23:08:45.768Z</updated>
   <entry>
     <title>llama.cpp b12971 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12971"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12971</id>
-    <updated>2026-12-03T19:08:03.000Z</updated>
+    <updated>2026-12-03T23:08:26.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>rpc : fix stale alloc_size cache entry reused for larger src tensor (… — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>rpc : fix stale alloc_size cache entry reused for larger src tensor ( #33611 ) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -41,6 +41,15 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
+  </entry>
+  <entry>
+    <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
+    <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"/>
+    <id>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom</id>
+    <updated>2026-12-03T22:22:38.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</summary>
   </entry>
   <entry>
     <title>Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup</title>
@@ -106,15 +115,6 @@
     <summary>Creotech Quantum S.A. and Merqury Cybersecurity Limited have signed an MoU to integrate QKD hardware with vendor-agnostic key management and network control software. This partnership aims to allow quantum-generated keys to feed directly into existing ICT services for various sectors. The collaboration combines Creotec — Also covered by: The Quantum Insider</summary>
   </entry>
   <entry>
-    <title>NSA Urging Rapid Transition to Post-Quantum Cryptography</title>
-    <link href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"/>
-    <id>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</id>
-    <updated>2026-12-03T12:25:37.000Z</updated>
-    <author><name>Schneier on Security</name></author>
-    <category term="CYBER THREATS"/>
-    <summary>The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. Th</summary>
-  </entry>
-  <entry>
     <title>Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers</title>
     <link href="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers"/>
     <id>https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers</id>
@@ -142,22 +142,31 @@
     <summary>LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.</summary>
   </entry>
   <entry>
-    <title>Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant</id>
-    <updated>2026-12-03T21:19:44.000Z</updated>
+    <title>Bank Groups to Drop Suit Against Fed After Stress Test Changes</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes</id>
+    <updated>2026-12-03T22:32:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Pampa Energia SA is on the cusp of securing financing for Argentina’s first large-scale urea fertilizer plant in 25 years, according to people familiar with the matter.</summary>
+    <summary>Bank groups said they are moving to dismiss their lawsuit against the Federal Reserve over its stress tests, resolving a years-long dispute after the agency overhauled the annual exam in a win for Wall Street lending giants.</summary>
   </entry>
   <entry>
-    <title>Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline</id>
-    <updated>2026-12-03T21:49:10.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Meet Muse Charm, the First Device Made Just for Your Muse</title>
+    <link href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse"/>
+    <id>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse</id>
+    <updated>2026-12-03T14:00:27.000Z</updated>
+    <author><name>Meta AI Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom .</summary>
+  </entry>
+  <entry>
+    <title>Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks</title>
+    <link href="https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks"/>
+    <id>https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks</id>
+    <updated>2026-12-03T21:00:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>Energy Transfer LP has asked federal regulators to quickly approve a natural gas pipeline it is planning to build to power Oracle Corp.’s $165 billion data center facility in New Mexico, saying further delays threaten the project’s timeline.</summary>
+    <summary>Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, participated in development of new export rules.</summary>
   </entry>
   <entry>
     <title>From Models to Moments: What Developers Built During ExecuTorch Hackathon</title>
@@ -178,13 +187,22 @@
     <summary>OSS honeypots that exploit offensive AI agents, how Perplexity defended against an autonomous AI attacker, review of Burp + MCP server testing options</summary>
   </entry>
   <entry>
-    <title>American Bar Association battles AI-powered cyberattack</title>
-    <link href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack"/>
-    <id>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack</id>
-    <updated>2026-12-03T21:39:06.000Z</updated>
+    <title>Fake Meta Ads Manager apps in App Store stole Facebook accounts</title>
+    <link href="https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts"/>
+    <id>https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts</id>
+    <updated>2026-12-03T22:14:03.000Z</updated>
     <author><name>BleepingComputer</name></author>
     <category term="CYBER THREATS"/>
-    <summary>The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]</summary>
+    <summary>Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]</summary>
+  </entry>
+  <entry>
+    <title>The Risk of Consumer-to-Corporate Re-Sent Emails</title>
+    <link href="https://unit42.paloaltonetworks.com/resent-email-phishing-bypass"/>
+    <id>https://unit42.paloaltonetworks.com/resent-email-phishing-bypass</id>
+    <updated>2026-12-03T23:00:13.000Z</updated>
+    <author><name>Palo Alto Unit 42</name></author>
+    <category term="CYBER DEFENSE"/>
+    <summary>Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .</summary>
   </entry>
   <entry>
     <title>AI job cuts in tech sector are a signal of what is to come</title>
@@ -241,13 +259,13 @@
     <summary>It seems like every venture capital firm has backed a college dropout. But investor and former Thiel Fellow Joshua Browder has taken it a step further: scouting for entrepreneurs that may have left high school to pursue a business idea. “Dropping out of high school is the new dropping out of college,” he told me. Browd</summary>
   </entry>
   <entry>
-    <title>Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)</title>
-    <link href="https://www.techmeme.com/261203/p60"/>
-    <id>https://www.techmeme.com/261203/p60</id>
-    <updated>2026-12-03T21:05:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>Jensen Huang’s Shifting Answers Leave Nvidia’s Export Compliance in Doubt</title>
+    <link href="https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt"/>
+    <id>https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt</id>
+    <updated>2026-12-03T22:47:09.000Z</updated>
+    <author><name>The Information</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Bloomberg : Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders — CoreWeave Inc. sealed a $4.35 billion investment-grade loan sale, capitalizing on strong investor demand to lower its borrowing costs.</summary>
+    <summary>Nvidia CEO Jensen Huang on Thursday faced hours of Congressional grilling over how his company operates, his extramarital affair with a woman some U.S. authorities reportedly suspect is a Chinese spy, and how banned Nvidia chips ended up in the hands of Chinese companies, including some with links to China’s military. </summary>
   </entry>
   <entry>
     <title>Qwen4 support merged in llama.cpp</title>
@@ -256,24 +274,6 @@
     <updated>2026-12-03T21:26:13.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Shatur to localllama 10 points | 0 comments https://github.com/ggml-org/llama.cpp/pull/33626 We got qwen 4 support merged in before qwen 4.</summary>
-  </entry>
-  <entry>
-    <title>openbmb/MiniCPM5-15B-A2.5B · Hugging Face</title>
-    <link href="https://sh.itjust.works/post/70882256"/>
-    <id>https://sh.itjust.works/post/70882256</id>
-    <updated>2026-12-03T18:38:18.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>submitted by BeefAndPoultry to localllama 16 points | 1 comments https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B a new best in class model? seems smarter than Qwen 3.6 35b a3b, maybe close to Inkling 2 Mini but much smaller and faster</summary>
-  </entry>
-  <entry>
-    <title>langchain v1.8.6 released</title>
-    <link href="https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6"/>
-    <id>https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6</id>
-    <updated>2026-12-03T16:59:41.000Z</updated>
-    <author><name>langchain-ai/langchain</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Changes since langchain-openai==1.8.5 release(openai): 1.8.6 ( #42244 ) fix(openai): keep structured output refusal check in the parser step ( #42224 ) chore(model-profiles): refresh model profile data ( #42230 ) chore(model-profiles): refresh model profile data ( #42214 ) feat(core): expose prompt-cache policies in mo</summary>
+    <summary>submitted by Shatur to localllama 28 points | 0 comments https://github.com/ggml-org/llama.cpp/pull/33626 We got qwen 4 support merged in before qwen 4.</summary>
   </entry>
 </feed>
