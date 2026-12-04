@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-04T19:55:14.518Z</updated>
+  <updated>2026-12-04T20:08:42.796Z</updated>
   <entry>
     <title>llama.cpp v1.1.1 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"/>
@@ -23,6 +23,15 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video</id>
+    <updated>2026-12-04T19:58:43.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Bloomberg's Rachel Metz reports that a new memo from OpenAI reveals the AI company is telling staff to target increasing revenue as it looks to IPO in 2027. Metz said that OpenAI is looking at what it means to operate as a publicly traded company and what kind of expectations shareholders will have when it comes to the — Also covered by: Bloomberg Tech</summary>
   </entry>
   <entry>
     <title>claude-code v2.1.337 released</title>
@@ -49,7 +58,7 @@
     <updated>2026-12-04T18:43:07.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by erer to localllama 3 points | 1 comments https://github.com/Niko1221/Strata/releases/tag/v0.2.26 — Also covered by: Lemmy c/localllama, vLLM Blog</summary>
+    <summary>submitted by erer to localllama 5 points | 1 comments https://github.com/Niko1221/Strata/releases/tag/v0.2.26 — Also covered by: Lemmy c/localllama, vLLM Blog</summary>
   </entry>
   <entry>
     <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -113,15 +122,6 @@
     <author><name>The Decoder</name></author>
     <category term="AGENTS &amp; TOOLS"/>
     <summary>Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are runnin</summary>
-  </entry>
-  <entry>
-    <title>Trump says he ‘saw nothing criminal’ in Huang testimony</title>
-    <link href="https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1</id>
-    <updated>2026-12-04T17:37:31.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="AI FINANCE"/>
-    <summary>US president defends the Nvidia chief executive after a bruising hearing in Congress</summary>
   </entry>
   <entry>
     <title>transformers v5.26.0 released</title>
@@ -196,6 +196,15 @@
     <summary>Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 463 # Comments: 302</summary>
   </entry>
   <entry>
+    <title>b12980: metal : support bf16 K/V and fix the FA kv_rows partial chunks (#33608)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12980"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12980</id>
+    <updated>2026-12-04T09:18:34.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>metal : accumulate the bf16 flash attention O in bfloat The bf16 prefill kernel kept the O accumulator in half while Q/K/V are bfloat, which mixed the accumulator type with the operands. Accumulate in bfloat and rescale the O matrix in float, since Metal does not allow bfloat4 *= float. Assisted-by: dsh:llama.cpp/ggml-</summary>
+  </entry>
+  <entry>
     <title>Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October (Gian Volpicelli/Bloomberg)</title>
     <link href="https://www.techmeme.com/261204/p24"/>
     <id>https://www.techmeme.com/261204/p24</id>
@@ -205,22 +214,22 @@
     <summary>Gian Volpicelli / Bloomberg : Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October — Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during …</summary>
   </entry>
   <entry>
-    <title>‘Boring Works’ For Retirement Savings: PensionBee CEO</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-04/-boring-works-for-retirement-savings-pensionbee-ceo-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-04/-boring-works-for-retirement-savings-pensionbee-ceo-video</id>
-    <updated>2026-12-04T19:49:13.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Trump says he ‘saw nothing criminal’ in Huang testimony</title>
+    <link href="https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1</id>
+    <updated>2026-12-04T17:37:31.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI FINANCE"/>
-    <summary>Romi Savova, CEO of Pensionbee, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the future of social security, how people need to start preparing earlier for retirement, and how she only owns equities in personal retirement savings. (Source: Bloomberg)</summary>
+    <summary>US president defends the Nvidia chief executive after a bruising hearing in Congress</summary>
   </entry>
   <entry>
-    <title>Nvidia's Delayed 10-Q Adds to Anxiety</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-slow-10-q-adds-to-anxiety-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-slow-10-q-adds-to-anxiety-video</id>
-    <updated>2026-12-04T19:42:03.000Z</updated>
+    <title>Only Stocks in My Retirement Account: PensionBee CEO</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video</id>
+    <updated>2026-12-04T19:59:31.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Nvidia shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker. Semafor, citing people familiar with the matter, reported that the chipmaker is likely to delay the 10-Q fi</summary>
+    <summary>Romi Savova, CEO of Pensionbee, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss how Romi Savova handles her retirement accounts. (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills</title>
@@ -266,14 +275,5 @@
     <author><name>The Information</name></author>
     <category term="OPEN SOURCE"/>
     <summary>Chinese AI developer DeepSeek announced a new safety risk management policy that lays out specific conditions for releasing its future models with open weights. In a policy summary released Thursday, DeepSeek introduced a three-tier system for evaluating risks around cyber offense, chemical or ...</summary>
-  </entry>
-  <entry>
-    <title>OpenEMR healthcare software bugs exploited for credential theft</title>
-    <link href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft"/>
-    <id>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft</id>
-    <updated>2026-12-04T13:05:24.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]</summary>
   </entry>
 </feed>
