@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-03T23:08:45.768Z</updated>
+  <updated>2026-12-04T00:08:40.339Z</updated>
   <entry>
-    <title>llama.cpp b12971 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12971"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12971</id>
-    <updated>2026-12-03T23:08:26.000Z</updated>
+    <title>llama.cpp b12973 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12973"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b12973</id>
+    <updated>2026-12-03T23:50:43.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>rpc : fix stale alloc_size cache entry reused for larger src tensor ( #33611 ) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>hexagon: move conv2d_dw kernels to a separate file ( #32982 ) hexagon: move conv2d-dw kernels to conv2d-dw-ops.c hexagon: split conv2d-dw headers as well hexagon: add support for f16/f32 mixed types in conv2d Co-authored-by: Max Krasnyansky maxk@qti.qualcomm.com Website: https://llama.app Attestations: https://github.c — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -43,15 +43,6 @@
     <summary>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
   </entry>
   <entry>
-    <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
-    <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"/>
-    <id>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom</id>
-    <updated>2026-12-03T22:22:38.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</summary>
-  </entry>
-  <entry>
     <title>Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup</title>
     <link href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup"/>
     <id>https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup</id>
@@ -59,6 +50,15 @@
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Aikido's revenue has grown 400% in 10 months to about $100 million.</summary>
+  </entry>
+  <entry>
+    <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
+    <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"/>
+    <id>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom</id>
+    <updated>2026-12-03T22:22:38.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</summary>
   </entry>
   <entry>
     <title>Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</title>
@@ -106,13 +106,13 @@
     <summary>arXiv:2612.02821v1 Announce Type: new Abstract: Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic  — Also covered by: Ai2 (Allen Institute)</summary>
   </entry>
   <entry>
-    <title>Creotech Quantum and Merqury Cybersecurity Sign MoU to Integrate QKD Hardware with Multi-Vendor Key Management</title>
-    <link href="https://quantumcomputingreport.com/creotech-quantum-and-merqury-cybersecurity-sign-mou-to-integrate-qkd-hardware-with-multi-vendor-key-management"/>
-    <id>https://quantumcomputingreport.com/creotech-quantum-and-merqury-cybersecurity-sign-mou-to-integrate-qkd-hardware-with-multi-vendor-key-management</id>
-    <updated>2026-12-03T19:40:36.000Z</updated>
-    <author><name>Quantum Computing Report</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Creotech Quantum S.A. and Merqury Cybersecurity Limited have signed an MoU to integrate QKD hardware with vendor-agnostic key management and network control software. This partnership aims to allow quantum-generated keys to feed directly into existing ICT services for various sectors. The collaboration combines Creotec — Also covered by: The Quantum Insider</summary>
+    <title>NSA Urging Rapid Transition to Post-Quantum Cryptography</title>
+    <link href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"/>
+    <id>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</id>
+    <updated>2026-12-03T12:25:37.000Z</updated>
+    <author><name>Schneier on Security</name></author>
+    <category term="QUANTUM"/>
+    <summary>The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. Th — Also covered by: OpenAI News</summary>
   </entry>
   <entry>
     <title>Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers</title>
@@ -124,25 +124,16 @@
     <summary>Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. Th</summary>
   </entry>
   <entry>
-    <title>Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender (Bloomberg)</title>
-    <link href="https://www.techmeme.com/261203/p63"/>
-    <id>https://www.techmeme.com/261203/p63</id>
-    <updated>2026-12-03T22:05:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>Cognition Raises Over $3 Billion at a $78 Billion Valuation</title>
+    <link href="https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation"/>
+    <id>https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation</id>
+    <updated>2026-12-03T23:47:06.000Z</updated>
+    <author><name>The Information</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Bloomberg : Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender — Alphabet Inc.'s Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion …</summary>
+    <summary>AI coding startup Cognition raised over $3 billion at a $78 billion valuation after the investment, the company announced Thursday. Existing investors Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures and growth investment firm Avenir led the financing. This latest ...</summary>
   </entry>
   <entry>
-    <title>Toward goal-oriented agent improvement with LangSmith Engine</title>
-    <link href="https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"/>
-    <id>https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</id>
-    <updated>2026-12-03T19:11:41.000Z</updated>
-    <author><name>LangChain Blog</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.</summary>
-  </entry>
-  <entry>
-    <title>Bank Groups to Drop Suit Against Fed After Stress Test Changes</title>
+    <title>Bank Groups to Drop Lawsuit Against Fed Over Stress Tests</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes"/>
     <id>https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes</id>
     <updated>2026-12-03T22:32:00.000Z</updated>
@@ -151,22 +142,22 @@
     <summary>Bank groups said they are moving to dismiss their lawsuit against the Federal Reserve over its stress tests, resolving a years-long dispute after the agency overhauled the annual exam in a win for Wall Street lending giants.</summary>
   </entry>
   <entry>
-    <title>Meet Muse Charm, the First Device Made Just for Your Muse</title>
-    <link href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse"/>
-    <id>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse</id>
-    <updated>2026-12-03T14:00:27.000Z</updated>
-    <author><name>Meta AI Blog</name></author>
+    <title>Copilot code review: Dependency vulnerability and license compliance scans</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans"/>
+    <id>https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans</id>
+    <updated>2026-12-03T23:47:58.000Z</updated>
+    <author><name>GitHub Copilot Changelog</name></author>
     <category term="PRODUCTS"/>
-    <summary>Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom .</summary>
+    <summary>Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .</summary>
   </entry>
   <entry>
-    <title>Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks</title>
-    <link href="https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks"/>
-    <id>https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks</id>
-    <updated>2026-12-03T21:00:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
+    <title>NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’</title>
+    <link href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"/>
+    <id>https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer</id>
+    <updated>2026-12-03T23:53:06.000Z</updated>
+    <author><name>NVIDIA Blog</name></author>
     <category term="HARDWARE"/>
-    <summary>Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, participated in development of new export rules.</summary>
+    <summary>When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]</summary>
   </entry>
   <entry>
     <title>From Models to Moments: What Developers Built During ExecuTorch Hackathon</title>
@@ -205,13 +196,13 @@
     <summary>Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .</summary>
   </entry>
   <entry>
-    <title>AI job cuts in tech sector are a signal of what is to come</title>
-    <link href="https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1</id>
-    <updated>2026-12-03T16:34:38.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
+    <link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry"/>
+    <id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry</id>
+    <updated>2026-12-03T23:59:21.000Z</updated>
+    <author><name>Simon Willison</name></author>
     <category term="ANALYSIS"/>
-    <summary>As the impact of the technology spreads, there are important lessons</summary>
+    <summary>Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the &quot;label column&quot; for a table ( added in Datasette 1.0</summary>
   </entry>
   <entry>
     <title>Mitsubishi Estate Tests AGIBOT Humanoids in Its Tokyo Head Office Ahead of Warehouse Trials</title>
@@ -223,13 +214,13 @@
     <summary>An AGIBOT A3 Ultra and G2 are carrying goods and pushing carts among office staff until February, a first step toward cargo handling at the developer's logistics sites.</summary>
   </entry>
   <entry>
-    <title>NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline</title>
-    <link href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"/>
-    <id>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum</id>
-    <updated>2026-12-03T17:43:50.000Z</updated>
-    <author><name>NVIDIA Blog</name></author>
+    <title>How Cognition is preparing for the cryptographic future</title>
+    <link href="https://devin.ai/blog/preparing-for-the-cryptographic-future"/>
+    <id>https://devin.ai/blog/preparing-for-the-cryptographic-future</id>
+    <updated>2026-12-03T20:00:00.000Z</updated>
+    <author><name>Devin (Cognition)</name></author>
     <category term="QUANTUM"/>
-    <summary>Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and</summary>
+    <summary>What this week's cryptography news means, what Cognition is doing to move to post-quantum cryptography, and what we recommend for enterprises and individuals.</summary>
   </entry>
   <entry>
     <title>ollama v0.40.20 released</title>
@@ -237,7 +228,7 @@
     <id>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3</id>
     <updated>2026-12-03T21:19:55.000Z</updated>
     <author><name>ollama/ollama</name></author>
-    <category term="GITHUB REPOS"/>
+    <category term="MODEL RELEASES"/>
     <summary>Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segm</summary>
   </entry>
   <entry>
@@ -250,22 +241,22 @@
     <summary>Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.</summary>
   </entry>
   <entry>
-    <title>Joshua Browder Raises $100 Million Fund to Court First-Time Founders</title>
-    <link href="https://www.theinformation.com/articles/joshua-browder-raises-100-million-fund-court-first-time-founders"/>
-    <id>https://www.theinformation.com/articles/joshua-browder-raises-100-million-fund-court-first-time-founders</id>
-    <updated>2026-12-03T21:42:40.000Z</updated>
+    <title>Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories</title>
+    <link href="https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories"/>
+    <id>https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories</id>
+    <updated>2026-12-04T00:02:39.000Z</updated>
     <author><name>The Information</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>It seems like every venture capital firm has backed a college dropout. But investor and former Thiel Fellow Joshua Browder has taken it a step further: scouting for entrepreneurs that may have left high school to pursue a business idea. “Dropping out of high school is the new dropping out of college,” he told me. Browd</summary>
+    <summary>Greetings! No matter how rotten your Thursday was, take solace in the fact that it probably wasn’t as bad as Jensen Huang’s. There have been a lot of public spankings of tech CEOs in Congressional hearings in recent years, but none of those people had to deal with questions about whether it was standard practice for th</summary>
   </entry>
   <entry>
-    <title>Jensen Huang’s Shifting Answers Leave Nvidia’s Export Compliance in Doubt</title>
-    <link href="https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt"/>
-    <id>https://www.theinformation.com/articles/jensen-huangs-shifting-answers-leave-nvidias-export-compliance-doubt</id>
-    <updated>2026-12-03T22:47:09.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender (Bloomberg)</title>
+    <link href="https://www.techmeme.com/261203/p63"/>
+    <id>https://www.techmeme.com/261203/p63</id>
+    <updated>2026-12-03T22:05:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Nvidia CEO Jensen Huang on Thursday faced hours of Congressional grilling over how his company operates, his extramarital affair with a woman some U.S. authorities reportedly suspect is a Chinese spy, and how banned Nvidia chips ended up in the hands of Chinese companies, including some with links to China’s military. </summary>
+    <summary>Bloomberg : Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender — Alphabet Inc.'s Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion …</summary>
   </entry>
   <entry>
     <title>Qwen4 support merged in llama.cpp</title>
@@ -274,6 +265,15 @@
     <updated>2026-12-03T21:26:13.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Shatur to localllama 28 points | 0 comments https://github.com/ggml-org/llama.cpp/pull/33626 We got qwen 4 support merged in before qwen 4.</summary>
+    <summary>submitted by Shatur to localllama 34 points | 0 comments https://github.com/ggml-org/llama.cpp/pull/33626 We got qwen 4 support merged in before qwen 4.</summary>
+  </entry>
+  <entry>
+    <title>openbmb/MiniCPM5-15B-A2.5B · Hugging Face</title>
+    <link href="https://sh.itjust.works/post/70882256"/>
+    <id>https://sh.itjust.works/post/70882256</id>
+    <updated>2026-12-03T18:38:18.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by BeefAndPoultry to localllama 21 points | 1 comments https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B a new best in class model? seems smarter than Qwen 3.6 35b a3b, maybe close to Inkling 2 Mini but much smaller and faster</summary>
   </entry>
 </feed>
