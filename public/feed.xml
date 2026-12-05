@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-05T03:08:45.230Z</updated>
+  <updated>2026-12-05T04:08:40.507Z</updated>
   <entry>
-    <title>llama.cpp v1.1.1 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1</id>
-    <updated>2026-12-04T08:27:51.000Z</updated>
+    <title>llama.cpp b13003 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13003"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13003</id>
+    <updated>2026-12-05T01:28:38.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in llama-server together with the matching task list in Llam — Also covered by: ggml-org/whisper.cpp, Lemmy c/localllama</summary>
+    <category term="LOCAL MODELS"/>
+    <summary>opencl: add f16 fill ( #33678 ) — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Expanding AI access for California’s public servants</title>
@@ -52,15 +52,6 @@
     <summary>Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pushed him to repay a $4.6 million company loan, CNBC reports. LeBlanc has sued, the company missed another payroll, and co-founder Arjun Sethi has reportedly left. — Also covered by: CNBC Tech</summary>
   </entry>
   <entry>
-    <title>Qwen4-35B-A3B is in Strata</title>
-    <link href="https://sh.itjust.works/post/70932775"/>
-    <id>https://sh.itjust.works/post/70932775</id>
-    <updated>2026-12-04T18:43:07.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>submitted by erer to localllama 23 points | 6 comments https://github.com/Niko1221/Strata/releases/tag/v0.2.26 — Also covered by: Lemmy c/localllama, vLLM Blog</summary>
-  </entry>
-  <entry>
     <title>Sierra completes 3 months of work in 2 days with Codex</title>
     <link href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"/>
     <id>https://openai.com/business/customer-stories/sierra-internal-ai-codex</id>
@@ -95,15 +86,6 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Abner Li / 9to5Google : Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 — With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1.</summary>
-  </entry>
-  <entry>
-    <title>What is the smallest model that is still useful for everyday chat inside a browser tab?</title>
-    <link href="https://sh.itjust.works/post/70944470"/>
-    <id>https://sh.itjust.works/post/70944470</id>
-    <updated>2026-12-04T23:46:13.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>submitted by readyai to localllama 3 points | 1 comments Two ways I know of to run a chat model inside a browser tab with no Ollama or llama.cpp install: models on WebGPU in desktop Chrome or Edge, and Chrome’s built-in Gemini Nano. Either way the first run is a one-time download. The smallest model on the SS33 skill I</summary>
   </entry>
   <entry>
     <title>Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model</title>
@@ -205,13 +187,22 @@
     <summary>Associated Press : Transcript summary: Jensen Huang said “I do not recall” 138 times and “I don't know” 122 times during his closed-door testimony on December 1 — Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during his private interview …</summary>
   </entry>
   <entry>
-    <title>Qwen 4 35B beats Qwen 3.8 Flash Next they said</title>
-    <link href="https://sh.itjust.works/post/70945986"/>
-    <id>https://sh.itjust.works/post/70945986</id>
-    <updated>2026-12-05T00:32:34.000Z</updated>
+    <title>What is the smallest model that is still useful for everyday chat inside a browser tab?</title>
+    <link href="https://sh.itjust.works/post/70944470"/>
+    <id>https://sh.itjust.works/post/70944470</id>
+    <updated>2026-12-04T23:46:13.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by avidamoeba to localllama 8 points | 3 comments Meanwhile Qwen 3.8 Flash Next: And this is Q8 Qwen 4, while Qwen 3.8 FN is IQ4.</summary>
+    <summary>submitted by readyai to localllama 6 points | 1 comments Two ways I know of to run a chat model inside a browser tab with no Ollama or llama.cpp install: models on WebGPU in desktop Chrome or Edge, and Chrome’s built-in Gemini Nano. Either way the first run is a one-time download. The smallest model on the SS33 skill I</summary>
+  </entry>
+  <entry>
+    <title>Qwen4-35B-A3B added to Radiance</title>
+    <link href="https://sh.itjust.works/post/70951613"/>
+    <id>https://sh.itjust.works/post/70951613</id>
+    <updated>2026-12-05T03:49:49.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by avidamoeba to localllama 1 points | 0 comments https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iq8r-rtn 100-150tps decode on a single R9700 with 500K context 200tps with 2 40tps decode on a single R9700 with VRAM capped at 14GB and 200K context, this will be plenty usable on 16GB GPUs — Also covered by: Lemmy c/localllama, Lemmy c/localllama</summary>
   </entry>
   <entry>
     <title>langchain v1.8.7 released</title>
@@ -232,13 +223,13 @@
     <summary>When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, and why his core pri</summary>
   </entry>
   <entry>
-    <title>From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video</id>
-    <updated>2026-12-04T22:18:13.000Z</updated>
+    <title>BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers</id>
+    <updated>2026-12-05T03:15:20.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, and the company's pu</summary>
+    <summary>Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.</summary>
   </entry>
   <entry>
     <title>Introducing Chronos-3: Steering forecasts with natural language</title>
@@ -275,5 +266,14 @@
     <author><name>SemiAnalysis Newsletter</name></author>
     <category term="HARDWARE"/>
     <summary>Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions</summary>
+  </entry>
+  <entry>
+    <title>The House Foreign Affairs Committee says Jensen Huang &quot;claims to lack basic knowledge of Megaspeed&quot; and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)</title>
+    <link href="https://www.techmeme.com/261204/p46"/>
+    <id>https://www.techmeme.com/261204/p46</id>
+    <updated>2026-12-05T01:51:17.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="HARDWARE"/>
+    <summary>Steve Kopack / NBC News : The House Foreign Affairs Committee says Jensen Huang “claims to lack basic knowledge of Megaspeed” and refuses to repeat previous denials of AI chip smuggling — House members on Friday released a 253-page transcript of the Nvidia CEO's closed-door testimony earlier this week.</summary>
   </entry>
 </feed>
