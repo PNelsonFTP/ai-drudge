@@ -5,15 +5,24 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-05T11:13:25.515Z</updated>
+  <updated>2026-12-05T12:08:33.339Z</updated>
   <entry>
-    <title>llama.cpp b13005 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13005"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13005</id>
-    <updated>2026-12-05T10:59:45.000Z</updated>
+    <title>llama.cpp b13006 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13006"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13006</id>
+    <updated>2026-12-05T12:02:51.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>qwen4exp : normalize the MTP hidden input over the full hc*n_embd width ( #33778 ) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hc n_embd residual and only split it into streams afterwards. Th — Also covered by: ggml-org/whisper.cpp</summary>
+    <category term="LOCAL MODELS"/>
+    <summary>vulkan: clamp rms_norm_mul_rope read to avoid OOB ( #33705 ) vulkan: clamp rms_norm_mul_rope read to avoid OOB add comments to mark as workaround Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76810508 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleidi — Also covered by: ggml-org/whisper.cpp</summary>
+  </entry>
+  <entry>
+    <title>MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"/>
+    <id>https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning</id>
+    <updated>2026-12-05T11:28:06.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was — Also covered by: FT Artificial Intelligence</summary>
   </entry>
   <entry>
     <title>Expanding AI access for California’s public servants</title>
@@ -70,6 +79,15 @@
     <summary>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
   </entry>
   <entry>
+    <title>OpenAI's latest AI models can now break into a complex simulated network without any human help</title>
+    <link href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help"/>
+    <id>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help</id>
+    <updated>2026-12-05T10:29:04.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The ar</summary>
+  </entry>
+  <entry>
     <title>A deep dive into Amazon's Re:Invent 2026 hardware announcements, including Trainium4, Trn3SR, and Graviton5, as Amazon gets ready to sell its chips externally (SemiAnalysis)</title>
     <link href="https://www.techmeme.com/261205/p6"/>
     <id>https://www.techmeme.com/261205/p6</id>
@@ -106,22 +124,22 @@
     <summary>Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.</summary>
   </entry>
   <entry>
-    <title>Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015</title>
-    <link href="https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015"/>
-    <id>https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015</id>
-    <updated>2026-12-04T17:56:52.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>Binance launches $10 million program to help crypto prepare for AI-driven encryption threats</title>
+    <link href="https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-2026-12-05"/>
+    <id>https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-2026-12-05</id>
+    <updated>2026-12-05T09:35:43.000Z</updated>
+    <author><name>Reuters AI (Google News)</name></author>
     <category term="PRODUCTS"/>
-    <summary>Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black For</summary>
+    <summary>Binance launches $10 million program to help crypto prepare for AI-driven encryption threats Reuters</summary>
   </entry>
   <entry>
-    <title>Russian overclocker pushes Ryzen 5 5600 to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather</title>
-    <link href="https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class"/>
-    <id>https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class</id>
-    <updated>2026-12-05T11:00:00.000Z</updated>
+    <title>Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes</title>
+    <link href="https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge"/>
+    <id>https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge</id>
+    <updated>2026-12-05T12:00:00.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.</summary>
+    <summary>The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge</summary>
   </entry>
   <entry>
     <title>Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects</title>
@@ -140,15 +158,6 @@
     <author><name>The Decoder</name></author>
     <category term="SAFETY &amp; POLICY"/>
     <summary>Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The </summary>
-  </entry>
-  <entry>
-    <title>OpenAI's latest AI models can now break into a complex simulated network without any human help</title>
-    <link href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help"/>
-    <id>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help</id>
-    <updated>2026-12-05T10:29:04.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="AI SECURITY"/>
-    <summary>The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The ar</summary>
   </entry>
   <entry>
     <title>transformers v5.26.0 released</title>
@@ -196,22 +205,31 @@
     <summary>llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …</summary>
   </entry>
   <entry>
-    <title>Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)</title>
-    <link href="https://www.techmeme.com/261205/p3"/>
-    <id>https://www.techmeme.com/261205/p3</id>
-    <updated>2026-12-05T06:30:01.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>New York Times : Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May — In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence …</summary>
+    <title>OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption</title>
+    <link href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption"/>
+    <id>https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption</id>
+    <updated>2026-12-05T10:50:03.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin</summary>
   </entry>
   <entry>
-    <title>Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)</title>
-    <link href="https://www.techmeme.com/261205/p7"/>
-    <id>https://www.techmeme.com/261205/p7</id>
-    <updated>2026-12-05T08:05:01.000Z</updated>
+    <title>Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need"/>
+    <id>https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need</id>
+    <updated>2026-12-05T12:00:27.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says Dr Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If you’re struggling, this could help.” Dr Emma looks great – middle-aged</summary>
+  </entry>
+  <entry>
+    <title>A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)</title>
+    <link href="https://www.techmeme.com/261205/p8"/>
+    <id>https://www.techmeme.com/261205/p8</id>
+    <updated>2026-12-05T12:05:00.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Bloomberg : Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China — Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny …</summary>
+    <summary>K. Oanh Ha / Bloomberg : A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally — In 2023, Jace Colvin was busy running her massage business. Divorced and with little time for dating, she missed the comforting presence </summary>
   </entry>
   <entry>
     <title>What is the smallest model that is still useful for everyday chat inside a browser tab?</title>
@@ -241,13 +259,13 @@
     <summary>Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 )</summary>
   </entry>
   <entry>
-    <title>UK spy chief warns over Russian use of AI for ‘cognitive warfare’</title>
-    <link href="https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1</id>
-    <updated>2026-12-05T09:50:43.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Keeping the UK’s Lights On Is Getting Harder and Costlier</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier</id>
+    <updated>2026-12-05T10:59:54.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says</summary>
+    <summary>Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.</summary>
   </entry>
   <entry>
     <title>Introducing Chronos-3: Steering forecasts with natural language</title>
@@ -257,23 +275,5 @@
     <author><name>Amazon Science</name></author>
     <category term="RESEARCH"/>
     <summary>Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.</summary>
-  </entry>
-  <entry>
-    <title>Billing contact email verification is now available</title>
-    <link href="https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification"/>
-    <id>https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification</id>
-    <updated>2026-12-04T23:13:59.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .</summary>
-  </entry>
-  <entry>
-    <title>New GitHub Apps and OAuth apps require expiring user tokens</title>
-    <link href="https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"/>
-    <id>https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga</id>
-    <updated>2026-12-04T22:59:55.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .</summary>
   </entry>
 </feed>
