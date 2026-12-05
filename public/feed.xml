@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-05T08:08:55.763Z</updated>
+  <updated>2026-12-05T11:13:25.515Z</updated>
   <entry>
-    <title>llama.cpp b13004 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13004"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13004</id>
-    <updated>2026-12-05T05:02:50.000Z</updated>
+    <title>llama.cpp b13005 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13005"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13005</id>
+    <updated>2026-12-05T10:59:45.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>qwen4exp : MTP eh_proj as one matmul over all streams and tokens ( #33702 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76737636 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>qwen4exp : normalize the MTP hidden input over the full hc*n_embd width ( #33778 ) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hc n_embd residual and only split it into streams afterwards. Th — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Expanding AI access for California’s public servants</title>
@@ -88,22 +88,22 @@
     <summary>🐛 fix(task): defer a task cancel issued by its own run lh task cancel (and the builtin updateTaskStatus tool) on the task the caller is executing made TaskService.updateStatus interrupt every running topic, including the caller's own operation. The cancel itself succeeded, but the agent's in-flight tool call was abort</summary>
   </entry>
   <entry>
-    <title>Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video</id>
-    <updated>2026-12-05T00:13:10.000Z</updated>
+    <title>Investors Ditched Bullish European Stocks Call and Got Burned</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned</id>
+    <updated>2026-12-05T09:00:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a freight railroad shows </summary>
+    <summary>Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the region’s funds and pl</summary>
   </entry>
   <entry>
-    <title>transformers v5.26.0 released</title>
-    <link href="https://github.com/huggingface/transformers/releases/tag/v5.26.0"/>
-    <id>https://github.com/huggingface/transformers/releases/tag/v5.26.0</id>
-    <updated>2026-12-04T12:19:57.000Z</updated>
-    <author><name>huggingface/transformers</name></author>
+    <title>Philippines Central Bank Says May Raise Benchmark Rate Further</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further</id>
+    <updated>2026-12-05T09:45:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="RESEARCH"/>
-    <summary>New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The document</summary>
+    <summary>Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.</summary>
   </entry>
   <entry>
     <title>Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015</title>
@@ -115,13 +115,13 @@
     <summary>Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black For</summary>
   </entry>
   <entry>
-    <title>EU and eight major corporations launch chip and industrial AI push to catch up with the US and China</title>
-    <link href="https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china"/>
-    <id>https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china</id>
-    <updated>2026-12-04T17:01:32.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>Russian overclocker pushes Ryzen 5 5600 to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather</title>
+    <link href="https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class"/>
+    <id>https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class</id>
+    <updated>2026-12-05T11:00:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output</summary>
+    <summary>Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.</summary>
   </entry>
   <entry>
     <title>Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects</title>
@@ -133,13 +133,31 @@
     <summary>TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a... The post Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation </summary>
   </entry>
   <entry>
-    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <link href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"/>
-    <id>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b</id>
-    <updated>2026-12-05T00:14:47.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>Anthropic refuses to give the UK Parliament an unredacted METR safety report</title>
+    <link href="https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report"/>
+    <id>https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report</id>
+    <updated>2026-12-05T10:12:38.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</summary>
+    <summary>Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The </summary>
+  </entry>
+  <entry>
+    <title>OpenAI's latest AI models can now break into a complex simulated network without any human help</title>
+    <link href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help"/>
+    <id>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help</id>
+    <updated>2026-12-05T10:29:04.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="AI SECURITY"/>
+    <summary>The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The ar</summary>
+  </entry>
+  <entry>
+    <title>transformers v5.26.0 released</title>
+    <link href="https://github.com/huggingface/transformers/releases/tag/v5.26.0"/>
+    <id>https://github.com/huggingface/transformers/releases/tag/v5.26.0</id>
+    <updated>2026-12-04T12:19:57.000Z</updated>
+    <author><name>huggingface/transformers</name></author>
+    <category term="CYBER DEFENSE"/>
+    <summary>New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The document</summary>
   </entry>
   <entry>
     <title>Anthropic’s Claude Still Falls for Old Jailbreak Exploits</title>
@@ -147,17 +165,8 @@
     <id>https://spectrum.ieee.org/anthropic-ipo-security</id>
     <updated>2026-12-04T14:00:01.000Z</updated>
     <author><name>IEEE Spectrum AI</name></author>
-    <category term="AI SECURITY"/>
+    <category term="FUNDING &amp; DEALS"/>
     <summary>Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has c</summary>
-  </entry>
-  <entry>
-    <title>Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
-    <link href="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"/>
-    <id>https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</id>
-    <updated>2026-12-05T05:55:22.000Z</updated>
-    <author><name>The Hacker News</name></author>
-    <category term="CYBER THREATS"/>
-    <summary>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace un</summary>
   </entry>
   <entry>
     <title>Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model</title>
@@ -169,13 +178,13 @@
     <summary>Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are runnin</summary>
   </entry>
   <entry>
-    <title>U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&amp;D Partnerships Call Open to Quantum-AI and Modeling Teams</title>
-    <link href="https://quantumcomputingreport.com/u-s-department-of-energy-launches-20-million-genesis-mission-platform-rd-partnerships-call-open-to-quantum-ai-and-modeling-teams"/>
-    <id>https://quantumcomputingreport.com/u-s-department-of-energy-launches-20-million-genesis-mission-platform-rd-partnerships-call-open-to-quantum-ai-and-modeling-teams</id>
-    <updated>2026-12-05T06:08:04.000Z</updated>
-    <author><name>Quantum Computing Report</name></author>
+    <title>Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</title>
+    <link href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"/>
+    <id>https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings</id>
+    <updated>2026-12-04T18:09:49.000Z</updated>
+    <author><name>BleepingComputer</name></author>
     <category term="QUANTUM"/>
-    <summary>The U.S. Department of Energy (DOE) is offering up to $20 million in funding through its Genesis Mission Platform (GMP) R&amp;D Partnerships Program. The program seeks proposals from U.S. businesses, universities, and nonprofits in quantum-AI and modeling to integrate with the Genesis Mission Platform and the American Scie</summary>
+    <summary>Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]</summary>
   </entry>
   <entry>
     <title>ollama v0.40.22-rc0 released</title>
@@ -211,7 +220,7 @@
     <updated>2026-12-04T23:46:13.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by readyai to localllama 7 points | 2 comments Two ways I know of to run a chat model inside a browser tab with no Ollama or llama.cpp install: models on WebGPU in desktop Chrome or Edge, and Chrome’s built-in Gemini Nano. Either way the first run is a one-time download. The smallest model on the SS33 skill I</summary>
+    <summary>submitted by readyai to localllama 9 points | 2 comments Two ways I know of to run a chat model inside a browser tab with no Ollama or llama.cpp install: models on WebGPU in desktop Chrome or Edge, and Chrome’s built-in Gemini Nano. Either way the first run is a one-time download. The smallest model on the SS33 skill I</summary>
   </entry>
   <entry>
     <title>Qwen4-35B-A3B added to Radiance</title>
@@ -220,7 +229,7 @@
     <updated>2026-12-05T03:49:49.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by avidamoeba to localllama 6 points | 0 comments https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iq8r-rtn 100-150tps decode on a single R9700 with 500K context 200tps with 2 40tps decode on a single R9700 with VRAM capped at 14GB and 200K context, this will be plenty usable on 16GB GPUs — Also covered by: Lemmy c/localllama, Lemmy c/localllama</summary>
+    <summary>submitted by avidamoeba to localllama 10 points | 0 comments https://huggingface.co/StillDeadcode/qwen4-35b-a3b-iq8r-rtn 100-150tps decode on a single R9700 with 500K context 200tps with 2 40tps decode on a single R9700 with VRAM capped at 14GB and 200K context, this will be plenty usable on 16GB GPUs — Also covered by: Lemmy c/localllama, Lemmy c/localllama</summary>
   </entry>
   <entry>
     <title>langchain v1.8.7 released</title>
@@ -232,22 +241,13 @@
     <summary>Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 )</summary>
   </entry>
   <entry>
-    <title>Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video</id>
-    <updated>2026-12-05T00:03:34.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>UK spy chief warns over Russian use of AI for ‘cognitive warfare’</title>
+    <link href="https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1</id>
+    <updated>2026-12-05T09:50:43.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI FINANCE"/>
-    <summary>When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, and why his core pri</summary>
-  </entry>
-  <entry>
-    <title>Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire</id>
-    <updated>2026-12-05T06:00:00.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.</summary>
+    <summary>Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says</summary>
   </entry>
   <entry>
     <title>Introducing Chronos-3: Steering forecasts with natural language</title>
