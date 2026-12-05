@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-05T22:08:33.776Z</updated>
+  <updated>2026-12-05T23:08:39.303Z</updated>
   <entry>
     <title>Anthropic, OpenAI Issue Rare Joint Statement on Cryptography</title>
     <link href="https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography"/>
@@ -25,13 +25,22 @@
     <summary>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...] — Also covered by: The Hacker News, The Verge AI, Techmeme</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13019 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13019"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13019</id>
-    <updated>2026-12-05T18:31:01.000Z</updated>
+    <title>llama.cpp b13023 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13023"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13023</id>
+    <updated>2026-12-05T22:54:47.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only &quot;r&quot; to early-clobber output &quot;=&amp;r&quot;  — Also covered by: ggml-org/whisper.cpp</summary>
+    <category term="MODEL RELEASES"/>
+    <summary>hexagon: optimized Gated Delta Net and improved fusion ( #33831 ) hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base staging. Assisted-by: Gemini hexagon: c — Also covered by: ggml-org/whisper.cpp</summary>
+  </entry>
+  <entry>
+    <title>MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"/>
+    <id>https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning</id>
+    <updated>2026-12-05T13:49:14.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including g — Also covered by: FT Artificial Intelligence</summary>
   </entry>
   <entry>
     <title>Expanding AI access for California’s public servants</title>
@@ -79,15 +88,6 @@
     <summary>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.22 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</id>
-    <updated>2026-12-05T16:41:42.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
-  </entry>
-  <entry>
     <title>Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls</title>
     <link href="https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls"/>
     <id>https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls</id>
@@ -131,6 +131,15 @@
     <author><name>ServeTheHome</name></author>
     <category term="PRODUCTS"/>
     <summary>Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market The post Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster appeared first on ServeTheHome .</summary>
+  </entry>
+  <entry>
+    <title>b13011: rpc : add rdma_cm setup path for IB and iWARP (#28494)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13011"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13011</id>
+    <updated>2026-12-05T10:37:25.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="HARDWARE"/>
+    <summary>The RDMA probe only matches IP-mapped GIDs, which exist on RoCE but not on native InfiniBand or iWARP, so RPC silently used TCP there. iWARP also cannot reach RTS with a manual QP transition. Fall back to rdma_cm when the GID probe fails; the data path is unchanged. The IB CM sets min_rnr_timer to 0 (655 ms), which sta</summary>
   </entry>
   <entry>
     <title>Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects</title>
@@ -205,6 +214,15 @@
     <summary>Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems</summary>
   </entry>
   <entry>
+    <title>ollama v0.40.22 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</id>
+    <updated>2026-12-05T16:41:42.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
+  </entry>
+  <entry>
     <title>b13015: model : apply control vectors in qwen4exp (#33786)</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13015"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13015</id>
@@ -212,15 +230,6 @@
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Assisted-by: Claude Opus 5.5 Co-authored-by: eltkey 221709055+eltkeyyy@users.noreply.github.com</summary>
-  </entry>
-  <entry>
-    <title>OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade</title>
-    <link href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade"/>
-    <id>https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade</id>
-    <updated>2026-12-05T20:04:56.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affect</summary>
   </entry>
   <entry>
     <title>Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)</title>
@@ -266,14 +275,5 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.</summary>
-  </entry>
-  <entry>
-    <title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
-    <link href="https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework"/>
-    <id>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework</id>
-    <updated>2026-12-05T15:18:20.000Z</updated>
-    <author><name>MarkTechPost</name></author>
-    <category term="RESEARCH"/>
-    <summary>Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework a</summary>
   </entry>
 </feed>
