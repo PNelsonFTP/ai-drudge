@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-05T16:08:37.888Z</updated>
+  <updated>2026-12-05T17:08:41.744Z</updated>
   <entry>
-    <title>llama.cpp b13014 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13014"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13014</id>
-    <updated>2026-12-05T14:43:26.000Z</updated>
+    <title>llama.cpp b13016 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13016"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13016</id>
+    <updated>2026-12-05T16:24:00.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>HIP: tune Vega20 MMVQ-to-MMQ batch crossover for speculative verify (… — Also covered by: ggml-org/whisper.cpp</summary>
+    <category term="MODEL RELEASES"/>
+    <summary>ggml-cpu : move f8_e4m3 dot product locals inside arch guard ( #33810 ) Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714 . Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestatio — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare</title>
@@ -88,22 +88,13 @@
     <summary>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
   </entry>
   <entry>
-    <title>b13016: ggml-cpu : move f8_e4m3 dot product locals inside arch guard (#33810)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13016"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13016</id>
-    <updated>2026-12-05T15:38:04.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714 . Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</summary>
-  </entry>
-  <entry>
-    <title>Buffett Was the Anti-Jensen</title>
-    <link href="https://www.theinformation.com/articles/buffett-anti-jensen"/>
-    <id>https://www.theinformation.com/articles/buffett-anti-jensen</id>
-    <updated>2026-12-05T16:01:33.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>OpenAI CFO says its ad business &quot;annualized a $3B run rate&quot; off Cyber Monday, &quot;less than a month&quot; after hitting $2B, but &quot;it will take a bit&quot; to become steady (Julie Bort/TechCrunch)</title>
+    <link href="https://www.techmeme.com/261205/p11"/>
+    <id>https://www.techmeme.com/261205/p11</id>
+    <updated>2026-12-05T16:45:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Welcome, Weekenders! The death of Warren Buffett, the billionaire former Berkshire Hathaway CEO, coming amid the resurrection of Jensen Huang, the billionaire Nvidia co-founder, presents a study of sharp contrasts, don’t it? On Tuesday, Buffett died at 96, prompting an outpouring of tributes to his fine, folksy qualiti</summary>
+    <summary>Julie Bort / TechCrunch : OpenAI CFO says its ad business “annualized a $3B run rate” off Cyber Monday, “less than a month” after hitting $2B, but “it will take a bit” to become steady — OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal.</summary>
   </entry>
   <entry>
     <title>Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording</title>
@@ -169,13 +160,13 @@
     <summary>For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways. Then it turned out these were more than rumors. Our systems are less secure than we expected, and will remain secure for less time than we expected. The NSA has issued an advisory , and there was</summary>
   </entry>
   <entry>
-    <title>OpenAI's latest AI models can now break into a complex simulated network without any human help</title>
-    <link href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help"/>
-    <id>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help</id>
-    <updated>2026-12-05T10:29:04.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>Anthropic’s Claude Still Falls for Old Jailbreak Exploits</title>
+    <link href="https://spectrum.ieee.org/anthropic-ipo-security"/>
+    <id>https://spectrum.ieee.org/anthropic-ipo-security</id>
+    <updated>2026-12-04T14:00:01.000Z</updated>
+    <author><name>IEEE Spectrum AI</name></author>
     <category term="AI SECURITY"/>
-    <summary>The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The ar</summary>
+    <summary>Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has c</summary>
   </entry>
   <entry>
     <title>GL.iNet admits using reverse shells on routers during breach response</title>
@@ -232,6 +223,15 @@
     <summary>Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-</summary>
   </entry>
   <entry>
+    <title>ollama v0.40.22 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</id>
+    <updated>2026-12-05T16:41:42.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
+  </entry>
+  <entry>
     <title>b13015: model : apply control vectors in qwen4exp (#33786)</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13015"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13015</id>
@@ -239,6 +239,24 @@
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Assisted-by: Claude Opus 5.5 Co-authored-by: eltkey 221709055+eltkeyyy@users.noreply.github.com</summary>
+  </entry>
+  <entry>
+    <title>Buffett Was the Anti-Jensen</title>
+    <link href="https://www.theinformation.com/articles/buffett-anti-jensen"/>
+    <id>https://www.theinformation.com/articles/buffett-anti-jensen</id>
+    <updated>2026-12-05T16:01:33.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Welcome, Weekenders! The death of Warren Buffett, the billionaire former Berkshire Hathaway CEO, coming amid the resurrection of Jensen Huang, the billionaire Nvidia co-founder, presents a study of sharp contrasts, don’t it? On Tuesday, Buffett died at 96, prompting an outpouring of tributes to his fine, folksy qualiti</summary>
+  </entry>
+  <entry>
+    <title>Jensen Huang does not recall</title>
+    <link href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"/>
+    <id>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall</id>
+    <updated>2026-12-05T16:45:11.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</summary>
   </entry>
   <entry>
     <title>b13013: mtmd: enforce no_realloc (#33377)</title>
@@ -257,23 +275,5 @@
     <author><name>langchain-ai/langchain</name></author>
     <category term="AGENTS &amp; TOOLS"/>
     <summary>Changes since langchain-openai==1.8.6 release(openai): 1.8.7 ( #42275 ) fix(openai): bound stream open wait with stream_chunk_timeout ( #42252 ) refactor: cleanups after Python 3.10 removal ( #41860 )</summary>
-  </entry>
-  <entry>
-    <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
-    <link href="https://simonwillison.net/2026/Dec/4/talk-python"/>
-    <id>https://simonwillison.net/2026/Dec/4/talk-python</id>
-    <updated>2026-12-04T23:54:46.000Z</updated>
-    <author><name>Simon Willison</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents</summary>
-  </entry>
-  <entry>
-    <title>How a $1 Trillion Fund Thinks About Investing for Generations</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video</id>
-    <updated>2026-12-05T15:03:56.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 200 years. Former Bri</summary>
   </entry>
 </feed>
