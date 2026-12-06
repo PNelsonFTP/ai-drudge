@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-06T13:08:34.334Z</updated>
+  <updated>2026-12-06T14:08:45.630Z</updated>
   <entry>
     <title>Anthropic, OpenAI Issue Rare Joint Statement on Cryptography</title>
     <link href="https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography"/>
@@ -25,13 +25,13 @@
     <summary>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...] — Also covered by: The Hacker News, The Verge AI</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13026 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13026"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13026</id>
-    <updated>2026-12-06T11:19:00.000Z</updated>
+    <title>llama.cpp b13030 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13030"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13030</id>
+    <updated>2026-12-06T13:56:17.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>vulkan : support strided F32 inputs for OUT_PROD ( #33538 ) vulkan : support strided F32 inputs for OUT_PROD vulkan : simplify OUT_PROD support check sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77072022 — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>metal : add native F8_E4M3 support ( #33533 ) metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA head-size list for 32-aligned K/V. This mak — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Expanding AI access for California’s public servants</title>
@@ -52,13 +52,13 @@
     <summary>Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pushed him to repay a $4.6 million company loan, CNBC reports. LeBlanc has sued, the company missed another payroll, and co-founder Arjun Sethi has reportedly left. — Also covered by: CNBC Tech</summary>
   </entry>
   <entry>
-    <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-    <link href="https://openai.com/business/customer-stories/intuit"/>
-    <id>https://openai.com/business/customer-stories/intuit</id>
-    <updated>2026-12-03T14:00:00.000Z</updated>
+    <title>Sierra completes 3 months of work in 2 days with Codex</title>
+    <link href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"/>
+    <id>https://openai.com/business/customer-stories/sierra-internal-ai-codex</id>
+    <updated>2026-12-04T00:00:00.000Z</updated>
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</summary>
+    <summary>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</summary>
   </entry>
   <entry>
     <title>A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web</title>
@@ -79,22 +79,13 @@
     <summary>Bloomberg : How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his problems at work.</summary>
   </entry>
   <entry>
-    <title>b13028: metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13028"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13028</id>
-    <updated>2026-12-06T12:12:43.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Assisted-by: Antigravity</summary>
-  </entry>
-  <entry>
-    <title>Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms</id>
-    <updated>2026-12-06T12:24:01.000Z</updated>
+    <title>Congress Examines Gaps in Nvidia Chip Oversight</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video</id>
+    <updated>2026-12-06T13:31:28.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadline to form a government expires.</summary>
+    <summary>Republican Senator Mike Rounds of South Dakota tells Bloomberg This Weekend’s David Gura that he wants answers about an 18-month delay in the Commerce Department’s investigation into the potential diversion of Nvidia chips to China, as CEO Jensen Huang prepares for another congressional hearing. In the interview aired </summary>
   </entry>
   <entry>
     <title>Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</title>
@@ -104,15 +95,6 @@
     <author><name>MarkTechPost</name></author>
     <category term="RESEARCH"/>
     <summary>Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPo</summary>
-  </entry>
-  <entry>
-    <title>Homemade Pentium Pro-class PC released for Xilinx FPGA users</title>
-    <link href="https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake"/>
-    <id>https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake</id>
-    <updated>2026-12-06T13:05:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="PRODUCTS"/>
-    <summary>An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.</summary>
   </entry>
   <entry>
     <title>Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux</title>
@@ -136,7 +118,7 @@
     <title>Letter to the Prime Minister from the AI Security Institute</title>
     <link href="https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"/>
     <id>https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</id>
-    <updated>2026-12-06T13:08:18.324Z</updated>
+    <updated>2026-12-06T14:08:18.486Z</updated>
     <author><name>UK AISI Blog</name></author>
     <category term="AI SECURITY"/>
   </entry>
@@ -195,6 +177,15 @@
     <summary>Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolera</summary>
   </entry>
   <entry>
+    <title>Less news coverage pushed Claude users to seek more voting guidance</title>
+    <link href="https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance"/>
+    <id>https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance</id>
+    <updated>2026-12-06T14:01:43.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users</summary>
+  </entry>
+  <entry>
     <title>Clay Mathematics Institute calls the Riemann proof &quot;a moment of enormous historic significance&quot; but won't pay until humans understand it</title>
     <link href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it"/>
     <id>https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it</id>
@@ -202,15 +193,6 @@
     <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
     <summary>The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an &quot;unhurried n</summary>
-  </entry>
-  <entry>
-    <title>Pangram's own CEO says people trust the AI detector more than they should</title>
-    <link href="https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should"/>
-    <id>https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should</id>
-    <updated>2026-12-06T11:44:43.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says pe</summary>
   </entry>
   <entry>
     <title>Bedfordshire datacentre plan faces legal challenge over carbon emissions</title>
@@ -240,13 +222,31 @@
     <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
   </entry>
   <entry>
-    <title>lobe-chat v0.0.411 released</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.411"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.411</id>
-    <updated>2026-12-06T10:02:20.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
+    <title>Anyone using maki agent?</title>
+    <link href="https://sh.itjust.works/post/71013612"/>
+    <id>https://sh.itjust.works/post/71013612</id>
+    <updated>2026-12-06T10:09:55.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by robber to localllama 4 points | 0 comments https://github.com/tontinton/maki It’s probably a bit more opinionated than Pi and includes more features by default, but I’m kind of attracted to its style and the efficient core + extensibility philosophy. I’ve only used it for a few simpler web dev tasks and se</summary>
+  </entry>
+  <entry>
+    <title>qwen-code v0.29.4-nightly.20261206.4ef193f0 released</title>
+    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4-nightly.20261206.4ef193f0"/>
+    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4-nightly.20261206.4ef193f0</id>
+    <updated>2026-12-06T07:27:45.000Z</updated>
+    <author><name>QwenLM/qwen-code</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>✨ feat(agent-inbox): pluggable inbox sources, typing and decline for …</summary>
+    <summary>What's Changed docs(design): mark Rust session scanner design as implemented by @wenshao in #19117 fix(managed-agent): stop activation lease renewal on Hosted Harness work-poll stall by @doudouOUC in #19139 perf(managed-agent): harden lock follow-ups and test coverage by @doudouOUC in #19140 fix(managed-agent-server): </summary>
+  </entry>
+  <entry>
+    <title>Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms</id>
+    <updated>2026-12-06T12:24:01.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadline to form a government expires.</summary>
   </entry>
   <entry>
     <title>China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds</title>
@@ -258,15 +258,6 @@
     <summary>China’s securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan ($2.9 billion) in improperly used corporate funds this year, as authorities tightened oversight of corporate governance.</summary>
   </entry>
   <entry>
-    <title>Could Change Affordable Housing in America</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america</id>
-    <updated>2026-12-06T13:00:37.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with rising vacancies. A post-Covid building boom added nearly 20,000 units to the metro area in 2024 alone, pushing rents down almost 3% year over </summary>
-  </entry>
-  <entry>
     <title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
     <link href="https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework"/>
     <id>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework</id>
@@ -274,5 +265,14 @@
     <author><name>MarkTechPost</name></author>
     <category term="RESEARCH"/>
     <summary>Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework a</summary>
+  </entry>
+  <entry>
+    <title>Homemade Pentium Pro-class PC released for Xilinx FPGA users</title>
+    <link href="https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake"/>
+    <id>https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake</id>
+    <updated>2026-12-06T13:05:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <category term="PRODUCTS"/>
+    <summary>An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.</summary>
   </entry>
 </feed>
