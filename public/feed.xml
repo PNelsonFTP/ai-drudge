@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-06T22:08:40.696Z</updated>
+  <updated>2026-12-06T23:08:44.576Z</updated>
   <entry>
     <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
     <link href="https://openai.com/index/joint-statement-recent-advances-cryptography"/>
@@ -16,13 +16,13 @@
     <summary>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13034 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13034"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13034</id>
-    <updated>2026-12-06T19:16:19.000Z</updated>
+    <title>llama.cpp b13037 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13037"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13037</id>
+    <updated>2026-12-06T22:51:47.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>test-mtmd-model: Fix MSVC build ( #33811 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77169321 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubunt — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>CUDA: speed up im2col when IC KH KW is small ( #33791 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77212740 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm6 — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
@@ -43,15 +43,6 @@
     <summary>The National Security Agency is considering broad restrictions on cryptography research by AI companies, Reuters reported Sunday, citing people familiar with the matter. The potential rules include requiring people in the AI industry doing sensitive cryptography work to get U.S. government ... — Also covered by: Reuters AI (Google News)</summary>
   </entry>
   <entry>
-    <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
-    <link href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"/>
-    <id>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible</id>
-    <updated>2026-12-06T16:32:36.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</summary>
-  </entry>
-  <entry>
     <title>UK business secretary rejects calls to regulate frontier AI models</title>
     <link href="https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1"/>
     <id>https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1</id>
@@ -59,6 +50,15 @@
     <author><name>FT Artificial Intelligence</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release — Also covered by: The Guardian AI</summary>
+  </entry>
+  <entry>
+    <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
+    <link href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"/>
+    <id>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible</id>
+    <updated>2026-12-06T16:32:36.000Z</updated>
+    <author><name>TechCrunch Startups</name></author>
+    <category term="CYBER DEFENSE"/>
+    <summary>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</summary>
   </entry>
   <entry>
     <title>Expanding AI access for California’s public servants</title>
@@ -97,13 +97,22 @@
     <summary>Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )</summary>
   </entry>
   <entry>
-    <title>Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net</id>
-    <updated>2026-12-06T19:53:07.000Z</updated>
+    <title>The unreasonable effectiveness of ticketing systems for agents</title>
+    <link href="https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"/>
+    <id>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</id>
+    <updated>2026-12-06T22:21:11.000Z</updated>
+    <author><name>LangChain Blog</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.</summary>
+  </entry>
+  <entry>
+    <title>Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap</id>
+    <updated>2026-12-06T22:12:43.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Bond investors are the most divided over the the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.</summary>
+    <summary>Asian stocks may open lower Monday, tracking losses in US peers as weak jobs data and renewed concerns over the artificial-intelligence trade dimmed hopes for a year-end rally.</summary>
   </entry>
   <entry>
     <title>Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</title>
@@ -124,13 +133,13 @@
     <summary>The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio</summary>
   </entry>
   <entry>
-    <title>U.S. nuclear missile base orders seven DJI drones despite Pentagon ban</title>
-    <link href="https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training"/>
-    <id>https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training</id>
-    <updated>2026-12-06T15:05:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
+    <title>Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26</title>
+    <link href="https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26"/>
+    <id>https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26</id>
+    <updated>2026-12-06T22:09:03.000Z</updated>
+    <author><name>ServeTheHome</name></author>
     <category term="HARDWARE"/>
-    <summary>The USAF will use the DJI drones to familiarize its security forces with their RF signature and flight characteristics.</summary>
+    <summary>At SC26, we saw the nodes powering Google Cloud's wild 10TB/s managed Lustre offering and the C4NX instances The post Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26 appeared first on ServeTheHome .</summary>
   </entry>
   <entry>
     <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
@@ -142,19 +151,19 @@
     <summary>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &quot;hack back&quot; and compromise the attacker's environment. [...]</summary>
   </entry>
   <entry>
-    <title>Massachusetts might become the first US state to require independent AI evals</title>
-    <link href="https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require"/>
-    <id>https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require</id>
-    <updated>2026-12-06T19:22:29.000Z</updated>
-    <author><name>LessWrong</name></author>
+    <title>UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)</title>
+    <link href="https://www.techmeme.com/261206/p8"/>
+    <id>https://www.techmeme.com/261206/p8</id>
+    <updated>2026-12-06T17:10:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>Contrary to popular opinion, California is not the only US state. TL;DR Massachusetts ' Senate passed a provision that would require independent evaluators to test the most capable models for catastrophic risk . However, it's inside an economic development bill that has been in conference committee since July 30. And t</summary>
+    <summary>Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models — Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk</summary>
   </entry>
   <entry>
     <title>Letter to the Prime Minister from the AI Security Institute</title>
     <link href="https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"/>
     <id>https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</id>
-    <updated>2026-12-06T22:08:21.032Z</updated>
+    <updated>2026-12-06T23:08:22.218Z</updated>
     <author><name>UK AISI Blog</name></author>
     <category term="AI SECURITY"/>
   </entry>
@@ -213,6 +222,15 @@
     <summary>Businesses are starting to embrace Google ’s new crop of Gemini models, propelling the company’s resurgence as a competitor to Anthropic and OpenAI on the AI frontier. Companies including AI coding-tools maker Replit and human resources software company Rippling have incorporated Gemini 4 models, which Google has relea</summary>
   </entry>
   <entry>
+    <title>Nvidia’s Worsening Weakness</title>
+    <link href="https://www.theinformation.com/articles/nvidias-worsening-weakness"/>
+    <id>https://www.theinformation.com/articles/nvidias-worsening-weakness</id>
+    <updated>2026-12-06T23:01:14.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Greetings! I’m not so much waiting for the proverbial other shoe to drop in the Nvidia-Jensen Huang drama as I am sitting here expecting to see an anvil or a baby grand piano fall from the sky, Looney Tunes style. On Friday, Nvidia said in an SEC filing it would have to delay submitting its latest quarterly report beca</summary>
+  </entry>
+  <entry>
     <title>Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)</title>
     <link href="https://www.techmeme.com/261206/p10"/>
     <id>https://www.techmeme.com/261206/p10</id>
@@ -222,40 +240,31 @@
     <summary>Jim VandeHei / Axios : Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases — I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.</summary>
   </entry>
   <entry>
-    <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
-    <link href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing"/>
-    <id>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing</id>
-    <updated>2026-12-06T21:03:40.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>This was probably inevitable.</summary>
-  </entry>
-  <entry>
-    <title>b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13035"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13035</id>
-    <updated>2026-12-06T17:30:23.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos de</summary>
-  </entry>
-  <entry>
     <title>Making Open-Source Models Reliable Research Assistants for Mathematicians</title>
     <link href="https://sh.itjust.works/post/71032479"/>
     <id>https://sh.itjust.works/post/71032479</id>
     <updated>2026-12-06T18:38:00.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by ThelastfingerofH to localllama 9 points | 0 comments https://hy.tencent.ai/research/hymath?langVersion=en</summary>
+    <summary>submitted by ThelastfingerofH to localllama 10 points | 0 comments https://hy.tencent.ai/research/hymath?langVersion=en</summary>
   </entry>
   <entry>
-    <title>Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing</title>
-    <link href="https://www.infoq.com/news/2026/12/datadog-pg-proxy"/>
-    <id>https://www.infoq.com/news/2026/12/datadog-pg-proxy</id>
-    <updated>2026-12-06T18:10:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified solution, rather than relying on separate tools. PG Proxy operates in front of thousands of PostgreSQL hosts and hu</summary>
+    <title>Qwen-4 35B A3B is quite good at shopping recommendations</title>
+    <link href="https://sh.itjust.works/post/71036525"/>
+    <id>https://sh.itjust.works/post/71036525</id>
+    <updated>2026-12-06T20:14:14.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by Anafroj to localllama 13 points | 11 comments I’m still discovering what I can do with this model, but I already found something at which it’s surprisingly good: specifying something I want to buy, giving it a set of constraints, and letting it do agentic search on the web for it. It actually does better t</summary>
+  </entry>
+  <entry>
+    <title>Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net</id>
+    <updated>2026-12-06T19:53:07.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.</summary>
   </entry>
   <entry>
     <title>Slovenians Vote Against Plan to Ease Tax Burden on Richest</title>
@@ -265,14 +274,5 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.</summary>
-  </entry>
-  <entry>
-    <title>Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video</id>
-    <updated>2026-12-06T16:43:45.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy Secretary Hung Cao, Northrop Grumman CEO Kathy Warden, Hadrian CEO Chris Power, Sen. Kevin Cramer (R) No</summary>
   </entry>
 </feed>
