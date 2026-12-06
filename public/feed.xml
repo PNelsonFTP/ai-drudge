@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-06T03:08:40.820Z</updated>
+  <updated>2026-12-06T04:08:35.220Z</updated>
   <entry>
     <title>Anthropic, OpenAI Issue Rare Joint Statement on Cryptography</title>
     <link href="https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography"/>
@@ -25,13 +25,13 @@
     <summary>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...] — Also covered by: The Hacker News, The Verge AI, Techmeme</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13023 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13023"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13023</id>
-    <updated>2026-12-05T22:54:47.000Z</updated>
+    <title>llama.cpp b13024 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13024"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13024</id>
+    <updated>2026-12-06T03:57:25.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>hexagon: optimized Gated Delta Net and improved fusion ( #33831 ) hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base staging. Assisted-by: Gemini hexagon: c — Also covered by: ggml-org/whisper.cpp</summary>
+    <category term="LOCAL MODELS"/>
+    <summary>moe-cache : pipelined direct I/O reads of the uploaded experts ( #33698 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76994157 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare</title>
@@ -88,6 +88,15 @@
     <summary>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
   </entry>
   <entry>
+    <title>ollama v0.40.22 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</id>
+    <updated>2026-12-05T16:41:42.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
+  </entry>
+  <entry>
     <title>Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls</title>
     <link href="https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls"/>
     <id>https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls</id>
@@ -133,15 +142,6 @@
     <summary>Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market The post Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster appeared first on ServeTheHome .</summary>
   </entry>
   <entry>
-    <title>b13011: rpc : add rdma_cm setup path for IB and iWARP (#28494)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13011"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13011</id>
-    <updated>2026-12-05T10:37:25.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="HARDWARE"/>
-    <summary>The RDMA probe only matches IP-mapped GIDs, which exist on RoCE but not on native InfiniBand or iWARP, so RPC silently used TCP there. iWARP also cannot reach RTS with a manual QP transition. Fall back to rdma_cm when the GID probe fails; the data path is unchanged. The IB CM sets min_rnr_timer to 0 (655 ms), which sta</summary>
-  </entry>
-  <entry>
     <title>Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects</title>
     <link href="https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects"/>
     <id>https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects</id>
@@ -151,13 +151,13 @@
     <summary>TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a... The post Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation </summary>
   </entry>
   <entry>
-    <title>Ban RSI Rally at the California State Capitol</title>
-    <link href="https://www.lesswrong.com/events/MArDZBgLF5LWAqkP8/ban-rsi-rally-at-the-california-state-capitol-1"/>
-    <id>https://www.lesswrong.com/events/MArDZBgLF5LWAqkP8/ban-rsi-rally-at-the-california-state-capitol-1</id>
-    <updated>2026-12-05T19:27:14.000Z</updated>
+    <title>Frontier models fold proteins with recall, not reasoning</title>
+    <link href="https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"/>
+    <id>https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning</id>
+    <updated>2026-12-06T03:04:33.000Z</updated>
     <author><name>LessWrong</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>When: Monday, Dec 7, 11am to 1pm Where: Capitol Park, on the east side of the Capitol in Sacramento (between 12th and 13th St, south half) RSVP: bit.ly/ban-rsi-sacramento Buses: from Berkeley and from Stanford (sign up at the links) More info: pacingai.ca Monday is the first day of the new legislative session. Speakers</summary>
+    <summary>Recently, many people on twitter have been talking about generalized models – i.e., our favorite frontier reasoning models – overtaking specialized models like AlphaFold. [1] This, to my knowledge, started with Rowan’s inverse-folding with LLMs [2] and went appropriately viral after releases from both Anthropic and Ope</summary>
   </entry>
   <entry>
     <title>AWS Credential Daemon Protects Developer AWS Keys From Prompt Injection and Credential Theft</title>
@@ -196,15 +196,6 @@
     <summary>Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm </summary>
   </entry>
   <entry>
-    <title>ollama v0.40.22 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</id>
-    <updated>2026-12-05T16:41:42.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
-  </entry>
-  <entry>
     <title>b13015: model : apply control vectors in qwen4exp (#33786)</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13015"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13015</id>
@@ -212,6 +203,15 @@
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Assisted-by: Claude Opus 5.5 Co-authored-by: eltkey 221709055+eltkeyyy@users.noreply.github.com</summary>
+  </entry>
+  <entry>
+    <title>OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade</title>
+    <link href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade"/>
+    <id>https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade</id>
+    <updated>2026-12-05T20:04:56.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affect</summary>
   </entry>
   <entry>
     <title>Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)</title>
