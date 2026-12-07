@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-06T23:08:44.576Z</updated>
+  <updated>2026-12-07T01:12:39.784Z</updated>
   <entry>
     <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
     <link href="https://openai.com/index/joint-statement-recent-advances-cryptography"/>
@@ -16,13 +16,13 @@
     <summary>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13037 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13037"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13037</id>
-    <updated>2026-12-06T22:51:47.000Z</updated>
+    <title>llama.cpp b13041 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13041"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13041</id>
+    <updated>2026-12-07T00:14:40.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>CUDA: speed up im2col when IC KH KW is small ( #33791 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77212740 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm6 — Also covered by: ggml-org/whisper.cpp</summary>
+    <summary>server: fix for templates dropping media marker ( #33933 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77232235 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu a — Also covered by: ggml-org/whisper.cpp</summary>
   </entry>
   <entry>
     <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
@@ -32,24 +32,6 @@
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Anything is recommending that its app-building customers migrate to rival Replit.</summary>
-  </entry>
-  <entry>
-    <title>NSA Said to Consider Restrictions on AI-Powered Cryptography Work</title>
-    <link href="https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work"/>
-    <id>https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work</id>
-    <updated>2026-12-06T21:52:55.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>The National Security Agency is considering broad restrictions on cryptography research by AI companies, Reuters reported Sunday, citing people familiar with the matter. The potential rules include requiring people in the AI industry doing sensitive cryptography work to get U.S. government ... — Also covered by: Reuters AI (Google News)</summary>
-  </entry>
-  <entry>
-    <title>UK business secretary rejects calls to regulate frontier AI models</title>
-    <link href="https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1</id>
-    <updated>2026-12-06T13:50:04.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release — Also covered by: The Guardian AI</summary>
   </entry>
   <entry>
     <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
@@ -79,67 +61,40 @@
     <summary>Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pushed him to repay a $4.6 million company loan, CNBC reports. LeBlanc has sued, the company missed another payroll, and co-founder Arjun Sethi has reportedly left. — Also covered by: CNBC Tech</summary>
   </entry>
   <entry>
-    <title>Sierra completes 3 months of work in 2 days with Codex</title>
-    <link href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"/>
-    <id>https://openai.com/business/customer-stories/sierra-internal-ai-codex</id>
-    <updated>2026-12-04T00:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
+    <title>DeepSeek vs Claude: Price, Quality and Real Usage Compared</title>
+    <link href="https://openrouter.ai/blog/insights/deepseek-vs-claude"/>
+    <id>https://openrouter.ai/blog/insights/deepseek-vs-claude</id>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <author><name>OpenRouter Blog</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</summary>
+    <summary>If you are weighing DeepSeek vs Claude for a coding agent, we recommend DeepSeek V4.1 Flash 1017 for routine, well-specified agent work and Claude Sonnet 5.5 or Opus 5.5 for ambiguous specs and hard reasoning. In real Claude Code sessions of 10 to 49 turns on OpenRouter, the median cost was $0.027 on DeepSeek V4.1 Flas</summary>
   </entry>
   <entry>
-    <title>rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
-    <link href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"/>
-    <id>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</id>
-    <updated>2026-12-06T19:43:58.000Z</updated>
-    <author><name>vllm-project/vllm</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )</summary>
-  </entry>
-  <entry>
-    <title>The unreasonable effectiveness of ticketing systems for agents</title>
-    <link href="https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"/>
-    <id>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</id>
-    <updated>2026-12-06T22:21:11.000Z</updated>
-    <author><name>LangChain Blog</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.</summary>
-  </entry>
-  <entry>
-    <title>Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap</id>
-    <updated>2026-12-06T22:12:43.000Z</updated>
+    <title>Hedge Funds Turn Bearish on Aussie for First Time Since 2025</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025</id>
+    <updated>2026-12-06T23:02:29.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Asian stocks may open lower Monday, tracking losses in US peers as weak jobs data and renewed concerns over the artificial-intelligence trade dimmed hopes for a year-end rally.</summary>
+    <summary>Hedge funds have turned bearish on the Australian dollar for the first time in a year as concerns over the artificial-intelligence trade and expectations for interest-rate cuts threaten to deepen the currency’s decline.</summary>
   </entry>
   <entry>
-    <title>Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</title>
-    <link href="https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model"/>
-    <id>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</id>
-    <updated>2026-12-06T04:15:25.000Z</updated>
-    <author><name>MarkTechPost</name></author>
+    <title>How to Evaluate a RAG Pipeline</title>
+    <link href="https://openrouter.ai/blog/tutorials/rag-evaluation"/>
+    <id>https://openrouter.ai/blog/tutorials/rag-evaluation</id>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <author><name>OpenRouter Blog</name></author>
     <category term="RESEARCH"/>
-    <summary>Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPo</summary>
+    <summary>A user tells you your RAG bot gave a wrong answer, and now you have to work out why. RAG evaluation is how you find out.</summary>
   </entry>
   <entry>
-    <title>AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights</title>
-    <link href="https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights"/>
-    <id>https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights</id>
-    <updated>2026-12-06T20:07:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
-    <category term="PRODUCTS"/>
-    <summary>The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio</summary>
-  </entry>
-  <entry>
-    <title>Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26</title>
-    <link href="https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26"/>
-    <id>https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26</id>
-    <updated>2026-12-06T22:09:03.000Z</updated>
-    <author><name>ServeTheHome</name></author>
+    <title>Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)</title>
+    <link href="https://www.techmeme.com/261206/p15"/>
+    <id>https://www.techmeme.com/261206/p15</id>
+    <updated>2026-12-07T00:55:02.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="HARDWARE"/>
-    <summary>At SC26, we saw the nodes powering Google Cloud's wild 10TB/s managed Lustre offering and the C4NX instances The post Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26 appeared first on ServeTheHome .</summary>
+    <summary>Bloomberg : Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on — Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster …</summary>
   </entry>
   <entry>
     <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
@@ -151,19 +106,19 @@
     <summary>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &quot;hack back&quot; and compromise the attacker's environment. [...]</summary>
   </entry>
   <entry>
-    <title>UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)</title>
-    <link href="https://www.techmeme.com/261206/p8"/>
-    <id>https://www.techmeme.com/261206/p8</id>
-    <updated>2026-12-06T17:10:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>Why do models behave worse when tested?</title>
+    <link href="https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested"/>
+    <id>https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested</id>
+    <updated>2026-12-06T23:42:42.000Z</updated>
+    <author><name>LessWrong</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models — Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk</summary>
+    <summary>The standard worry about evaluation awareness is deceptive alignment : models who know they're being evaluated will behave well on tests, then misbehave in the real world. But some of the most serious alignment incidents we've seen thus far show the exact opposite pattern, which we might call &quot;reverse deceptive alignme</summary>
   </entry>
   <entry>
     <title>Letter to the Prime Minister from the AI Security Institute</title>
     <link href="https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"/>
     <id>https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</id>
-    <updated>2026-12-06T23:08:22.218Z</updated>
+    <updated>2026-12-07T01:12:18.821Z</updated>
     <author><name>UK AISI Blog</name></author>
     <category term="AI SECURITY"/>
   </entry>
@@ -195,13 +150,22 @@
     <summary>Your Sunday briefing on AI and the exponential age</summary>
   </entry>
   <entry>
-    <title>UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing</title>
-    <link href="https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"/>
-    <id>https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing</id>
-    <updated>2026-12-06T09:31:34.000Z</updated>
-    <author><name>The Quantum Insider</name></author>
+    <title>Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System</title>
+    <link href="https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system"/>
+    <id>https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system</id>
+    <updated>2026-12-07T00:28:47.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
     <category term="QUANTUM"/>
-    <summary>Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolera</summary>
+    <summary>Infleqtion secured a £14 million (US$18.2 million) contract from Innovate UK to build a 1,000-qubit neutral-atom quantum computer in the UK, expanding on their previous 100-qubit system. This project, which involves collaborations with academic and industry partners, aims to accelerate mid-circuit readout and quantum e</summary>
+  </entry>
+  <entry>
+    <title>rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
+    <link href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"/>
+    <id>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</id>
+    <updated>2026-12-06T19:43:58.000Z</updated>
+    <author><name>vllm-project/vllm</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )</summary>
   </entry>
   <entry>
     <title>Why you shouldn't blindly trust AI predictions from Silicon Valley</title>
@@ -213,13 +177,13 @@
     <summary>Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles </summary>
   </entry>
   <entry>
-    <title>Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI</title>
-    <link href="https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai"/>
-    <id>https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai</id>
-    <updated>2026-12-06T19:00:42.000Z</updated>
+    <title>Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain</title>
+    <link href="https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain"/>
+    <id>https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain</id>
+    <updated>2026-12-07T01:01:11.000Z</updated>
     <author><name>The Information</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Businesses are starting to embrace Google ’s new crop of Gemini models, propelling the company’s resurgence as a competitor to Anthropic and OpenAI on the AI frontier. Companies including AI coding-tools maker Replit and human resources software company Rippling have incorporated Gemini 4 models, which Google has relea</summary>
+    <category term="INDUSTRY NEWS"/>
+    <summary>WASHINGTON—A band of unlikely allies who have spent years trying to get America to build big energy infrastructure again is thankful that Big Tech gave Congress a villain this past week—and I don’t mean Jensen Huang. I’m speaking of permitting reform. I was in the capital to see the elation among diverse interests—from</summary>
   </entry>
   <entry>
     <title>Nvidia’s Worsening Weakness</title>
@@ -231,22 +195,13 @@
     <summary>Greetings! I’m not so much waiting for the proverbial other shoe to drop in the Nvidia-Jensen Huang drama as I am sitting here expecting to see an anvil or a baby grand piano fall from the sky, Looney Tunes style. On Friday, Nvidia said in an SEC filing it would have to delay submitting its latest quarterly report beca</summary>
   </entry>
   <entry>
-    <title>Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)</title>
-    <link href="https://www.techmeme.com/261206/p10"/>
-    <id>https://www.techmeme.com/261206/p10</id>
-    <updated>2026-12-06T18:35:22.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Jim VandeHei / Axios : Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases — I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.</summary>
-  </entry>
-  <entry>
     <title>Making Open-Source Models Reliable Research Assistants for Mathematicians</title>
     <link href="https://sh.itjust.works/post/71032479"/>
     <id>https://sh.itjust.works/post/71032479</id>
     <updated>2026-12-06T18:38:00.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by ThelastfingerofH to localllama 10 points | 0 comments https://hy.tencent.ai/research/hymath?langVersion=en</summary>
+    <summary>submitted by ThelastfingerofH to localllama 13 points | 0 comments https://hy.tencent.ai/research/hymath?langVersion=en</summary>
   </entry>
   <entry>
     <title>Qwen-4 35B A3B is quite good at shopping recommendations</title>
@@ -255,24 +210,69 @@
     <updated>2026-12-06T20:14:14.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Anafroj to localllama 13 points | 11 comments I’m still discovering what I can do with this model, but I already found something at which it’s surprisingly good: specifying something I want to buy, giving it a set of constraints, and letting it do agentic search on the web for it. It actually does better t</summary>
+    <summary>submitted by Anafroj to localllama 17 points | 12 comments I’m still discovering what I can do with this model, but I already found something at which it’s surprisingly good: specifying something I want to buy, giving it a set of constraints, and letting it do agentic search on the web for it. It actually does better t</summary>
   </entry>
   <entry>
-    <title>Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net</id>
-    <updated>2026-12-06T19:53:07.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.</summary>
+    <title>The unreasonable effectiveness of ticketing systems for agents</title>
+    <link href="https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"/>
+    <id>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</id>
+    <updated>2026-12-06T22:21:11.000Z</updated>
+    <author><name>LangChain Blog</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.</summary>
   </entry>
   <entry>
-    <title>Slovenians Vote Against Plan to Ease Tax Burden on Richest</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens</id>
-    <updated>2026-12-06T19:26:14.000Z</updated>
+    <title>Multiplayer Agents Everywhere you Work</title>
+    <link href="https://cursor.com/changelog/multiplayer-slack"/>
+    <id>https://cursor.com/changelog/multiplayer-slack</id>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <author><name>Cursor Changelog</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.</summary>
+  </entry>
+  <entry>
+    <title>Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video</id>
+    <updated>2026-12-07T00:40:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.</summary>
+    <summary>Oxford Economics Head of Asia Economics Louise Loo expects the Federal Reserve to raise interest rates by 25 basis points this week, arguing that gradual disinflation makes a larger half-point move unlikely. She speaks after US employers unexpectedly shed jobs in November and the unemployment rate fell, continuing a st</summary>
+  </entry>
+  <entry>
+    <title>Monex Group CEO on Opportunities in Crypto, AI</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video</id>
+    <updated>2026-12-06T23:41:11.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)</summary>
+  </entry>
+  <entry>
+    <title>Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</title>
+    <link href="https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model"/>
+    <id>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model</id>
+    <updated>2026-12-06T04:15:25.000Z</updated>
+    <author><name>MarkTechPost</name></author>
+    <category term="RESEARCH"/>
+    <summary>Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPo</summary>
+  </entry>
+  <entry>
+    <title>transformers v5.26.0 released</title>
+    <link href="https://github.com/huggingface/transformers/releases/tag/v5.26.0"/>
+    <id>https://github.com/huggingface/transformers/releases/tag/v5.26.0</id>
+    <updated>2026-12-04T12:19:57.000Z</updated>
+    <author><name>huggingface/transformers</name></author>
+    <category term="RESEARCH"/>
+    <summary>New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The document</summary>
+  </entry>
+  <entry>
+    <title>Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26</title>
+    <link href="https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26"/>
+    <id>https://www.servethehome.com/google-cloud-managed-lustre-10tbps-c4nx-node-on-display-at-sc26</id>
+    <updated>2026-12-06T22:09:03.000Z</updated>
+    <author><name>ServeTheHome</name></author>
+    <category term="HARDWARE"/>
+    <summary>At SC26, we saw the nodes powering Google Cloud's wild 10TB/s managed Lustre offering and the C4NX instances The post Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26 appeared first on ServeTheHome .</summary>
   </entry>
 </feed>
