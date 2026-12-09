@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-09T02:13:38.516Z</updated>
+  <updated>2026-12-09T03:10:36.186Z</updated>
   <entry>
     <title>Scaling a coordinated response to critical vulnerabilities</title>
     <link href="https://openai.com/index/vulnerability-response-with-ai"/>
@@ -23,6 +23,15 @@
     <author><name>anthropics/claude-code</name></author>
     <category term="GITHUB REPOS"/>
     <summary>What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugi — Also covered by: QwenLM/qwen-code</summary>
+  </entry>
+  <entry>
+    <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
+    <link href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption"/>
+    <id>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption</id>
+    <updated>2026-12-08T19:45:07.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. — Also covered by: Bloomberg Tech</summary>
   </entry>
   <entry>
     <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
@@ -49,16 +58,16 @@
     <updated>2026-12-08T11:43:29.000Z</updated>
     <author><name>HN: LLM (100+ points)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 251 # Comments: 280</summary>
+    <summary>Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 266 # Comments: 289</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.22 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
-    <updated>2026-12-08T18:24:16.000Z</updated>
-    <author><name>ollama/ollama</name></author>
+    <title>llama.cpp b13088 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13088"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13088</id>
+    <updated>2026-12-09T03:08:39.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
+    <summary>CUDA: fuse the GDN conv state and prologue chains ( #33868 ) CUDA: fuse the GDN conv state and prologue chains Two fusions for the gated delta net layers of the recurrent models (Qwen3.5/3.6, Qwen4, qwen4exp): conv state: the CONCAT of the conv state and the input, the store of the last columns (CPY of build_conv_state</summary>
   </entry>
   <entry>
     <title>From Anduril to OpenAI: Our Funding Tip Sheet</title>
@@ -79,13 +88,13 @@
     <summary>Carmen Arroyo / Bloomberg : Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool — Nikita Bier, former head of product at Elon Musk's X, is building a new startup focused on detecting AI agents committing fraud.</summary>
   </entry>
   <entry>
-    <title>Philippine Builder Vista Land Risks First Bond Payment Miss</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure</id>
-    <updated>2026-12-09T00:48:57.000Z</updated>
+    <title>India Share Placements Top $10 Billion Amid Corporate Fundraising Rush</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-09/india-share-placements-top-10-billion-amid-corporate-fundraising-rush"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-09/india-share-placements-top-10-billion-amid-corporate-fundraising-rush</id>
+    <updated>2026-12-09T02:33:15.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Major Philippine real estate firm Vista Land and Lifescapes Inc., owned by billionaire Manuel Villar, passed a bond payment deadline earlier this week with no indication it has made payment, raising the risk of its first failure to honor such a deadline.</summary>
+    <summary>Amount raised by firms through share sales to institutional investors this year has surpassed the 2025 tally.</summary>
   </entry>
   <entry>
     <title>MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics</title>
@@ -178,13 +187,13 @@
     <summary>Insider Brief QuEra Computing has released PPVM, an open-source, GPU-accelerated framework developed with NVIDIA to simulate digital twins of quantum processors. PPVM models quantum program execution, hardware noise, atom loss, reloading and classical decoding, with the research team using it to simulate a quantum erro</summary>
   </entry>
   <entry>
-    <title>Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory</title>
-    <link href="https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory"/>
-    <id>https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory</id>
-    <updated>2026-12-08T21:03:07.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>ollama v0.40.22 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
+    <updated>2026-12-08T18:24:16.000Z</updated>
+    <author><name>ollama/ollama</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his wo</summary>
+    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
   </entry>
   <entry>
     <title>Dependabot self-hosted runners will require Docker 23+</title>
@@ -194,15 +203,6 @@
     <author><name>GitHub Copilot Changelog</name></author>
     <category term="LOCAL MODELS"/>
     <summary>Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .</summary>
-  </entry>
-  <entry>
-    <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
-    <link href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic"/>
-    <id>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic</id>
-    <updated>2026-12-08T18:04:02.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.</summary>
   </entry>
   <entry>
     <title>Subagents: How They Work and When They Save Money</title>
@@ -223,6 +223,15 @@
     <summary>LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.</summary>
   </entry>
   <entry>
+    <title>Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms</id>
+    <updated>2026-12-09T02:54:15.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Morgan Stanley trimmed its price outlook for Brent crude by $5 a barrel for the first quarter, citing a probable return to global surplus next year.</summary>
+  </entry>
+  <entry>
     <title>China Proposes Credit Ratings for Power Retailers After Failures</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/china-proposes-credit-ratings-for-power-retailers-after-failures"/>
     <id>https://www.bloomberg.com/news/articles/2026-12-09/china-proposes-credit-ratings-for-power-retailers-after-failures</id>
@@ -230,15 +239,6 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>China’s National Energy Administration has proposed a credit rating system for electricity retailers, in a bid to introduce greater transparency and accountability in power trading after hundreds of companies were forced to leave the market.</summary>
-  </entry>
-  <entry>
-    <title>Singapore Exchange Aims to Start Prediction Market in Asia First</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/singapore-exchange-aims-to-start-prediction-market-in-asia-first"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/singapore-exchange-aims-to-start-prediction-market-in-asia-first</id>
-    <updated>2026-12-09T01:59:57.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Singapore Exchange Ltd. is preparing to venture into prediction markets, laying the groundwork to become the first regulated venue in Asia to offer the yes-or-no event contracts.</summary>
   </entry>
   <entry>
     <title>Global models, local rivers: our flood forecasting pilot with the WMO</title>
@@ -268,12 +268,12 @@
     <summary>The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .</summary>
   </entry>
   <entry>
-    <title>Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims</title>
-    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare"/>
-    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare</id>
-    <updated>2026-12-08T17:00:07.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
+    <title>Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</title>
+    <link href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity"/>
+    <id>https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity</id>
+    <updated>2026-12-08T16:12:03.000Z</updated>
+    <author><name>NVIDIA Blog</name></author>
     <category term="HARDWARE"/>
-    <summary>Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'</summary>
+    <summary>Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field</summary>
   </entry>
 </feed>
