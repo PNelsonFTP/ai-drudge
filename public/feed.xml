@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-09T17:18:28.153Z</updated>
+  <updated>2026-12-09T18:08:38.833Z</updated>
   <entry>
     <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
     <link href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
@@ -52,6 +52,15 @@
     <summary>The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.</summary>
   </entry>
   <entry>
+    <title>'Dolos' AI Attack Hides Malicious Instructions Inside Images</title>
+    <link href="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"/>
+    <id>https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images</id>
+    <updated>2026-12-09T16:58:35.000Z</updated>
+    <author><name>Dark Reading</name></author>
+    <category term="AI SECURITY"/>
+    <summary>The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.</summary>
+  </entry>
+  <entry>
     <title>Scaling a coordinated response to critical vulnerabilities</title>
     <link href="https://openai.com/index/vulnerability-response-with-ai"/>
     <id>https://openai.com/index/vulnerability-response-with-ai</id>
@@ -61,40 +70,49 @@
     <summary>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</summary>
   </entry>
   <entry>
-    <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
-    <link href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing"/>
-    <id>https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing</id>
-    <updated>2026-12-09T12:00:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="ROBOTICS"/>
-    <summary>It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]</summary>
+    <title>Spotify cuts 5% of jobs as it reshapes operations for AI era</title>
+    <link href="https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09"/>
+    <id>https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09</id>
+    <updated>2026-12-09T15:45:15.000Z</updated>
+    <author><name>Reuters AI (Google News)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Spotify cuts 5% of jobs as it reshapes operations for AI era Reuters — Also covered by: The Guardian AI</summary>
   </entry>
   <entry>
-    <title>Miami-based Karta, which offers US-issued credit cards to foreigners with assets in the US, raised a $50M Series B led by Norwest (Ram Iyer/TechCrunch)</title>
-    <link href="https://www.techmeme.com/261209/p35"/>
-    <id>https://www.techmeme.com/261209/p35</id>
-    <updated>2026-12-09T17:10:02.000Z</updated>
+    <title>llama.cpp b13104 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13104"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13104</id>
+    <updated>2026-12-09T17:53:52.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>vulkan: handle misaligned tensors in rope and rope fusion ( #33234 ) vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg128 on an RTX 5090: Qwen3.6-35B-A3B +0.6</summary>
+  </entry>
+  <entry>
+    <title>Polymarket sues Utah, arguing that banning prediction markets violates the First Amendment because it is a marketplace of ideas and operates as a &quot;publisher&quot; (Kate Knibbs/Wired)</title>
+    <link href="https://www.techmeme.com/261209/p39"/>
+    <id>https://www.techmeme.com/261209/p39</id>
+    <updated>2026-12-09T17:40:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Ram Iyer / TechCrunch : Miami-based Karta, which offers US-issued credit cards to foreigners with assets in the US, raised a $50M Series B led by Norwest — You could have millions of dollars invested in the U.S. and still find it hard to get a credit card from an American bank if you aren't a citizen.</summary>
+    <summary>Kate Knibbs / Wired : Polymarket sues Utah, arguing that banning prediction markets violates the First Amendment because it is a marketplace of ideas and operates as a “publisher” — The prediction market has launched a First Amendment legal challenge to Utah's attempted ban, claiming that it's a free speech issue for t</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13101 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13101"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13101</id>
-    <updated>2026-12-09T15:30:44.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>server: thin out old context checkpoints by the min-step spacing ( #34101 ) The min-step spacing was only applied once a slot held n_ctx_checkpoints checkpoints, so every user message kept one. On hybrid models a long agent conversation then holds 20 to 24 recurrent states, and only a few conversations fit in the promp</summary>
+    <title>Google brings rival AI models into its Gemini business agent while launching &quot;Minis&quot; as AI teammates</title>
+    <link href="https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates"/>
+    <id>https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates</id>
+    <updated>2026-12-09T17:59:47.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New &quot;Minis&quot; are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching &quot;Min</summary>
   </entry>
   <entry>
-    <title>Women's Sports Investors on Growth and Returns</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-investors-on-growth-and-returns-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-investors-on-growth-and-returns-video</id>
-    <updated>2026-12-09T17:02:02.000Z</updated>
+    <title>Tax Loophole at Center of US ETF Industry to Cost $240 Billion</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion</id>
+    <updated>2026-12-09T17:27:19.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Emma Davies, Head of Commercial, Kynsica; Thayer Lavielle, Managing Director, The Collective at THE·TEAM and Bex Smith, Founder &amp; CEO, Crux Football discuss women's sports valuations, investment and profitability with Bloomberg's Jacqueline Simmons at Bloomberg's Women, Money &amp; Power 2026 in London. (Source: Bloomberg)</summary>
+    <summary>An unintentional tax break underpinning the US ETF industry is set to cost the government $240 billion over five years, according to a new estimate from a group of nonpartisan congressional scorekeepers.</summary>
   </entry>
   <entry>
     <title>Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</title>
@@ -106,31 +124,22 @@
     <summary>arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this w</summary>
   </entry>
   <entry>
-    <title>Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios)</title>
-    <link href="https://www.techmeme.com/261209/p31"/>
-    <id>https://www.techmeme.com/261209/p31</id>
-    <updated>2026-12-09T14:40:00.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Ina Fried / Axios : Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks — Google's Gemini business agent is going global Wednesday, but not all of its intelligence will come from Google.</summary>
-  </entry>
-  <entry>
-    <title>Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot</title>
-    <link href="https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot"/>
-    <id>https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot</id>
-    <updated>2026-12-09T16:30:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13119"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13119</id>
+    <updated>2026-12-09T02:32:28.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
     <category term="HARDWARE"/>
-    <summary>Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.</summary>
+    <summary>openvino: fix embedding and reranker models on NPU Encoder models (bge, nomic, bge-m3, embeddinggemma, Qwen3-Embedding and the bge, jina and Qwen3 rerankers) aborted or gave wrong output on NPU. BERT-style encoders have learned position embeddings and no RoPE position input, which the static path required. Their token </summary>
   </entry>
   <entry>
-    <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
-    <link href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"/>
-    <id>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</id>
-    <updated>2026-12-09T12:40:00.000Z</updated>
-    <author><name>The Hacker News</name></author>
+    <title>Belgium-based Odoo, which develops open-source enterprise resource planning software, hits a €10B valuation after a €300M secondary share sale (John Reynolds/Tech.eu)</title>
+    <link href="https://www.techmeme.com/261209/p36"/>
+    <id>https://www.techmeme.com/261209/p36</id>
+    <updated>2026-12-09T17:20:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last </summary>
+    <summary>John Reynolds / Tech.eu : Belgium-based Odoo, which develops open-source enterprise resource planning software, hits a &amp;euro;10B valuation after a &amp;euro;300M secondary share sale — Existing Odoo investors General Atlantic and Summit Partners are investing in the secondary share sale.</summary>
   </entry>
   <entry>
     <title>Congress is on the verge of enabling AI mass surveillance</title>
@@ -142,13 +151,13 @@
     <summary>Even a simple reauthorization of existing data collection rules becomes much more dangerous in the age of AI</summary>
   </entry>
   <entry>
-    <title>Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find</title>
-    <link href="https://therecord.media/china-anthropic-mythos-kimi"/>
-    <id>https://therecord.media/china-anthropic-mythos-kimi</id>
-    <updated>2026-12-09T13:00:00.000Z</updated>
-    <author><name>The Record</name></author>
+    <title>Chinese open-weight AI found to be as good at cyber-attacks as restricted US models</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"/>
+    <id>https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute</id>
+    <updated>2026-12-09T17:11:36.000Z</updated>
+    <author><name>The Guardian AI</name></author>
     <category term="AI SECURITY"/>
-    <summary>A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.</summary>
+    <summary>Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the prol</summary>
   </entry>
   <entry>
     <title>Japanese opposition party discloses data breach affecting hundreds of members</title>
@@ -160,13 +169,22 @@
     <summary>Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.</summary>
   </entry>
   <entry>
-    <title>Microsoft resolves SQL Server issues caused by Windows updates</title>
-    <link href="https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates"/>
-    <id>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates</id>
-    <updated>2026-12-09T11:56:28.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>How Agentic AI Is Changing the Healthcare Cyberthreat Landscape</title>
+    <link href="https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape"/>
+    <id>https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape</id>
+    <updated>2026-12-09T17:40:58.000Z</updated>
+    <author><name>Palo Alto Unit 42</name></author>
     <category term="CYBER DEFENSE"/>
-    <summary>Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]</summary>
+    <summary>Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .</summary>
+  </entry>
+  <entry>
+    <title>Brain Co., which helps insurers, financial institutions, real estate firms, and others incorporate AI, raised a $150M Series B at a $1B valuation (Nick Lichtenberg/Fortune)</title>
+    <link href="https://www.techmeme.com/261209/p38"/>
+    <id>https://www.techmeme.com/261209/p38</id>
+    <updated>2026-12-09T17:30:03.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="FUNDING &amp; DEALS"/>
+    <summary>Nick Lichtenberg / Fortune : Brain Co., which helps insurers, financial institutions, real estate firms, and others incorporate AI, raised a $150M Series B at a $1B valuation — Ilya Fushman says he can ask ChatGPT, Claude or Gemini to write an investment memo for an early-stage company, “and frankly, it'll do a better </summary>
   </entry>
   <entry>
     <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</title>
@@ -187,33 +205,6 @@
     <summary>Hyperhands has officially launched its F1 tendon-driven hand at GITEX Global in Dubai. The 300 g hand has 37 degrees of freedom, pin-free rolling joints and tendons that can be swapped in three minutes, while the cheaper L1 is already shipping to production lines.</summary>
   </entry>
   <entry>
-    <title>Gemini 4 Carbon nears human practice gains on Earthborne Rangers</title>
-    <link href="https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers"/>
-    <id>https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers</id>
-    <updated>2026-12-09T17:17:03.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures accumulated factual knowledge</summary>
-  </entry>
-  <entry>
-    <title>We’re co-designing an AI research assistant for policymakers.</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research"/>
-    <id>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research</id>
-    <updated>2026-12-09T17:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.</summary>
-  </entry>
-  <entry>
-    <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"/>
-    <id>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work</id>
-    <updated>2026-12-09T14:30:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Google has launched its own breed of cute little AI helpers.</summary>
-  </entry>
-  <entry>
     <title>ollama v0.40.22 released</title>
     <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
     <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
@@ -223,40 +214,40 @@
     <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
   </entry>
   <entry>
-    <title>What a Good Answer Actually Costs: Effective Cost Economics &amp; Pareto Routing (Folkbench Study 03)</title>
-    <link href="https://sh.itjust.works/post/71197563"/>
-    <id>https://sh.itjust.works/post/71197563</id>
-    <updated>2026-12-09T17:06:14.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
+    <title>Build persistent agents with LangSmith Managed Agents</title>
+    <link href="https://www.langchain.com/blog/langsmith-managed-agents"/>
+    <id>https://www.langchain.com/blog/langsmith-managed-agents</id>
+    <updated>2026-12-09T17:51:11.000Z</updated>
+    <author><name>LangChain Blog</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by folkbench to localllama 0 points | 0 comments https://research.folkbench.com/papers/study-03-effective-cost/ Folkbench Research Study 03 — Effective Cost Economics &amp; Pareto Routing Opus 5.5 list prices vary by 27.1× across relays — yet the cheapest $/M token rate is often the most expensive way to ship cod</summary>
+    <summary>LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.</summary>
   </entry>
   <entry>
-    <title>Valkai, which uses AI agents to speed up clinical trials and regulatory approval, raised $250M from Sequoia, a16z, and Index at a $1.5B valuation (Amy Feldman/Forbes)</title>
-    <link href="https://www.techmeme.com/261209/p34"/>
-    <id>https://www.techmeme.com/261209/p34</id>
-    <updated>2026-12-09T16:45:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
+    <link href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"/>
+    <id>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger</id>
+    <updated>2026-12-09T17:50:19.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>Amy Feldman / Forbes : Valkai, which uses AI agents to speed up clinical trials and regulatory approval, raised $250M from Sequoia, a16z, and Index at a $1.5B valuation — This voice experience is generated by AI. Learn more. … The process of developing new drugs is a painful one.</summary>
+    <summary>Meta's Muse is now available in Messenger's app and in Messenger on Facebook.</summary>
   </entry>
   <entry>
-    <title>Apollo’s Rowan Sees the Collapse of a ‘Whole Wave’ of Insurers</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers</id>
-    <updated>2026-12-09T17:04:11.000Z</updated>
+    <title>Canada Touts $11 Billion in G-7-Backed Critical Minerals Deals</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/canada-touts-11-billion-in-g-7-backed-critical-minerals-deals"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/canada-touts-11-billion-in-g-7-backed-critical-minerals-deals</id>
+    <updated>2026-12-09T17:30:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Apollo Global Management Inc. Chief Executive Officer Marc Rowan anticipates that a “whole wave” of insurance companies will collapse in 2027 as regulatory scrutiny intensifies.</summary>
+    <summary>Canada highlighted a series of critical minerals deals worth C$15.7 billion ($11 billion) involving G-7 financing partners and aimed at advancing 16 domestic projects, as the country seeks to expand mining and strengthen supply chains.</summary>
   </entry>
   <entry>
-    <title>Moving from AI ‘pilot purgatory’ to organisational transformation</title>
-    <link href="https://www.ft.com/content/51b606fc-2d02-483b-9a31-d8f76270a6bb?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/51b606fc-2d02-483b-9a31-d8f76270a6bb?syn-25a6b1a6=1</id>
-    <updated>2026-12-09T17:00:03.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>We’re Still Processing the Jensen Hearings</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-09/we-re-still-processing-the-jensen-hearings"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-09/we-re-still-processing-the-jensen-hearings</id>
+    <updated>2026-12-09T18:03:44.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>2027 will be a year of ‘massive’ change, says one workplace expert</summary>
+    <summary>It seemed more like an opening chapter than the end of the story.</summary>
   </entry>
   <entry>
     <title>Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes</title>
@@ -275,5 +266,14 @@
     <author><name>MIT News AI</name></author>
     <category term="RESEARCH"/>
     <summary>An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.</summary>
+  </entry>
+  <entry>
+    <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
+    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"/>
+    <id>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work</id>
+    <updated>2026-12-09T14:30:00.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Google has launched its own breed of cute little AI helpers.</summary>
   </entry>
 </feed>
