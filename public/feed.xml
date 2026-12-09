@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-09T04:22:10.294Z</updated>
+  <updated>2026-12-09T08:19:04.939Z</updated>
+  <entry>
+    <title>Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</title>
+    <link href="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"/>
+    <id>https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</id>
+    <updated>2026-12-09T04:52:38.000Z</updated>
+    <author><name>The Hacker News</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. &quot;Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wid — Also covered by: TechCrunch AI</summary>
+  </entry>
   <entry>
     <title>Scaling a coordinated response to critical vulnerabilities</title>
     <link href="https://openai.com/index/vulnerability-response-with-ai"/>
@@ -25,15 +34,6 @@
     <summary>What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugi — Also covered by: QwenLM/qwen-code</summary>
   </entry>
   <entry>
-    <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
-    <link href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"/>
-    <id>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</id>
-    <updated>2026-12-08T08:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</summary>
-  </entry>
-  <entry>
     <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
     <link href="https://huggingface.co/blog/allenai/specter3"/>
     <id>https://huggingface.co/blog/allenai/specter3</id>
@@ -43,67 +43,58 @@
     <summary>Also covered by: Ai2 (Allen Institute)</summary>
   </entry>
   <entry>
-    <title>Google takes aim at Photoshop with its new Nano Banana 3 image model</title>
-    <link href="https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model"/>
-    <id>https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model</id>
-    <updated>2026-12-08T19:18:26.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, and other image tool — Also covered by: Ars Technica AI</summary>
+    <title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
+    <link href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"/>
+    <id>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</id>
+    <updated>2026-12-08T16:41:03.000Z</updated>
+    <author><name>The Hacker News</name></author>
+    <category term="AI SECURITY"/>
+    <summary>Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &quot;tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a bac</summary>
   </entry>
   <entry>
-    <title>Local LLM development is here?</title>
-    <link href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here"/>
-    <id>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</id>
-    <updated>2026-12-08T11:43:29.000Z</updated>
-    <author><name>HN: LLM (100+ points)</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 283 # Comments: 297</summary>
-  </entry>
-  <entry>
-    <title>llama.cpp b13091 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13091"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13091</id>
-    <updated>2026-12-09T04:01:36.000Z</updated>
+    <title>b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13119"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13119</id>
+    <updated>2026-12-09T02:32:28.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>server : keep a stop request made while the model loads ( #33901 ) Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/78455737 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFrame</summary>
+    <summary>openvino: fix embedding and reranker models on NPU Encoder models (bge, nomic, bge-m3, embeddinggemma, Qwen3-Embedding and the bge, jina and Qwen3 rerankers) aborted or gave wrong output on NPU. BERT-style encoders have learned position embeddings and no RoPE position input, which the static path required. Their token </summary>
   </entry>
   <entry>
-    <title>From Anduril to OpenAI: Our Funding Tip Sheet</title>
-    <link href="https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet"/>
-    <id>https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet</id>
-    <updated>2026-12-09T01:36:27.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production (Tsubasa Suruga/Nikkei Asia)</title>
+    <link href="https://www.techmeme.com/261209/p11"/>
+    <id>https://www.techmeme.com/261209/p11</id>
+    <updated>2026-12-09T07:50:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>We’re almost at year-end, a time to look at the deals that could have been—or still might be! Over the last 11 months, we and others have reported on dozens of funding rounds in the works. While many startups have announced new raises at increasingly high valuations, some remain in limbo or have run into speed bumps, a</summary>
+    <summary>Tsubasa Suruga / Nikkei Asia : Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production — TOKYO — Japanese chipmaker Rapidus on Wednesday announced an initiative to use artificial intelligence and virtual replicas …</summary>
   </entry>
   <entry>
-    <title>Subagents: How They Work and When They Save Money</title>
-    <link href="https://openrouter.ai/blog/tutorials/subagents"/>
-    <id>https://openrouter.ai/blog/tutorials/subagents</id>
-    <updated>2026-12-09T00:00:00.000Z</updated>
-    <author><name>OpenRouter Blog</name></author>
+    <title>ollama v0.40.22 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
+    <updated>2026-12-08T18:24:16.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
+  </entry>
+  <entry>
+    <title>Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</title>
+    <link href="https://arxiv.org/abs/2612.11826"/>
+    <id>https://arxiv.org/abs/2612.11826</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>If your agent reads a lot of pages or calls a lot of tools, all of that text ends up in your main model's context. You pay the main model's price for every token of it. Subagents help by letting your main model hand that reading to a cheaper model. The cheaper model, called the worker, does the job in its own context a</summary>
+    <summary>arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this w</summary>
   </entry>
   <entry>
-    <title>Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut</id>
-    <updated>2026-12-09T03:27:37.000Z</updated>
+    <title>Nvidia Fears Overshadow the FOMC: Market Analysis</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video</id>
+    <updated>2026-12-09T08:13:12.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Shares of PT Bumi Atsiri Prima surged in their trading debut after the company completed the first initial public offering in Indonesia since MSCI Inc. warned of a downgrade to standalone status.</summary>
-  </entry>
-  <entry>
-    <title>MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics</title>
-    <link href="https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"/>
-    <id>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</id>
-    <updated>2026-12-08T21:50:00.000Z</updated>
-    <author><name>MIT News AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.</summary>
+    <summary>Anna Edwards, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on &quot;Bloomberg: The Opening Trade.&quot; (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>What Are Claude Skills, and How Do They Work?</title>
@@ -115,67 +106,49 @@
     <summary>Most teams have instructions they want a model to follow every time, such as a release-notes format or the fields their billing system expects. Paste them all into the system prompt, and you send every one of those tokens on every request, even when the user asks about something else. Claude skills avoid that. A skill </summary>
   </entry>
   <entry>
-    <title>Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)</title>
-    <link href="https://www.techmeme.com/261208/p64"/>
-    <id>https://www.techmeme.com/261208/p64</id>
-    <updated>2026-12-09T00:50:04.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="HARDWARE"/>
-    <summary>Bloomberg : Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers — - Thrive Capital set to lead $300 million funding round — Brad Lightcap to focus on AI energy supply bottleneck</summary>
-  </entry>
-  <entry>
-    <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks"/>
-    <id>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks</id>
-    <updated>2026-12-08T22:26:09.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?</title>
+    <link href="https://arxiv.org/abs/2612.11774"/>
+    <id>https://arxiv.org/abs/2612.11774</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]</summary>
+    <summary>arXiv:2612.11774v1 Announce Type: new Abstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an open-source agent that zooms in on uncert</summary>
   </entry>
   <entry>
-    <title>I Want to Become Stronger (In Practice)</title>
-    <link href="https://www.lesswrong.com/posts/xtdn9RCX8X3wQAwxR/i-want-to-become-stronger-in-practice"/>
-    <id>https://www.lesswrong.com/posts/xtdn9RCX8X3wQAwxR/i-want-to-become-stronger-in-practice</id>
-    <updated>2026-12-09T00:32:01.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Crossposted from my Substack . This is a series about growth I feel bad when I make a mistake. It’s not a big deal tho. I know I’ll always make mistakes, so it doesn’t hurt much. But if I make the same mistake again… dear god… I feel like I’m the dumbest person alive. Why didn’t I learn from the first time? I actively </summary>
-  </entry>
-  <entry>
-    <title>Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub</id>
-    <updated>2026-12-09T00:43:48.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>Jamie Dimon, David Solomon to attend White House AI security meeting</title>
+    <link href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"/>
+    <id>https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html</id>
+    <updated>2026-12-09T06:03:11.000Z</updated>
+    <author><name>CNBC Tech</name></author>
     <category term="AI SECURITY"/>
-    <summary>AI security and infrastructure company Gorilla Technology Group is seeking a $1.7 billion credit facility to fund an artificial intelligence infrastructure rollout in India using Nvidia Corp. chips, people familiar with the matter said.</summary>
+    <summary>CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.</summary>
   </entry>
   <entry>
-    <title>UK unveils rules to ban children under 16 from social media starting in May</title>
-    <link href="https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media"/>
-    <id>https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media</id>
-    <updated>2026-12-08T21:30:00.000Z</updated>
-    <author><name>The Record</name></author>
-    <category term="CYBER THREATS"/>
-    <summary>The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.</summary>
-  </entry>
-  <entry>
-    <title>Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities</title>
-    <link href="https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026"/>
-    <id>https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026</id>
-    <updated>2026-12-08T21:47:53.000Z</updated>
-    <author><name>Talos Intelligence</name></author>
+    <title>Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request</title>
+    <link href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"/>
+    <id>https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html</id>
+    <updated>2026-12-09T06:42:54.000Z</updated>
+    <author><name>The Hacker News</name></author>
     <category term="CYBER DEFENSE"/>
-    <summary>Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as &quot;critical.&quot; Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.</summary>
+    <summary>A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's mon</summary>
   </entry>
   <entry>
-    <title>The Datasette JSON API (Datasette Advent Day 8)</title>
-    <link href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api"/>
-    <id>https://simonwillison.net/2026/Dec/8/the-datasette-json-api</id>
-    <updated>2026-12-08T23:58:28.000Z</updated>
+    <title>From Anduril to OpenAI: Our Funding Tip Sheet</title>
+    <link href="https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet"/>
+    <id>https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet</id>
+    <updated>2026-12-09T01:36:27.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="FUNDING &amp; DEALS"/>
+    <summary>We’re almost at year-end, a time to look at the deals that could have been—or still might be! Over the last 11 months, we and others have reported on dozens of funding rounds in the works. While many startups have announced new raises at increasingly high valuations, some remain in limbo or have run into speed bumps, a</summary>
+  </entry>
+  <entry>
+    <title>datasette 1.0a48</title>
+    <link href="https://simonwillison.net/2026/Dec/9/datasette"/>
+    <id>https://simonwillison.net/2026/Dec/9/datasette</id>
+    <updated>2026-12-09T05:52:48.000Z</updated>
     <author><name>Simon Willison</name></author>
     <category term="ANALYSIS"/>
-    <summary>The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's perm</summary>
+    <summary>Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterd — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
     <title>Memories.ai, a Data Supplier to 1X, Launches Five Models to Label Robot Training Video</title>
@@ -187,93 +160,120 @@
     <summary>Memories Replay tags scenes, task steps, 3D hand pose, gaze and struggle in first-person footage. 1X buys the data; Figure built its own collection app after finding bought data inadequate.</summary>
   </entry>
   <entry>
-    <title>QuEra Releases Open-Source Framework for Quantum Processor Digital Twins</title>
-    <link href="https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins"/>
-    <id>https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins</id>
-    <updated>2026-12-08T17:41:45.000Z</updated>
-    <author><name>The Quantum Insider</name></author>
+    <title>Quobly Expands Series A Financing to €140 Million ($152 Million USD) Ahead of Q1 2027 Cloud Launch of Alloy System</title>
+    <link href="https://quantumcomputingreport.com/quobly-expands-series-a-financing-to-e140-million-152-million-usd-ahead-of-q1-2027-cloud-launch-of-alloy-system"/>
+    <id>https://quantumcomputingreport.com/quobly-expands-series-a-financing-to-e140-million-152-million-usd-ahead-of-q1-2027-cloud-launch-of-alloy-system</id>
+    <updated>2026-12-09T04:11:14.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
     <category term="QUANTUM"/>
-    <summary>Insider Brief QuEra Computing has released PPVM, an open-source, GPU-accelerated framework developed with NVIDIA to simulate digital twins of quantum processors. PPVM models quantum program execution, hardware noise, atom loss, reloading and classical decoding, with the research team using it to simulate a quantum erro</summary>
+    <summary>French silicon spin-qubit developer Quobly has raised a €25 million Series A extension, bringing its total round to €140 million to fund the commercial rollout of its Alloy system. The company plans to launch its Alloy Pioneer system on OVHcloud in Q1 2027, scaling toward a roadmap of 1,000 logical qubits by 2032. Addi</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.22 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
-    <updated>2026-12-08T18:24:16.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
-  </entry>
-  <entry>
-    <title>Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement (Bloomberg)</title>
-    <link href="https://www.techmeme.com/261208/p68"/>
-    <id>https://www.techmeme.com/261208/p68</id>
-    <updated>2026-12-09T03:25:02.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Bloomberg : Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement — After the US patent office repeatedly stymied his company's lawsuits, Howard Lutnick turned from inventions to reinvention and focused on the pat</summary>
-  </entry>
-  <entry>
-    <title>Dependabot self-hosted runners will require Docker 23+</title>
-    <link href="https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga"/>
-    <id>https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</id>
-    <updated>2026-12-08T22:21:55.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .</summary>
-  </entry>
-  <entry>
-    <title>Toward goal-oriented agent improvement with LangSmith Engine</title>
-    <link href="https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"/>
-    <id>https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</id>
-    <updated>2026-12-08T18:51:20.000Z</updated>
-    <author><name>LangChain Blog</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.</summary>
-  </entry>
-  <entry>
-    <title>langchain v1.5.3 released</title>
-    <link href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3"/>
-    <id>https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3</id>
-    <updated>2026-12-09T02:16:00.000Z</updated>
-    <author><name>langchain-ai/langchain</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Changes since langchain==1.5.2 release(langchain): 1.5.3 ( #42354 ) chore(langchain): allow langgraph 1.3 ( #42353 ) feat(core): raise IncompleteStreamError when a stream ends without a finish signal ( #42321 ) feat(langchain): time out stalled MCP calls and return failures to the model ( #42249 ) fix(openai): send str</summary>
-  </entry>
-  <entry>
-    <title>Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms</id>
-    <updated>2026-12-09T02:54:15.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Morgan Stanley trimmed its price outlook for Brent crude by $5 a barrel for the first quarter, citing a probable return to global surplus next year.</summary>
-  </entry>
-  <entry>
-    <title>How India’s Powerful Home Minister Scored a Key Win for Modi</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/how-india-s-powerful-home-minister-scored-a-key-win-for-modi"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/how-india-s-powerful-home-minister-scored-a-key-win-for-modi</id>
-    <updated>2026-12-09T04:01:05.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>It took Indian Prime Minister Narendra Modi about seven months to turn an embarrassing legislative defeat into one of his most significant wins since taking power in 2014 — and it’s largely thanks to his trusted long-time lieutenant.</summary>
-  </entry>
-  <entry>
-    <title>Global models, local rivers: our flood forecasting pilot with the WMO</title>
-    <link href="https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo"/>
-    <id>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo</id>
-    <updated>2026-12-08T22:34:04.000Z</updated>
-    <author><name>Google Research Blog</name></author>
-    <category term="RESEARCH"/>
-    <summary>Climate &amp; Sustainability</summary>
-  </entry>
-  <entry>
-    <title>TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents</title>
-    <link href="https://arxiv.org/abs/2612.08011"/>
-    <id>https://arxiv.org/abs/2612.08011</id>
-    <updated>2026-12-08T05:00:00.000Z</updated>
+    <title>Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes</title>
+    <link href="https://arxiv.org/abs/2612.11765"/>
+    <id>https://arxiv.org/abs/2612.11765</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
     <author><name>arXiv cs.AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a local-first trace subs</summary>
+    <category term="MODEL RELEASES"/>
+    <summary>arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to tes</summary>
+  </entry>
+  <entry>
+    <title>Nine influencer ads on TikTok promoting AI study tools banned over exam claims</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims"/>
+    <id>https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims</id>
+    <updated>2026-12-09T05:00:04.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have been banned for making extravagant promises about dramatic improvements in exam results. The nine ads featured young influencers </summary>
+  </entry>
+  <entry>
+    <title>What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget</title>
+    <link href="https://arxiv.org/abs/2612.11733"/>
+    <id>https://arxiv.org/abs/2612.11733</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>arXiv:2612.11733v1 Announce Type: new Abstract: A practitioner with one consumer GPU and a specialized task faces four decisions: how large a base model to use, where to put adapters, which parameter-efficient fine-tuning (PEFT) method to use, and at what precision to hold the frozen weights. The literature answers the</summary>
+  </entry>
+  <entry>
+    <title>IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents</title>
+    <link href="https://arxiv.org/abs/2612.11747"/>
+    <id>https://arxiv.org/abs/2612.11747</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>arXiv:2612.11747v1 Announce Type: new Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and computation. Local model</summary>
+  </entry>
+  <entry>
+    <title>Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation</title>
+    <link href="https://arxiv.org/abs/2612.11743"/>
+    <id>https://arxiv.org/abs/2612.11743</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>arXiv:2612.11743v1 Announce Type: new Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated: sp</summary>
+  </entry>
+  <entry>
+    <title>Yen Weakens as Fed Decision Looms, Raising Intervention Risk</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk</id>
+    <updated>2026-12-09T08:07:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>The yen weakened against the dollar ahead of the Federal Reserve’s policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.</summary>
+  </entry>
+  <entry>
+    <title>HSBC's Liu Says Diversification, Broad AI Exposure Key</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-09/hsbc-s-liu-says-diversification-broad-ai-exposure-key-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-09/hsbc-s-liu-says-diversification-broad-ai-exposure-key-video</id>
+    <updated>2026-12-09T07:56:22.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Ida Liu, chief executive officer of HSBC Private Bank, says &quot;volatility is the new normal&quot; and that there are three key priorities investors should focus on: diversification, greater access to direct co-investment opportunities, and careful consideration of how to invest in AI. &quot;You've got to look up and down verticall</summary>
+  </entry>
+  <entry>
+    <title>Subagents: How They Work and When They Save Money</title>
+    <link href="https://openrouter.ai/blog/tutorials/subagents"/>
+    <id>https://openrouter.ai/blog/tutorials/subagents</id>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <author><name>OpenRouter Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>If your agent reads a lot of pages or calls a lot of tools, all of that text ends up in your main model's context. You pay the main model's price for every token of it. Subagents help by letting your main model hand that reading to a cheaper model. The cheaper model, called the worker, does the job in its own context a</summary>
+  </entry>
+  <entry>
+    <title>LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM</title>
+    <link href="https://arxiv.org/abs/2612.11729"/>
+    <id>https://arxiv.org/abs/2612.11729</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="HARDWARE"/>
+    <summary>arXiv:2612.11729v1 Announce Type: new Abstract: This paper presents an observability mechanism for LLM internals that simultaneously captures forward activations and Vector-Jacobian Products (VJPs) of target output logits. It provides lightweight, hook based implementation designed to extract runtime tensors and target</summary>
+  </entry>
+  <entry>
+    <title>Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage (Christopher Mims/Wall Street Journal)</title>
+    <link href="https://www.techmeme.com/261209/p9"/>
+    <id>https://www.techmeme.com/261209/p9</id>
+    <updated>2026-12-09T07:40:00.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>Christopher Mims / Wall Street Journal : Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage — Key measures indicate companies and developers swung the bulk of their AI usage from American frontier labs' models to</summary>
+  </entry>
+  <entry>
+    <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
+    <link href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks"/>
+    <id>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks</id>
+    <updated>2026-12-08T22:26:09.000Z</updated>
+    <author><name>BleepingComputer</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]</summary>
+  </entry>
+  <entry>
+    <title>Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment</title>
+    <link href="https://arxiv.org/abs/2612.11730"/>
+    <id>https://arxiv.org/abs/2612.11730</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>arXiv:2612.11730v1 Announce Type: new Abstract: Current geographic information systems rely on rigid, categorical metadata, failing to capture the atmospheric nuances that drive urban exploration. People navigate cities not by administrative labels, but by the alignment between ephemeral intent, a specific vibe or mood</summary>
   </entry>
 </feed>
