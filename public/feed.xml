@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-09T14:08:37.822Z</updated>
+  <updated>2026-12-09T15:01:43.045Z</updated>
   <entry>
     <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
     <link href="https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"/>
@@ -23,6 +23,15 @@
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]</summary>
+  </entry>
+  <entry>
+    <title>Spotify cuts hundreds of jobs as it reshapes operations amid AI push</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy"/>
+    <id>https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy</id>
+    <updated>2026-12-09T14:30:17.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring Spotify said on Wednesday it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring as the music industry faces new challenges with generative AI raising piracy concerns. The Swedish music — Also covered by: Reuters AI (Google News)</summary>
   </entry>
   <entry>
     <title>Scaling a coordinated response to critical vulnerabilities</title>
@@ -43,40 +52,31 @@
     <summary>What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugi — Also covered by: QwenLM/qwen-code</summary>
   </entry>
   <entry>
-    <title>b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13119"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13119</id>
-    <updated>2026-12-09T02:32:28.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>openvino: fix embedding and reranker models on NPU Encoder models (bge, nomic, bge-m3, embeddinggemma, Qwen3-Embedding and the bge, jina and Qwen3 rerankers) aborted or gave wrong output on NPU. BERT-style encoders have learned position embeddings and no RoPE position input, which the static path required. Their token </summary>
-  </entry>
-  <entry>
-    <title>AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 (Morgan Chittum/Fortune)</title>
-    <link href="https://www.techmeme.com/261209/p24"/>
-    <id>https://www.techmeme.com/261209/p24</id>
-    <updated>2026-12-09T12:25:19.000Z</updated>
+    <title>Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios)</title>
+    <link href="https://www.techmeme.com/261209/p31"/>
+    <id>https://www.techmeme.com/261209/p31</id>
+    <updated>2026-12-09T14:40:00.000Z</updated>
     <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Morgan Chittum / Fortune : AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 — Morgan Chittum here. Before ChatGPT and Claude became household names, and before venture money began flooding into AI …</summary>
+    <category term="MODEL RELEASES"/>
+    <summary>Ina Fried / Axios : Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks — Google's Gemini business agent is going global Wednesday, but not all of its intelligence will come from Google.</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13099 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13099"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13099</id>
-    <updated>2026-12-09T14:08:19.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>ollama v0.40.22 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
+    <updated>2026-12-08T18:24:16.000Z</updated>
+    <author><name>ollama/ollama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) ( #33974 ) metal : fix argmax returning -1 on all-neg-inf rows Allow each thread with larg &lt; 0 to record the first -INFINITY element it visits, so non-empty rows that contain only -INFINITY values return a valid index instead of -1. Tie-breaking on fin</summary>
+    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
   </entry>
   <entry>
-    <title>EU Set to Keep Brazilian Poultry Import Ban After Vote Fails</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/eu-set-to-keep-brazilian-poultry-import-ban-after-vote-fails"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/eu-set-to-keep-brazilian-poultry-import-ban-after-vote-fails</id>
-    <updated>2026-12-09T13:00:24.000Z</updated>
+    <title>Denmark’s Creative Bond Strategy Set to Save $490 Million a Year</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/denmark-s-creative-bond-strategy-set-to-save-490-million-a-year"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/denmark-s-creative-bond-strategy-set-to-save-490-million-a-year</id>
+    <updated>2026-12-09T14:19:49.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>European Union countries decided against allowing imports of Brazilian poultry, threatening to further inflame tensions over measures the Latin American country sees as protectionist.</summary>
+    <summary>Denmark has found a creative solution to a problem most governments can only dream of: having so little debt that its AAA rated government bond market risks becoming too small to function efficiently. And the fix is set to save taxpayers almost half a billion dollars a year.</summary>
   </entry>
   <entry>
     <title>Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</title>
@@ -88,22 +88,22 @@
     <summary>arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this w</summary>
   </entry>
   <entry>
-    <title>Modular data center startup Giga Energy, a former bitcoin miner, raised a $465M Series B, with $155M in equity led by CIV, a source says at a $1.93B valuation (Rebecca Torrence/Bloomberg)</title>
-    <link href="https://www.techmeme.com/261209/p26"/>
-    <id>https://www.techmeme.com/261209/p26</id>
-    <updated>2026-12-09T13:10:03.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Rebecca Torrence / Bloomberg : Modular data center startup Giga Energy, a former bitcoin miner, raised a $465M Series B, with $155M in equity led by CIV, a source says at a $1.93B valuation — Giga Energy, the Bitcoin mining company turned data center developer, has raised $465 million in new financing, the startup plan</summary>
+    <title>b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13119"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13119</id>
+    <updated>2026-12-09T02:32:28.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="HARDWARE"/>
+    <summary>openvino: fix embedding and reranker models on NPU Encoder models (bge, nomic, bge-m3, embeddinggemma, Qwen3-Embedding and the bge, jina and Qwen3 rerankers) aborted or gave wrong output on NPU. BERT-style encoders have learned position embeddings and no RoPE position input, which the static path required. Their token </summary>
   </entry>
   <entry>
-    <title>Open-source Chinese AI matches most advanced US models for cyber-attacks, says AI Security Institute</title>
+    <title>Open-source Chinese AI found to be as good at cyber-attacks as restricted US models</title>
     <link href="https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"/>
     <id>https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute</id>
-    <updated>2026-12-09T13:41:29.000Z</updated>
+    <updated>2026-12-09T14:35:48.000Z</updated>
     <author><name>The Guardian AI</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Moonshot’s ‘open-weight’ Kimi K3.1 Pro model performs just as well at hacking simulated business networks as Anthropic’s restricted Mythos model An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, fuelling </summary>
+    <summary>Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the prol</summary>
   </entry>
   <entry>
     <title>Japanese opposition party discloses data breach affecting hundreds of members</title>
@@ -142,6 +142,15 @@
     <summary>December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop</summary>
   </entry>
   <entry>
+    <title>Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028 (Andrew J. Hawkins/The Verge)</title>
+    <link href="https://www.techmeme.com/261209/p30"/>
+    <id>https://www.techmeme.com/261209/p30</id>
+    <updated>2026-12-09T14:25:01.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="ROBOTICS"/>
+    <summary>Andrew J. Hawkins / The Verge : Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028 — Based on the mid-sized R2 SUV, the driverless vehicle ditches gloveboxes, adds self-closing doors, and launches in San Francisco a</summary>
+  </entry>
+  <entry>
     <title>Wellcome Leap launches Quantum for Bio 2.0, IBM to support</title>
     <link href="https://research.ibm.com/blog/q4bio-2-0"/>
     <id>https://research.ibm.com/blog/q4bio-2-0</id>
@@ -151,22 +160,13 @@
     <summary>IBM will give research teams in Wellcome Leap's new $40 million program access to its quantum computers.</summary>
   </entry>
   <entry>
-    <title>Helping Older Adults Stay Safe From Scams</title>
-    <link href="https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams"/>
-    <id>https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams</id>
-    <updated>2026-12-09T12:00:59.000Z</updated>
-    <author><name>Meta AI Blog</name></author>
+    <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
+    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"/>
+    <id>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work</id>
+    <updated>2026-12-09T14:30:00.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>We're partnering with the American Society on Aging to help older adults and their families recognize commong scams. The post Helping Older Adults Stay Safe From Scams appeared first on Meta Newsroom .</summary>
-  </entry>
-  <entry>
-    <title>ollama v0.40.22 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</id>
-    <updated>2026-12-08T18:24:16.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #201</summary>
+    <summary>Google has launched its own breed of cute little AI helpers.</summary>
   </entry>
   <entry>
     <title>What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget</title>
@@ -178,6 +178,15 @@
     <summary>arXiv:2612.11733v1 Announce Type: new Abstract: A practitioner with one consumer GPU and a specialized task faces four decisions: how large a base model to use, where to put adapters, which parameter-efficient fine-tuning (PEFT) method to use, and at what precision to hold the frozen weights. The literature answers the</summary>
   </entry>
   <entry>
+    <title>IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents</title>
+    <link href="https://arxiv.org/abs/2612.11747"/>
+    <id>https://arxiv.org/abs/2612.11747</id>
+    <updated>2026-12-09T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>arXiv:2612.11747v1 Announce Type: new Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and computation. Local model</summary>
+  </entry>
+  <entry>
     <title>Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes</title>
     <link href="https://arxiv.org/abs/2612.11765"/>
     <id>https://arxiv.org/abs/2612.11765</id>
@@ -187,22 +196,22 @@
     <summary>arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to tes</summary>
   </entry>
   <entry>
-    <title>What to Expect From the Fed’s Rate Decision</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video</id>
-    <updated>2026-12-09T14:01:57.000Z</updated>
+    <title>Banks Sweeten Terms on $6.25 Billion of Debt to Fund ADT Buyout</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout</id>
+    <updated>2026-12-09T14:17:44.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The Federal Reserve is expected to raise interest rates for the second time this year on Wednesday afternoon, as President Donald Trump has reportedly emailed the Board of Governors demanding that they lower interest rates. Michael McKee has a preview on Bloomberg Television. (Source: Bloomberg)</summary>
+    <summary>Banks have sweetened terms on a $6.25 billion debt sale to help finance Thrive Holdings Inc.’s acquisition of home-security provider ADT Inc. amid sluggish investor demand.</summary>
   </entry>
   <entry>
-    <title>Live reader Q&amp;A — What happens if AI cracks encryption?</title>
-    <link href="https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1</id>
-    <updated>2026-12-09T14:00:18.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Women's Sports Hit a Pitch, Not a Fever Pitch: Lavielle</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-hit-a-pitch-not-a-fever-pitch-lavielle-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-hit-a-pitch-not-a-fever-pitch-lavielle-video</id>
+    <updated>2026-12-09T14:55:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Take part in a live written Q&amp;A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw, now</summary>
+    <summary>Thayer Lavielle, managing director of The Collective at THE·TEAM, discusses the outlook for women's sports which she says has &quot;hit a pitch, not a fever pitch.&quot; She speaks at Bloomberg’s annual Women, Money &amp; Power event in London. (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation</title>
@@ -214,13 +223,22 @@
     <summary>arXiv:2612.11743v1 Announce Type: new Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated: sp</summary>
   </entry>
   <entry>
-    <title>Modular Data Center Startup Giga Energy Raises $465 Million</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million</id>
-    <updated>2026-12-09T13:00:04.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Giga Energy, the Bitcoin mining company turned data center developer, has raised $465 million in new financing, the startup plans to announce Wednesday.</summary>
+    <title>Modular data center startup Giga Energy, a former bitcoin miner, raised a $465M Series B, with $155M in equity led by CIV, a source says at a $1.93B valuation (Rebecca Torrence/Bloomberg)</title>
+    <link href="https://www.techmeme.com/261209/p26"/>
+    <id>https://www.techmeme.com/261209/p26</id>
+    <updated>2026-12-09T13:10:03.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="HARDWARE"/>
+    <summary>Rebecca Torrence / Bloomberg : Modular data center startup Giga Energy, a former bitcoin miner, raised a $465M Series B, with $155M in equity led by CIV, a source says at a $1.93B valuation — Giga Energy, the Bitcoin mining company turned data center developer, has raised $465 million in new financing, the startup plan</summary>
+  </entry>
+  <entry>
+    <title>Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications</title>
+    <link href="https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications"/>
+    <id>https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications</id>
+    <updated>2026-12-09T14:59:26.000Z</updated>
+    <author><name>EE Times</name></author>
+    <category term="HARDWARE"/>
+    <summary>Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .</summary>
   </entry>
   <entry>
     <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
@@ -257,23 +275,5 @@
     <author><name>arXiv cs.CL</name></author>
     <category term="SAFETY &amp; POLICY"/>
     <summary>arXiv:2612.11742v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request an</summary>
-  </entry>
-  <entry>
-    <title>Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find</title>
-    <link href="https://therecord.media/china-anthropic-mythos-kimi"/>
-    <id>https://therecord.media/china-anthropic-mythos-kimi</id>
-    <updated>2026-12-09T13:00:00.000Z</updated>
-    <author><name>The Record</name></author>
-    <category term="AI SECURITY"/>
-    <summary>A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.</summary>
-  </entry>
-  <entry>
-    <title>Alice Guardrails Benchmark Finds Most Prompt-Injection Detectors Miss Attacks or Flood Teams With False Alarms</title>
-    <link href="https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/alice-guardrails-benchmark-finds-most-prompt-injection-detectors-miss-attacks-or-flood-teams-with-false-alarms/2486731"/>
-    <id>https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/alice-guardrails-benchmark-finds-most-prompt-injection-detectors-miss-attacks-or-flood-teams-with-false-alarms/2486731</id>
-    <updated>2026-12-09T13:04:10.000Z</updated>
-    <author><name>GN: Prompt Injection</name></author>
-    <category term="AI SECURITY"/>
-    <summary>Alice Guardrails Benchmark Finds Most Prompt-Injection Detectors Miss Attacks or Flood Teams With False Alarms The Manila Times</summary>
   </entry>
 </feed>
