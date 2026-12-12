@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-12T04:11:15.043Z</updated>
+  <updated>2026-12-12T04:31:55.894Z</updated>
   <entry>
     <title>GPT-6.3 Astra in GitHub Copilot</title>
     <link href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot"/>
@@ -70,6 +70,15 @@
     <summary>Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appea — Also covered by: Palo Alto Unit 42</summary>
   </entry>
   <entry>
+    <title>Unpatched critical vulnerabilities in orjson</title>
+    <link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"/>
+    <id>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</id>
+    <updated>2026-12-11T08:30:19.000Z</updated>
+    <author><name>Simon Willison</name></author>
+    <category term="AI SECURITY"/>
+    <summary>Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Rem — Also covered by: Trail of Bits</summary>
+  </entry>
+  <entry>
     <title>Alice &amp; Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme</title>
     <link href="https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme"/>
     <id>https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme</id>
@@ -77,15 +86,6 @@
     <author><name>Quantum Computing Report</name></author>
     <category term="QUANTUM"/>
     <summary>Alice &amp; Bob, Quandela, and Quobly have advanced as the three finalists into Phase 2 of France’s PROQCIMA quantum computing programme. Backed by doubled funding, the competition targets building a sovereign fault-tolerant quantum computer with 1,024 logical qubits by 2032 across distinct hardware modalities. The post Al — Also covered by: The Quantum Insider</summary>
-  </entry>
-  <entry>
-    <title>Unpatched critical vulnerabilities in orjson</title>
-    <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson"/>
-    <id>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson</id>
-    <updated>2026-12-10T12:00:00.000Z</updated>
-    <author><name>Trail of Bits</name></author>
-    <category term="AI SECURITY"/>
-    <summary>Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
     <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
@@ -115,13 +115,13 @@
     <summary>Wall Street Journal : Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% — Executives acknowledge poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model</summary>
   </entry>
   <entry>
-    <title>transformers v5.27.1 released</title>
-    <link href="https://github.com/huggingface/transformers/releases/tag/v5.27.1"/>
-    <id>https://github.com/huggingface/transformers/releases/tag/v5.27.1</id>
-    <updated>2026-12-11T15:39:17.000Z</updated>
-    <author><name>huggingface/transformers</name></author>
+    <title>llama.cpp b13209 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13209"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13209</id>
+    <updated>2026-12-12T03:57:21.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization ( #51740 ) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions ( #51374 ) by @kashif Pass position_id</summary>
+    <summary>opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler …</summary>
   </entry>
   <entry>
     <title>November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents</title>
@@ -140,6 +140,15 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>China urged its state-owned companies to help create a new model for property development as part of reforms to revive the crisis-stricken industry.</summary>
+  </entry>
+  <entry>
+    <title>transformers v5.27.1 released</title>
+    <link href="https://github.com/huggingface/transformers/releases/tag/v5.27.1"/>
+    <id>https://github.com/huggingface/transformers/releases/tag/v5.27.1</id>
+    <updated>2026-12-11T15:39:17.000Z</updated>
+    <author><name>huggingface/transformers</name></author>
+    <category term="RESEARCH"/>
+    <summary>Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization ( #51740 ) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions ( #51374 ) by @kashif Pass position_id</summary>
   </entry>
   <entry>
     <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
@@ -239,15 +248,6 @@
     <author><name>ollama/ollama</name></author>
     <category term="LOCAL MODELS"/>
     <summary>Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and </summary>
-  </entry>
-  <entry>
-    <title>b13190: release : remove macos-cpu x64 job (#34402)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13190"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13190</id>
-    <updated>2026-12-11T11:33:09.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</summary>
   </entry>
   <entry>
     <title>December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases</title>
