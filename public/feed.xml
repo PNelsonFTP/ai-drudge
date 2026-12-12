@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-12T19:08:37.006Z</updated>
+  <updated>2026-12-12T20:08:39.442Z</updated>
   <entry>
     <title>GPT-6.3 Astra</title>
     <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra"/>
@@ -13,7 +13,7 @@
     <updated>2026-12-11T22:30:41.000Z</updated>
     <author><name>Simon Willison</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable  — Also covered by: Devin (Cognition), GitHub Copilot Changelog, OpenAI Blog</summary>
+    <summary>GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable  — Also covered by: Devin (Cognition), GitHub Copilot Changelog, OpenAI Blog, GN: Prompt Injection</summary>
   </entry>
   <entry>
     <title>Black Forest Labs acquires mimic robotics</title>
@@ -34,15 +34,6 @@
     <summary>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</summary>
   </entry>
   <entry>
-    <title>NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)</title>
-    <link href="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"/>
-    <id>https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748</id>
-    <updated>2026-12-11T18:38:29.000Z</updated>
-    <author><name>Palo Alto Unit 42</name></author>
-    <category term="CYBER THREATS"/>
-    <summary>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 . — Also covered by: Microsoft Security</summary>
-  </entry>
-  <entry>
     <title>Investing in San Francisco</title>
     <link href="https://openai.com/index/investing-in-san-francisco-housing"/>
     <id>https://openai.com/index/investing-in-san-francisco-housing</id>
@@ -50,6 +41,15 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</summary>
+  </entry>
+  <entry>
+    <title>NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)</title>
+    <link href="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"/>
+    <id>https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748</id>
+    <updated>2026-12-11T18:38:29.000Z</updated>
+    <author><name>Palo Alto Unit 42</name></author>
+    <category term="CYBER THREATS"/>
+    <summary>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 . — Also covered by: Microsoft Security</summary>
   </entry>
   <entry>
     <title>Unpatched critical vulnerabilities in orjson</title>
@@ -196,13 +196,13 @@
     <summary>Peter Campbell / Financial Times : Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken — Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.22 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.22"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.22</id>
-    <updated>2026-12-11T15:53:01.000Z</updated>
-    <author><name>ollama/ollama</name></author>
+    <title>OpenHands v1.54.0 released</title>
+    <link href="https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0"/>
+    <id>https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0</id>
+    <updated>2026-12-12T19:52:00.000Z</updated>
+    <author><name>All-Hands-AI/OpenHands</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and </summary>
+    <summary>1.54.0 (2026-12-12) What's Changed Features feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in #20552 feat(git-panel): use the self-hosted GitLab host for merge requests, issues, and links by @neubig in #19742 feat(acp): surface all SDK ACP providers and generalize model disco</summary>
   </entry>
   <entry>
     <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
