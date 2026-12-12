@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-12T00:09:39.013Z</updated>
+  <updated>2026-12-12T01:09:29.677Z</updated>
+  <entry>
+    <title>GPT-6.3 Astra in GitHub Copilot</title>
+    <link href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot"/>
+    <id>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot</id>
+    <updated>2026-12-12T00:36:06.000Z</updated>
+    <author><name>GitHub Copilot Changelog</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog . — Also covered by: OpenAI Blog</summary>
+  </entry>
   <entry>
     <title>Black Forest Labs acquires mimic robotics</title>
     <link href="https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics"/>
@@ -16,22 +25,13 @@
     <summary>mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report . — Also covered by: Air Street Press (Benaich), Humanoids Daily</summary>
   </entry>
   <entry>
-    <title>Introducing GPT‑6.3 Astra</title>
-    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
-    <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
-    <updated>2026-12-11T19:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
+    <title>GPT-6.3 Astra</title>
+    <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra"/>
+    <id>https://simonwillison.net/2026/Dec/11/gpt-63-astra</id>
+    <updated>2026-12-11T22:30:41.000Z</updated>
+    <author><name>Simon Willison</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astra is now available in Devin</title>
-    <link href="https://devin.ai/blog/gpt-6-3-astra"/>
-    <id>https://devin.ai/blog/gpt-6-3-astra</id>
-    <updated>2026-12-11T19:00:00.000Z</updated>
-    <author><name>Devin (Cognition)</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>GPT-6.3 Astra is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 44.1%, level with GPT-6.2 Astra at about three-quarters of the cost. — Also covered by: Vercel Blog</summary>
+    <summary>GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable  — Also covered by: Devin (Cognition)</summary>
   </entry>
   <entry>
     <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
@@ -52,6 +52,15 @@
     <summary>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</summary>
   </entry>
   <entry>
+    <title>Honoring human rights defenders</title>
+    <link href="https://openai.com/index/honoring-human-rights-defenders"/>
+    <id>https://openai.com/index/honoring-human-rights-defenders</id>
+    <updated>2026-12-10T14:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</summary>
+  </entry>
+  <entry>
     <title>Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</title>
     <link href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance"/>
     <id>https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance</id>
@@ -62,12 +71,12 @@
   </entry>
   <entry>
     <title>Unpatched critical vulnerabilities in orjson</title>
-    <link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"/>
-    <id>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</id>
-    <updated>2026-12-11T08:30:19.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson"/>
+    <id>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson</id>
+    <updated>2026-12-10T12:00:00.000Z</updated>
+    <author><name>Trail of Bits</name></author>
     <category term="AI SECURITY"/>
-    <summary>Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Rem — Also covered by: Trail of Bits</summary>
+    <summary>Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
     <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
@@ -77,6 +86,15 @@
     <author><name>MIT News AI</name></author>
     <category term="QUANTUM"/>
     <summary>The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</title>
+    <link href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode"/>
+    <id>https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode</id>
+    <updated>2026-12-11T20:45:53.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic</summary>
   </entry>
   <entry>
     <title>Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)</title>
@@ -97,13 +115,22 @@
     <summary>Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization ( #51740 ) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions ( #51374 ) by @kashif Pass position_id</summary>
   </entry>
   <entry>
-    <title>Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video</id>
-    <updated>2026-12-11T22:24:33.000Z</updated>
+    <title>November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents</title>
+    <link href="https://www.langchain.com/blog/november-2026-langchain-newsletter"/>
+    <id>https://www.langchain.com/blog/november-2026-langchain-newsletter</id>
+    <updated>2026-12-12T00:42:46.000Z</updated>
+    <author><name>LangChain Blog</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.</summary>
+  </entry>
+  <entry>
+    <title>Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video</id>
+    <updated>2026-12-12T00:12:49.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade to $19.3 billion while investing billions in craftsmanship, creative talent and boutiques to enhance the </summary>
+    <summary>This week, Big Law has never been more profitable, and yet firms keep collapsing because, as Yale professor John Morley argues, death spiral dynamics are built into the structure of partnerships. And, Democrats won Congress on affordability, but Steven Rattner warns that the problems that got them elected are deeper, o</summary>
   </entry>
   <entry>
     <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
@@ -151,24 +178,6 @@
     <summary>The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.</summary>
   </entry>
   <entry>
-    <title>The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup</title>
-    <link href="https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca"/>
-    <id>https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca</id>
-    <updated>2026-12-11T18:58:13.000Z</updated>
-    <author><name>Crunchbase News AI</name></author>
-    <category term="FUNDING &amp; DEALS"/>
-    <summary>Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.</summary>
-  </entry>
-  <entry>
-    <title>The AI Avalanche Continues to Sweep Over Math</title>
-    <link href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211"/>
-    <id>https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211</id>
-    <updated>2026-12-11T16:15:03.000Z</updated>
-    <author><name>Quanta Magazine AI</name></author>
-    <category term="ANALYSIS"/>
-    <summary>Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine</summary>
-  </entry>
-  <entry>
     <title>Generative Bionics Puts GENE.01 Into Batch Production, Shows Humanoid Running Outdoors</title>
     <link href="https://www.humanoidsdaily.com/news/generative-bionics-gene-01-batch-production-digital-twin-running"/>
     <id>https://www.humanoidsdaily.com/news/generative-bionics-gene-01-batch-production-digital-twin-running</id>
@@ -187,15 +196,6 @@
     <summary>The Commerce Department released a new rule on Friday that establishes a licensing program for four different types of technology related to quantum computing, including large-scale helium refrigeration that cool computers, a specific kind of chip-design software and optical equipment. With the ...</summary>
   </entry>
   <entry>
-    <title>OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</title>
-    <link href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode"/>
-    <id>https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode</id>
-    <updated>2026-12-11T20:45:53.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic</summary>
-  </entry>
-  <entry>
     <title>Midjourney is back with a major V9 update to its AI image generator</title>
     <link href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator"/>
     <id>https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator</id>
@@ -203,6 +203,15 @@
     <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongside</summary>
+  </entry>
+  <entry>
+    <title>OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)</title>
+    <link href="https://www.techmeme.com/261211/p40"/>
+    <id>https://www.techmeme.com/261211/p40</id>
+    <updated>2026-12-12T01:00:52.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Emily Forlini / Fortune : OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 — OpenAI will not reveal what its mysterious consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned—a slight but unexplained delay </summary>
   </entry>
   <entry>
     <title>OpenAI Aims for a Rebound With New Astra Model</title>
@@ -232,48 +241,39 @@
     <summary>The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</summary>
   </entry>
   <entry>
-    <title>cli-release/v0.0.456: 🗃️ feat(database): add nullable topics.visibility (#24871)</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.456"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.456</id>
-    <updated>2026-12-11T20:47:18.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
+    <title>December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases</title>
+    <link href="https://www.langchain.com/blog/december-2026-langchain-newsletter"/>
+    <id>https://www.langchain.com/blog/december-2026-langchain-newsletter</id>
+    <updated>2026-12-12T00:51:39.000Z</updated>
+    <author><name>LangChain Blog</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>🗃️ feat(database): add nullable topics.visibility NULL is a business value meaning &quot;follow the owning agent / group&quot;, so the column has no default. Only meaningful for workspace topics. Co-Authored-By: Claude Opus 5.5 noreply@anthropic.com ✅ test(database): let the LobeBench upgrade test tolerate later added columns I</summary>
+    <summary>Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.</summary>
   </entry>
   <entry>
-    <title>Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video</id>
-    <updated>2026-12-11T21:25:41.000Z</updated>
+    <title>langchain v1.8.9 released</title>
+    <link href="https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9"/>
+    <id>https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9</id>
+    <updated>2026-12-12T00:52:06.000Z</updated>
+    <author><name>langchain-ai/langchain</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Changes since langchain-openai==1.8.8 test(openai): pin test_tool_use to Chat Completions ( #42427 ) test(openai): replace retired gpt-5-nano integration model ( #42426 ) release(openai): 1.8.9 ( #42424 ) chore(core): bump LangSmith and LangGraph SDK minimums ( #42383 ) feat(openai): require a finish signal by default </summary>
+  </entry>
+  <entry>
+    <title>Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video</id>
+    <updated>2026-12-11T22:24:33.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Vonnie Quinn, Hema Parmar, Carol Massar and Tim Stenovec. (Source: Bloomberg)</summary>
+    <summary>Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade to $19.3 billion while investing billions in craftsmanship, creative talent and boutiques to enhance the </summary>
   </entry>
   <entry>
-    <title>SEC to Overhaul Short Seller, Securities Lending Reporting</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting</id>
-    <updated>2026-12-11T21:58:25.000Z</updated>
+    <title>Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on</id>
+    <updated>2026-12-12T01:00:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The Securities and Exchange Commission proposed overhauling reporting rules for short sellers and related lending, taking another step to ease regulatory requirements under Chairman Paul Atkins.</summary>
-  </entry>
-  <entry>
-    <title>Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening</title>
-    <link href="https://arxiv.org/abs/2612.15599"/>
-    <id>https://arxiv.org/abs/2612.15599</id>
-    <updated>2026-12-11T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design diff</summary>
-  </entry>
-  <entry>
-    <title>AI Goes Mainstream: The Scaling Era and the Rise of Generative AI</title>
-    <link href="https://arxiv.org/abs/2612.15820"/>
-    <id>https://arxiv.org/abs/2612.15820</id>
-    <updated>2026-12-11T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the &quot;One Hundred Year Study on Artificial Intelligence&quot; project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 stud</summary>
+    <summary>Indian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country’s protectionist image and build new partnerships in the face of still uncertain US ties.</summary>
   </entry>
 </feed>
