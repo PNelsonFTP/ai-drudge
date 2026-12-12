@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-12T21:08:32.601Z</updated>
+  <updated>2026-12-12T22:08:37.454Z</updated>
   <entry>
     <title>GPT-6.3 Astra</title>
     <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra"/>
@@ -44,12 +44,12 @@
   </entry>
   <entry>
     <title>Unpatched critical vulnerabilities in orjson</title>
-    <link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"/>
-    <id>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson</id>
-    <updated>2026-12-11T08:30:19.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson"/>
+    <id>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson</id>
+    <updated>2026-12-10T12:00:00.000Z</updated>
+    <author><name>Trail of Bits</name></author>
     <category term="AI SECURITY"/>
-    <summary>Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Rem — Also covered by: Trail of Bits</summary>
+    <summary>Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
     <title>OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</title>
@@ -61,13 +61,13 @@
     <summary>OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic</summary>
   </entry>
   <entry>
-    <title>Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)</title>
-    <link href="https://www.techmeme.com/261212/p16"/>
-    <id>https://www.techmeme.com/261212/p16</id>
-    <updated>2026-12-12T17:56:08.000Z</updated>
+    <title>Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors (NBC News)</title>
+    <link href="https://www.techmeme.com/261212/p19"/>
+    <id>https://www.techmeme.com/261212/p19</id>
+    <updated>2026-12-12T21:26:04.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst — Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …</summary>
+    <summary>NBC News : Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors — An NBC News investigation based on exclusively obtained data revealed a wave of debt and despair in New Jersey since online betting took off.</summary>
   </entry>
   <entry>
     <title>llama.cpp b13209 released</title>
@@ -77,6 +77,15 @@
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
     <summary>opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler …</summary>
+  </entry>
+  <entry>
+    <title>Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)</title>
+    <link href="https://www.techmeme.com/261212/p16"/>
+    <id>https://www.techmeme.com/261212/p16</id>
+    <updated>2026-12-12T17:56:08.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst — Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …</summary>
   </entry>
   <entry>
     <title>Peru Ends Informal Miners’ Permit With One-Year Grace Period</title>
@@ -160,13 +169,22 @@
     <summary>Bloomberg : A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more — Facing old age alone, people are dressing, cuddling and caring for robots — offering a glimpse of how humans might increasingly live and love along</summary>
   </entry>
   <entry>
-    <title>Trump Administration Announces Export Restrictions on Quantum Technologies</title>
-    <link href="https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies"/>
-    <id>https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies</id>
-    <updated>2026-12-11T23:12:33.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>Institute of Physics of the Czech Academy of Sciences Wins ERC Consolidator Grant for Altermagnetic Superconducting Devices</title>
+    <link href="https://quantumcomputingreport.com/institute-of-physics-of-the-czech-academy-of-sciences-wins-erc-consolidator-grant-for-altermagnetic-superconducting-devices"/>
+    <id>https://quantumcomputingreport.com/institute-of-physics-of-the-czech-academy-of-sciences-wins-erc-consolidator-grant-for-altermagnetic-superconducting-devices</id>
+    <updated>2026-12-12T21:39:49.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
     <category term="QUANTUM"/>
-    <summary>The Commerce Department released a new rule on Friday that establishes a licensing program for four different types of technology related to quantum computing, including large-scale helium refrigeration that cool computers, a specific kind of chip-design software and optical equipment. With the ...</summary>
+    <summary>The Institute of Physics of the Czech Academy of Sciences (FZU) has won a €2 million ERC Consolidator Grant for the MERGE project. The five-year initiative will develop hybrid devices combining altermagnetism and superconductivity for low-dissipation electronics and quantum computing. By utilizing altermagnets like man</summary>
+  </entry>
+  <entry>
+    <title>cli-release/v0.0.478: 🗃️ feat(database): record who opened a channel thread (#24959)</title>
+    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.478"/>
+    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.478</id>
+    <updated>2026-12-12T21:59:48.000Z</updated>
+    <author><name>lobehub/lobe-chat</name></author>
+    <category term="GITHUB REPOS"/>
+    <summary>Adds nullable channel_threads.created_by_user_id (FK to users, set null on delete) and exposes it on ChannelPublicThread , plus external on ChannelListItem . An external member of a workspace Channel may archive only the Threads they opened; the Agent guide says so. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com</summary>
   </entry>
   <entry>
     <title>Google may have paused its work with data labeling startup Mercor</title>
@@ -194,15 +212,6 @@
     <author><name>LangChain Blog</name></author>
     <category term="AGENTS &amp; TOOLS"/>
     <summary>How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.</summary>
-  </entry>
-  <entry>
-    <title>Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)</title>
-    <link href="https://www.techmeme.com/261212/p15"/>
-    <id>https://www.techmeme.com/261212/p15</id>
-    <updated>2026-12-12T17:05:01.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Eli Tan / New York Times : Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work — As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potentia</summary>
   </entry>
   <entry>
     <title>AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings</title>
@@ -266,14 +275,5 @@
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
     <summary>The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.</summary>
-  </entry>
-  <entry>
-    <title>Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off</title>
-    <link href="https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount"/>
-    <id>https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount</id>
-    <updated>2026-12-12T19:40:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>The 27-inch QHD OLED monitor for Asus offers a 280 Hz refresh rate, 0.03ms response time, and impressive HDR performance.</summary>
   </entry>
 </feed>
