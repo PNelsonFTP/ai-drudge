@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-13T08:08:37.283Z</updated>
+  <updated>2026-12-13T10:03:09.550Z</updated>
   <entry>
     <title>GPT-6.3 Astra</title>
     <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra"/>
@@ -13,7 +13,7 @@
     <updated>2026-12-11T22:30:41.000Z</updated>
     <author><name>Simon Willison</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable  — Also covered by: Devin (Cognition), GitHub Copilot Changelog, OpenAI Blog, GN: Prompt Injection</summary>
+    <summary>GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable  — Also covered by: Devin (Cognition), GitHub Copilot Changelog, OpenAI Blog</summary>
   </entry>
   <entry>
     <title>Black Forest Labs acquires mimic robotics</title>
@@ -52,13 +52,13 @@
     <summary>Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams — Also covered by: Simon Willison</summary>
   </entry>
   <entry>
-    <title>OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</title>
-    <link href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo"/>
-    <id>https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo</id>
-    <updated>2026-12-12T11:01:38.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>cli-release/v0.0.484: 🗃️ feat(channel): add channel_credential_grants table (#24844)</title>
+    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.484"/>
+    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.484</id>
+    <updated>2026-12-13T09:25:55.000Z</updated>
+    <author><name>lobehub/lobe-chat</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic</summary>
+    <summary>A Channel member can authorize an Agent's credential request with a private key from their own vault. This adds the storage: one row per granted key with its scope (once / thread / channel / agent), expiry, revocation and usage. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com</summary>
   </entry>
   <entry>
     <title>China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)</title>
@@ -77,15 +77,6 @@
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
     <summary>hexagon: support for GGML_HEXAGON_STUB build for testing host-side of…</summary>
-  </entry>
-  <entry>
-    <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
-    <link href="https://www.langchain.com/blog/second-frontier-of-intelligence"/>
-    <id>https://www.langchain.com/blog/second-frontier-of-intelligence</id>
-    <updated>2026-12-12T18:37:13.000Z</updated>
-    <author><name>LangChain Blog</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.</summary>
   </entry>
   <entry>
     <title>Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund</title>
@@ -169,13 +160,22 @@
     <summary>This past week, I attended the Q2B (Quantum 2 Business) conference, which has merged with the Chicago Quantum Summit and was held for the first time in Chicago. John Preskill continued his tradition of giving a masterful keynote speech, summarizing all the many accomplishments of quantum computing in the past year, whi</summary>
   </entry>
   <entry>
-    <title>Molmo 3 brings open-source 3D spatial understanding to compact vision models</title>
-    <link href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models"/>
-    <id>https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models</id>
-    <updated>2026-12-12T12:41:15.000Z</updated>
+    <title>cli-release/v0.0.483: ✨ feat(agent): let an agent name its working status (#24993)</title>
+    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.483"/>
+    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.483</id>
+    <updated>2026-12-13T09:15:11.000Z</updated>
+    <author><name>lobehub/lobe-chat</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Adds chatConfig.workingStatusText (max 20 chars), edited under the agent's Opening settings, and the matching ChannelPublicMember field so channel clients can show it in place of the default &quot;Working&quot;. Co-authored-by: lobehub-coder 340605552+lobehub-coder@users.noreply.github.com Co-authored-by: Claude Opus 5.5 noreply</summary>
+  </entry>
+  <entry>
+    <title>OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</title>
+    <link href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo"/>
+    <id>https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo</id>
+    <updated>2026-12-12T11:01:38.000Z</updated>
     <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as</summary>
+    <summary>OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic</summary>
   </entry>
   <entry>
     <title>Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)</title>
@@ -202,52 +202,34 @@
     <updated>2026-12-13T02:46:40.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by chicken to localllama 11 points | 0 comments https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html This blog post is saying a lot of stuff and is hard to summarize but here’s some highlights: Scott opposes SURA. Instead, Scott wants to preserve space for “plan C”: the good AI companies acce</summary>
+    <summary>submitted by chicken to localllama 12 points | 0 comments https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html This blog post is saying a lot of stuff and is hard to summarize but here’s some highlights: Scott opposes SURA. Instead, Scott wants to preserve space for “plan C”: the good AI companies acce</summary>
   </entry>
   <entry>
-    <title>OpenHands v1.54.0 released</title>
-    <link href="https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0"/>
-    <id>https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0</id>
-    <updated>2026-12-12T19:52:00.000Z</updated>
-    <author><name>All-Hands-AI/OpenHands</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>1.54.0 (2026-12-12) What's Changed Features feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in #20552 feat(git-panel): use the self-hosted GitLab host for merge requests, issues, and links by @neubig in #19742 feat(acp): surface all SDK ACP providers and generalize model disco</summary>
-  </entry>
-  <entry>
-    <title>cli-release/v0.0.478: 🗃️ feat(database): record who opened a channel thread (#24959)</title>
-    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.478"/>
-    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.478</id>
-    <updated>2026-12-12T21:59:48.000Z</updated>
-    <author><name>lobehub/lobe-chat</name></author>
+    <title>What It Actually Takes to Build on the Second Frontier of Intelligence</title>
+    <link href="https://www.langchain.com/blog/second-frontier-of-intelligence"/>
+    <id>https://www.langchain.com/blog/second-frontier-of-intelligence</id>
+    <updated>2026-12-12T18:37:13.000Z</updated>
+    <author><name>LangChain Blog</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>Adds nullable channel_threads.created_by_user_id (FK to users, set null on delete) and exposes it on ChannelPublicThread , plus external on ChannelListItem . An external member of a workspace Channel may archive only the Threads they opened; the Agent guide says so. Co-authored-by: Claude Opus 5.5 noreply@anthropic.com</summary>
+    <summary>How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.</summary>
   </entry>
   <entry>
-    <title>Real-world business test shows leading AI agents still cannot turn a profit</title>
-    <link href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money"/>
-    <id>https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money</id>
-    <updated>2026-12-12T11:58:53.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article </summary>
-  </entry>
-  <entry>
-    <title>India’s $814 Billion Comeback Faces a Test Beyond AI in 2027</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027</id>
-    <updated>2026-12-13T02:00:00.000Z</updated>
+    <title>Russia Now Has Sarmat Missile System on Combat Duty, Putin Says</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says</id>
+    <updated>2026-12-13T09:38:39.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.</summary>
+    <summary>Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May.</summary>
   </entry>
   <entry>
-    <title>Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says</id>
-    <updated>2026-12-13T05:46:45.000Z</updated>
+    <title>Europe’s Turbulent Week in Power Markets Is a Warning for Winter</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter</id>
+    <updated>2026-12-13T08:00:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday.</summary>
+    <summary>On the trading floor Monday morning, Bo Palmgren stared at numbers that didn’t seem right: Wind and solar generation was diverging sharply from forecasts.</summary>
   </entry>
   <entry>
     <title>OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price</title>
@@ -268,12 +250,30 @@
     <summary>RhymeQ has joined the QuEra Quantum Alliance to develop circuit-free software workflows for QuEra's upcoming fault-tolerant neutral-atom system, Libra, launching on Amazon Braket in 2028. Using the Rhyme Python abstraction layer, the partnership aims to enable chemists and materials scientists to run quantum workloads </summary>
   </entry>
   <entry>
-    <title>Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling</title>
-    <link href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"/>
-    <id>https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</id>
-    <updated>2026-12-12T19:05:00.000Z</updated>
+    <title>AI Bust Threat Gets Xi’s Attention as China Faces Off Against US</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us</id>
+    <updated>2026-12-13T05:00:01.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
+    <category term="HARDWARE"/>
+    <summary>Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what can go wrong.</summary>
+  </entry>
+  <entry>
+    <title>FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones</title>
+    <link href="https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps"/>
+    <id>https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps</id>
+    <updated>2026-12-12T21:05:00.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.</summary>
+    <summary>As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.</summary>
+  </entry>
+  <entry>
+    <title>Molmo 3 brings open-source 3D spatial understanding to compact vision models</title>
+    <link href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models"/>
+    <id>https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models</id>
+    <updated>2026-12-12T12:41:15.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as</summary>
   </entry>
 </feed>
