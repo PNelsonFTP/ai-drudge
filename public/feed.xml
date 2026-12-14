@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-14T12:08:43.564Z</updated>
+  <updated>2026-12-14T13:08:40.643Z</updated>
   <entry>
     <title>Introducing GPT‑6.3 Astra</title>
     <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
@@ -34,13 +34,13 @@
     <summary>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42 . — Also covered by: Microsoft Security</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13263 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13263"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13263</id>
-    <updated>2026-12-14T11:59:44.000Z</updated>
+    <title>b13265: vulkan: compile shaders on demand with shaderc (#33639)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13265"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13265</id>
+    <updated>2026-12-14T07:25:03.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>vulkan: disable integer dot product on Turnip Adreno 6xx ( #33922 ) vulkan: disable integer dot product on Turnip Adreno 6xx The mixed-signedness integer dot product gives wrong results on Turnip with Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT). Assisted-by: Claude Code vulkan: link the Mesa issue</summary>
+    <summary>vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex Assisted-by: Claude Opus 5.5 vulkan: fix</summary>
   </entry>
   <entry>
     <title>UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (Lawrence White/Reuters)</title>
@@ -52,13 +52,31 @@
     <summary>Lawrence White / Reuters : UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers — Britain's Monzo Bank said on Monday it had secured a new $500 million funding round at a $9.4 billion valuation, up from its last valuatio</summary>
   </entry>
   <entry>
-    <title>New OpenAI Model Off to Strong Start, Busy Week for Central Banks</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-14/the-opening-trade-12-14-2026-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-14/the-opening-trade-12-14-2026-video</id>
-    <updated>2026-12-14T11:37:24.000Z</updated>
+    <title>Learning Reusable Partial-Order Skills from Agent Traces</title>
+    <link href="https://arxiv.org/abs/2612.17451"/>
+    <id>https://arxiv.org/abs/2612.17451</id>
+    <updated>2026-12-14T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence const</summary>
+  </entry>
+  <entry>
+    <title>Stocks Rise Ahead of Busy Week; OpenAI’s New Model Wins Praise; Trump Hosts G20</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-brief-12-14-2026-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-brief-12-14-2026-video</id>
+    <updated>2026-12-14T12:32:06.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>OpenAI’s latest Astra model delivered strong benchmark results and elicited praise from early users, recovering from a disappointing launch just weeks earlier that prompted an apology from Chief Executive Officer Sam Altman. The coming days will offer plenty of new tests, starting with Oracle Corp.’s earnings on Monday</summary>
+    <summary>US equity futures rise ahead of a week packed with central bank decisions and tech earnings. OpenAI’s latest model draws praise from early users after a rocky launch. President Trump hosts G-20 leaders in Florida, with Russian President Vladimir Putin joining remotely and Ukrainian President Volodymyr Zelenskyy not inv</summary>
+  </entry>
+  <entry>
+    <title>Not All Linguistic Capabilities Degrade Equally Under Quantization</title>
+    <link href="https://arxiv.org/abs/2612.17349"/>
+    <id>https://arxiv.org/abs/2612.17349</id>
+    <updated>2026-12-14T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="RESEARCH"/>
+    <summary>arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instructio</summary>
   </entry>
   <entry>
     <title>That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store</title>
@@ -79,13 +97,13 @@
     <summary>Allocating the packed weight and the two images on every call cost more host time than the GEMM takes on the GPU (gemma-4-E4B prefill on the X2-90).</summary>
   </entry>
   <entry>
-    <title>Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC</title>
-    <link href="https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"/>
-    <id>https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare</id>
-    <updated>2026-12-14T11:05:00.000Z</updated>
+    <title>Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32</title>
+    <link href="https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth"/>
+    <id>https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth</id>
+    <updated>2026-12-14T12:50:00.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.</summary>
+    <summary>This open-source 3D scanner is made of LEGO and affordable electronics to capture 3D objects using photogrammetry.</summary>
   </entry>
   <entry>
     <title>Condensation Amalgamation Explanation</title>
@@ -97,13 +115,13 @@
     <summary>This is a bonus post explaining the concept of 'amalgamations' from Eisenstat's Condensation paper . I would recommend reading my other two posts on Condensation first here and here . I removed this section from the main post because I think that it is not completely necessary for understanding perfect condensation and</summary>
   </entry>
   <entry>
-    <title>Harness Engineering Takes Center Stage as AI Agents Face Prompt Injection and Permission Risks + Video</title>
-    <link href="https://t.co/pUcJ3GQMlY"/>
-    <id>https://t.co/pUcJ3GQMlY</id>
-    <updated>2026-12-14T08:08:11.000Z</updated>
-    <author><name>GN: Prompt Injection</name></author>
+    <title>Shadow AI Detection and AI Agent Discovery | Straiker Discover</title>
+    <link href="https://www.straiker.ai/blog/shadow-ai-agent-discovery-gaps"/>
+    <id>https://www.straiker.ai/blog/shadow-ai-agent-discovery-gaps</id>
+    <updated>2026-12-14T13:00:00.000Z</updated>
+    <author><name>Straiker STAR</name></author>
     <category term="AI SECURITY"/>
-    <summary>Harness Engineering Takes Center Stage as AI Agents Face Prompt Injection and Permission Risks + Video Howl.Link</summary>
+    <summary>Traditional shadow AI detection misses critical AI agent risks. Explore seven visibility gaps involving MCP servers, permissions, credentials and endpoint security</summary>
   </entry>
   <entry>
     <title>Microsoft releases emergency fix for Windows Bluetooth issues</title>
@@ -124,13 +142,13 @@
     <summary>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize </summary>
   </entry>
   <entry>
-    <title>AI Computers</title>
-    <link href="https://stratechery.com/2026/ai-computers"/>
-    <id>https://stratechery.com/2026/ai-computers</id>
-    <updated>2026-12-14T11:45:43.000Z</updated>
-    <author><name>Stratechery</name></author>
+    <title>ChinAI #385: The Rigorous Case Against Chip Export Controls</title>
+    <link href="https://chinai.substack.com/p/chinai-385-the-rigorous-case-against"/>
+    <id>https://chinai.substack.com/p/chinai-385-the-rigorous-case-against</id>
+    <updated>2026-12-14T12:16:29.000Z</updated>
+    <author><name>ChinAI (Jeffrey Ding)</name></author>
     <category term="ANALYSIS"/>
-    <summary>The last paradigm was one device and many apps; the new paradigm is one AI and many devices.</summary>
+    <summary>Greetings from a world where…</summary>
   </entry>
   <entry>
     <title>NEURA Documentary on 4NE1 Gen 4 Points to Several Thousand Robots in 2027</title>
@@ -151,6 +169,15 @@
     <summary>arXiv:2612.17564v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against </summary>
   </entry>
   <entry>
+    <title>llama.cpp b13264 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13264"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13264</id>
+    <updated>2026-12-14T12:53:14.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>hexagon: HVX optimizations in FA and MM ( #34650 ) hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: </summary>
+  </entry>
+  <entry>
     <title>Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them</title>
     <link href="https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them"/>
     <id>https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them</id>
@@ -160,22 +187,13 @@
     <summary>Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .</summary>
   </entry>
   <entry>
-    <title>What happened when Shanghai's AI industry grew too fast for the party to keep up</title>
-    <link href="https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up"/>
-    <id>https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up</id>
-    <updated>2026-12-14T10:25:27.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .</summary>
-  </entry>
-  <entry>
-    <title>‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes</title>
-    <link href="https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes"/>
-    <id>https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes</id>
-    <updated>2026-12-14T12:00:52.000Z</updated>
-    <author><name>The Guardian AI</name></author>
+    <title>Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter)</title>
+    <link href="https://www.techmeme.com/261214/p21"/>
+    <id>https://www.techmeme.com/261214/p21</id>
+    <updated>2026-12-14T12:55:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deepfake pornography. In recent months, the </summary>
+    <summary>Scott Roxborough / The Hollywood Reporter : Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time — Cheap, ad-supported plans have helped revive growth at global streaming services, a report by Ampere Analysis fin</summary>
   </entry>
   <entry>
     <title>Doctors are getting paid $500 an hour to create AI clones of themselves</title>
@@ -187,58 +205,40 @@
     <summary>Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doc</summary>
   </entry>
   <entry>
-    <title>Not All Linguistic Capabilities Degrade Equally Under Quantization</title>
-    <link href="https://arxiv.org/abs/2612.17349"/>
-    <id>https://arxiv.org/abs/2612.17349</id>
-    <updated>2026-12-14T05:00:00.000Z</updated>
-    <author><name>arXiv cs.CL</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instructio</summary>
-  </entry>
-  <entry>
-    <title>Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend</title>
-    <link href="https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash"/>
-    <id>https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash</id>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <author><name>vLLM Blog</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>We evaluated DeepSeek-V4.1-Flash decode with vLLM Ascend on a 64-NPU Atlas 950 SuperPoD configuration. The 128K/1K benchmark covers six batch sizes.</summary>
-  </entry>
-  <entry>
-    <title>Learning Reusable Partial-Order Skills from Agent Traces</title>
-    <link href="https://arxiv.org/abs/2612.17451"/>
-    <id>https://arxiv.org/abs/2612.17451</id>
-    <updated>2026-12-14T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
+    <title>cli-release/v0.0.524: 🐛 fix(agent-profile): show median task time instead of mean (#25100)</title>
+    <link href="https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.524"/>
+    <id>https://github.com/lobehub/lobehub/releases/tag/cli-release%2Fv0.0.524</id>
+    <updated>2026-12-14T13:01:25.000Z</updated>
+    <author><name>lobehub/lobe-chat</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence const</summary>
+    <summary>A few multi-hour runs dragged the mean far above what a typical task takes (an agent showing ~61 min for mostly few-minute replies). Use percentile_cont(0.5) over delivered root runs instead. Co-authored-by: Justin justin@lobehub.com Co-authored-by: Claude Opus 5.5 noreply@anthropic.com</summary>
   </entry>
   <entry>
-    <title>Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-14/abu-dhabi-borouge-taps-barclays-citi-morgan-stanley-for-uae-share-sale"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-14/abu-dhabi-borouge-taps-barclays-citi-morgan-stanley-for-uae-share-sale</id>
-    <updated>2026-12-14T11:30:40.000Z</updated>
+    <title>Saudis Tell OPEC That Crude Production Retreated 12% Last Month</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month</id>
+    <updated>2026-12-14T13:00:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Plastics producer Borouge Group International is working with Barclays Plc, Citigroup Inc. and Morgan Stanley on a share sale that could raise as much as $4 billion, according to people familiar with the matter.</summary>
+    <summary>Saudi Arabia notified OPEC that its crude production retreated 12% last month from the wartime peak reached in October amid a resurgence in Iranian attacks on tankers in the Persian Gulf.</summary>
   </entry>
   <entry>
-    <title>Hyperscaler valuations are not OK</title>
-    <link href="https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff"/>
-    <id>https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff</id>
-    <updated>2026-12-14T06:00:10.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Predictions of a Looming Oil Glut May Once Again Be Premature</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature</id>
+    <updated>2026-12-14T12:45:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The depreciation illusion that suppresses big-tech’s PE ratios</summary>
+    <summary>The two previous bearish year-end outlooks ended up missing the mark.</summary>
   </entry>
   <entry>
-    <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
-    <link href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"/>
-    <id>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</id>
-    <updated>2026-12-13T06:14:43.000Z</updated>
-    <author><name>The Hacker News</name></author>
-    <category term="PRODUCTS"/>
-    <summary>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly Storm</summary>
+    <title>Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy</title>
+    <link href="https://arxiv.org/abs/2612.17505"/>
+    <id>https://arxiv.org/abs/2612.17505</id>
+    <updated>2026-12-14T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="RESEARCH"/>
+    <summary>arXiv:2612.17505v1 Announce Type: new Abstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a cheap internal measurement from the first three training epochs improves prediction of final accuracy b</summary>
   </entry>
   <entry>
     <title>OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price</title>
@@ -250,30 +250,30 @@
     <summary>OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .</summary>
   </entry>
   <entry>
-    <title>A record super El Niño is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development (Owen Walker/Financial Times)</title>
-    <link href="https://www.techmeme.com/261214/p15"/>
-    <id>https://www.techmeme.com/261214/p15</id>
-    <updated>2026-12-14T11:20:00.000Z</updated>
+    <title>Placer.ai goes real-time with Databricks</title>
+    <link href="https://www.databricks.com/blog/placerai-goes-real-time-databricks"/>
+    <id>https://www.databricks.com/blog/placerai-goes-real-time-databricks</id>
+    <updated>2026-12-13T05:19:24.000Z</updated>
+    <author><name>Databricks Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Placer.ai helps retailers, commercial real estate firms and local governments understand...</summary>
+  </entry>
+  <entry>
+    <title>Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers (Alex Thompson/Axios)</title>
+    <link href="https://www.techmeme.com/261214/p20"/>
+    <id>https://www.techmeme.com/261214/p20</id>
+    <updated>2026-12-14T12:45:02.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="HARDWARE"/>
-    <summary>Owen Walker / Financial Times : A record super El Ni&amp;ntilde;o is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development — Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region</summary>
+    <summary>Alex Thompson / Axios : Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers — Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to stop data center development — or ris</summary>
   </entry>
   <entry>
-    <title>U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes</title>
-    <link href="https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"/>
-    <id>https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers</id>
-    <updated>2026-12-14T11:35:00.000Z</updated>
+    <title>Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC</title>
+    <link href="https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"/>
+    <id>https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare</id>
+    <updated>2026-12-14T11:05:00.000Z</updated>
     <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>U.S. introduces worldwide export controls on EDA tools that are used to design backside power delivery networks, process recipes.</summary>
-  </entry>
-  <entry>
-    <title>Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</title>
-    <link href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch"/>
-    <id>https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch</id>
-    <updated>2026-12-13T15:08:42.000Z</updated>
-    <author><name>The Decoder</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on G</summary>
+    <summary>Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.</summary>
   </entry>
 </feed>
