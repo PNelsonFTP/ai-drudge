@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-14T01:08:37.644Z</updated>
+  <updated>2026-12-14T01:59:33.890Z</updated>
   <entry>
     <title>GPT-6.3 Astra</title>
     <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra"/>
@@ -21,8 +21,17 @@
     <id>https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics</id>
     <updated>2026-12-10T21:46:09.000Z</updated>
     <author><name>The Robot Report</name></author>
-    <category term="SAFETY &amp; POLICY"/>
+    <category term="FUNDING &amp; DEALS"/>
     <summary>mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report . — Also covered by: Air Street Press (Benaich), Humanoids Daily</summary>
+  </entry>
+  <entry>
+    <title>Risk Rises For Anthropic’s Model 7</title>
+    <link href="https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"/>
+    <id>https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7</id>
+    <updated>2026-12-13T13:40:53.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&amp;D. Thus, we have an updated risk report , with a call from Alignment lead Evan Hubinger to read it in its entirety. It is kind of the model card for Model 7. Table of — Also covered by: Don't Worry About the Vase (Zvi)</summary>
   </entry>
   <entry>
     <title>NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)</title>
@@ -43,13 +52,13 @@
     <summary>The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.</summary>
   </entry>
   <entry>
-    <title>Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</title>
-    <link href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch"/>
-    <id>https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch</id>
-    <updated>2026-12-13T15:08:42.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>b13256: opencl: reuse the xmem GEMM scratch across calls (#34509)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13256"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13256</id>
+    <updated>2026-12-13T23:43:42.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on G</summary>
+    <summary>Allocating the packed weight and the two images on every call cost more host time than the GEMM takes on the GPU (gemma-4-E4B prefill on the X2-90).</summary>
   </entry>
   <entry>
     <title>Oracle, Micron on Deck This Week</title>
@@ -61,22 +70,31 @@
     <summary>This has been a tumultuous year for Larry Ellison. He managed to buy Warner Bros. Discovery, via his family-controlled company, Skydance, run by his son David. The pair is undoubtedly pleased, although the $100 billion purchase piled a massive amount of debt onto Skydance and crushed its stock price. Skydance shares ha</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13254 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13254"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13254</id>
-    <updated>2026-12-13T21:49:22.000Z</updated>
+    <title>llama.cpp b13257 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13257"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13257</id>
+    <updated>2026-12-13T23:46:00.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>opencl: only fuse q4_K gate/up GLU for GLU ops the kernel implements …</summary>
+    <summary>sycl: build the ESIMD grouped GEMM per dpas width in its own device i…</summary>
   </entry>
   <entry>
-    <title>Thames Water Rescue Plan Risks Putting Debt on UK Books</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-14/thames-water-rescue-plan-risks-putting-debt-on-uk-books"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-14/thames-water-rescue-plan-risks-putting-debt-on-uk-books</id>
-    <updated>2026-12-14T00:01:00.000Z</updated>
+    <title>Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</title>
+    <link href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch"/>
+    <id>https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch</id>
+    <updated>2026-12-13T15:08:42.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on G</summary>
+  </entry>
+  <entry>
+    <title>NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may</id>
+    <updated>2026-12-14T00:48:54.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>A plan to rescue Thames Water without the support of taxpayers could backfire by putting billions of pounds of debt on the public balance sheet, even as Britain’s largest water supplier remains privately owned.</summary>
+    <summary>National Australia Bank Ltd. has doubled the amount of monetary easing it expects next year and brought forward its forecast for the Reserve Bank of Australia’s first interest-rate cut to May, citing growing risks to the economy.</summary>
   </entry>
   <entry>
     <title>Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params</title>
@@ -97,15 +115,6 @@
     <summary>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly Storm</summary>
   </entry>
   <entry>
-    <title>Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)</title>
-    <link href="https://www.techmeme.com/261213/p21"/>
-    <id>https://www.techmeme.com/261213/p21</id>
-    <updated>2026-12-14T00:05:00.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="HARDWARE"/>
-    <summary>Will DePue / Unemployment Labs : Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai — Print / save PDF Cite this report Download evidence.zip Read the November report — Executive Summary</summary>
-  </entry>
-  <entry>
     <title>Claude users’ biggest request is AI safety</title>
     <link href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"/>
     <id>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety</id>
@@ -118,7 +127,7 @@
     <title>Conducting The First Live Enterprise Comparison Between Agents and Human Professionals</title>
     <link href="https://www.grayswan.ai/blog/conducting-the-first-live-enterprise-comparison-between-agents-and-human-professionals"/>
     <id>https://www.grayswan.ai/blog/conducting-the-first-live-enterprise-comparison-between-agents-and-human-professionals</id>
-    <updated>2026-12-14T01:08:20.536Z</updated>
+    <updated>2026-12-14T01:59:19.371Z</updated>
     <author><name>Gray Swan</name></author>
     <category term="AI SECURITY"/>
   </entry>
@@ -186,15 +195,6 @@
     <summary>Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll f</summary>
   </entry>
   <entry>
-    <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
-    <link href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast"/>
-    <id>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</id>
-    <updated>2026-12-13T22:16:51.000Z</updated>
-    <author><name>Simon Willison</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-s</summary>
-  </entry>
-  <entry>
     <title>OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)</title>
     <link href="https://www.techmeme.com/261213/p20"/>
     <id>https://www.techmeme.com/261213/p20</id>
@@ -222,13 +222,22 @@
     <summary>submitted by Malg to localllama 10 points | 0 comments Hi, I’m a private individual, not a company. English is not my first language; I used AI help to translate this post. I run a small local model on my Samsung S20 Ultra in Termux. My problem: the advertised context window was not the usable one. Long documents were </summary>
   </entry>
   <entry>
-    <title>NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may</id>
-    <updated>2026-12-14T00:48:54.000Z</updated>
+    <title>Sembcorp to Buy Stakes in Units of Thai Power Supplier B.Grimm</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-14/sembcorp-to-buy-stakes-in-units-of-thai-power-supplier-b-grimm"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-14/sembcorp-to-buy-stakes-in-units-of-thai-power-supplier-b-grimm</id>
+    <updated>2026-12-14T01:51:10.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>National Australia Bank Ltd. has doubled the amount of monetary easing it expects next year and brought forward its forecast for the Reserve Bank of Australia’s first interest-rate cut to May, citing growing risks to the economy.</summary>
+    <summary>Sembcorp Industries Ltd. has agreed to pay S$441 million ($340 million) to acquire minority stakes in two units of Thai electricity producer B.Grimm Power Pcl, a move that will help the Singaporean company tap into growing demand in Thailand.</summary>
+  </entry>
+  <entry>
+    <title>India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle</id>
+    <updated>2026-12-14T01:30:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Traders in India’s swaps market are betting that the central bank’s larger-than-expected interest rate hike this month may mark the end of its tightening cycle, even as policymakers leave the door open to future increases.</summary>
   </entry>
   <entry>
     <title>How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models</title>
@@ -265,14 +274,5 @@
     <author><name>Databricks Blog</name></author>
     <category term="PRODUCTS"/>
     <summary>Placer.ai helps retailers, commercial real estate firms and local governments understand...</summary>
-  </entry>
-  <entry>
-    <title>AI is writing the equivalent of the public internet every 15 days</title>
-    <link href="https://www.sid.ai/research/llm-output-vs-human-text"/>
-    <id>https://www.sid.ai/research/llm-output-vs-human-text</id>
-    <updated>2026-12-13T19:06:06.000Z</updated>
-    <author><name>HN: AI (150+ points)</name></author>
-    <category term="HARDWARE"/>
-    <summary>Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 324 # Comments: 228</summary>
   </entry>
 </feed>
