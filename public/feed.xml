@@ -5,15 +5,24 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-17T06:12:12.493Z</updated>
+  <updated>2026-12-17T07:47:38.851Z</updated>
   <entry>
-    <title>llama.cpp b13409 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13409"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13409</id>
-    <updated>2026-12-17T05:28:33.000Z</updated>
+    <title>qwen-code v0.30.5 released</title>
+    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5"/>
+    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5</id>
+    <updated>2026-12-17T02:27:51.000Z</updated>
+    <author><name>QwenLM/qwen-code</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Highlights Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. ( #20625 , #20790 ) Qwen Code can proactively enter read-only Plan mode when scope or approach is ambiguous, then restore the previous permission after plan approval. ( # — Also covered by: anthropics/claude-code, HN: Chinese Frontier Labs</summary>
+  </entry>
+  <entry>
+    <title>llama.cpp b13410 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13410"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13410</id>
+    <updated>2026-12-17T07:47:26.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>sycl: bring scalar transpose to SYCL ( #34236 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82663457 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x</summary>
+    <summary>ggml-cpu : ignore skipped nodes in ggml_graph_plan ( #34957 ) Nodes without GGML_TENSOR_FLAG_COMPUTE are not computed, so they should not raise the thread count or the work size. Since #34579 the unselected mixed-embedding branch (DUP, SET_ROWS) stays in the CPU split with the token GET_ROWS, so every decode token woke</summary>
   </entry>
   <entry>
     <title>Google launches Titanium, its first dedicated frontier cyber model</title>
@@ -21,7 +30,7 @@
     <id>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model</id>
     <updated>2026-12-16T22:01:11.000Z</updated>
     <author><name>TechCrunch AI</name></author>
-    <category term="MODEL RELEASES"/>
+    <category term="INDUSTRY NEWS"/>
     <summary>Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says. — Also covered by: ZDNet AI</summary>
   </entry>
   <entry>
@@ -61,15 +70,6 @@
     <summary>The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence. — Also covered by: The Verge AI</summary>
   </entry>
   <entry>
-    <title>qwen-code v0.30.5 released</title>
-    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5"/>
-    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5</id>
-    <updated>2026-12-17T02:27:51.000Z</updated>
-    <author><name>QwenLM/qwen-code</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Highlights Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. ( #20625 , #20790 ) Qwen Code can proactively enter read-only Plan mode when scope or approach is ambiguous, then restore the previous permission after plan approval. ( # — Also covered by: anthropics/claude-code</summary>
-  </entry>
-  <entry>
     <title>AISN #88: CAIS 2026 Year in Review</title>
     <link href="https://newsletter.safe.ai/p/aisn-88-cais-2026-year-in-review"/>
     <id>https://newsletter.safe.ai/p/aisn-88-cais-2026-year-in-review</id>
@@ -77,6 +77,15 @@
     <author><name>AI Safety Newsletter (CAIS)</name></author>
     <category term="PRODUCTS"/>
     <summary>Welcome to the AI Safety Newsletter by the Center for AI Safety. We discuss developments in AI and AI safety. — Also covered by: Cloudflare AI</summary>
+  </entry>
+  <entry>
+    <title>How Deutsche Telekom turns conversation into connection</title>
+    <link href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
+    <id>https://openai.com/business/customer-stories/deutsche-telekom-iaw</id>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</summary>
   </entry>
   <entry>
     <title>QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer</title>
@@ -97,6 +106,15 @@
     <summary>What else could a computer be — Also covered by: Stratechery</summary>
   </entry>
   <entry>
+    <title>Astra 6.3: The System Card</title>
+    <link href="https://thezvi.substack.com/p/astra-63-the-system-card"/>
+    <id>https://thezvi.substack.com/p/astra-63-the-system-card</id>
+    <updated>2026-12-14T17:39:31.000Z</updated>
+    <author><name>Don't Worry About the Vase (Zvi)</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>OpenAI has dropped yet another upgrade, so it’s time to read another system card. — Also covered by: GN: Prompt Injection</summary>
+  </entry>
+  <entry>
     <title>ollama v0.40.23 released</title>
     <link href="https://github.com/ollama/ollama/releases/tag/v0.40.23"/>
     <id>https://github.com/ollama/ollama/releases/tag/v0.40.23</id>
@@ -106,13 +124,13 @@
     <summary>Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision &quot;Our checkout is down.&quot; --ask &quot;</summary>
   </entry>
   <entry>
-    <title>X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers (Zac Hall/9to5Mac)</title>
-    <link href="https://www.techmeme.com/261216/p78"/>
-    <id>https://www.techmeme.com/261216/p78</id>
-    <updated>2026-12-17T04:20:01.000Z</updated>
+    <title>In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)</title>
+    <link href="https://www.techmeme.com/261217/p10"/>
+    <id>https://www.techmeme.com/261217/p10</id>
+    <updated>2026-12-17T07:20:02.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Zac Hall / 9to5Mac : X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers — X announced today that X Money is now available to all US users. That includes folks who don't pay for X. — X's Apple Cash competitor launched in July …</summary>
+    <summary>Rebecca Bellan / TechCrunch : In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive — Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements.</summary>
   </entry>
   <entry>
     <title>AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics</title>
@@ -124,13 +142,13 @@
     <summary>arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we presen</summary>
   </entry>
   <entry>
-    <title>South African Stocks Rebound Hinges on Precious-Metals Recovery</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery</id>
-    <updated>2026-12-17T05:00:00.000Z</updated>
+    <title>UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows</id>
+    <updated>2026-12-17T07:36:06.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>A sharp reversal in mining stocks has sent South Africa’s equities benchmark to its biggest annual decline in eight years. Some investors are banking on a rebound in precious-metal prices to turn the tide.</summary>
+    <summary>UBS Group AG’s asset management arm has won a mandate to manage about £70 billion ($89.4 billion) of equities for Scottish Widows, one of the largest such appointments in the UK pensions market in recent years.</summary>
   </entry>
   <entry>
     <title>Does Performance on Educational Tasks Depend on LLMs' Math Ability?</title>
@@ -178,13 +196,13 @@
     <summary>Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .</summary>
   </entry>
   <entry>
-    <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
-    <link href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"/>
-    <id>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave</id>
-    <updated>2026-12-17T01:34:34.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
+    <link href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"/>
+    <id>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</id>
+    <updated>2026-12-17T07:14:15.000Z</updated>
+    <author><name>The Hacker News</name></author>
     <category term="CYBER THREATS"/>
-    <summary>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]</summary>
+    <summary>Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the t</summary>
   </entry>
   <entry>
     <title>Anthropic’s Rally and OpenAI’s IPO Timing</title>
@@ -223,21 +241,31 @@
     <summary>IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum Will Make Billions by 2030 appeared first on EE Times .</summary>
   </entry>
   <entry>
-    <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-    <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"/>
-    <id>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</id>
-    <updated>2026-12-16T20:03:38.000Z</updated>
-    <author><name>Google DeepMind Blog</name></author>
+    <title>A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)</title>
+    <link href="https://www.techmeme.com/261217/p13"/>
+    <id>https://www.techmeme.com/261217/p13</id>
+    <updated>2026-12-17T07:40:36.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="MODEL RELEASES"/>
+    <summary>Benjamin Breen / Res Obscura : A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records — Last Friday, roughly an hour before my two-year-old daughter was due to return home from preschool, a document popped up on my la</summary>
   </entry>
   <entry>
-    <title>Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline (Sarah Perez/TechCrunch)</title>
-    <link href="https://www.techmeme.com/261216/p77"/>
-    <id>https://www.techmeme.com/261216/p77</id>
-    <updated>2026-12-17T04:15:01.000Z</updated>
+    <title>Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)</title>
+    <link href="https://www.techmeme.com/261217/p12"/>
+    <id>https://www.techmeme.com/261217/p12</id>
+    <updated>2026-12-17T07:30:00.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Sarah Perez / TechCrunch : Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline — After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack.</summary>
+    <summary>New York Times : Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks — They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.</summary>
+  </entry>
+  <entry>
+    <title>b13411: ggml-alloc : don't insert zero-size blocks into the free list (#34898)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13411"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13411</id>
+    <updated>2026-12-17T07:33:04.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com</summary>
   </entry>
   <entry>
     <title>mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)</title>
@@ -247,32 +275,5 @@
     <author><name>ollama/ollama</name></author>
     <category term="LOCAL MODELS"/>
     <summary>Loading weights can retain the same data in the filesystem cache and in MLX buffers. Near capacity, the extra copy can drive macOS into memory compression before inference starts. Use the Metal working-set limit and host memory headroom to select aligned uncached reads for large weight blobs. Use buffered reads when th</summary>
-  </entry>
-  <entry>
-    <title>mlx: add GLM 5.3 and 5.3 Flash support (#20439)</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</id>
-    <updated>2026-12-16T19:56:31.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error semantics. Add SDK replay, llama-server, p</summary>
-  </entry>
-  <entry>
-    <title>Calibrating Agentic LLMs for Clinical Prediction</title>
-    <link href="https://arxiv.org/abs/2612.25160"/>
-    <id>https://arxiv.org/abs/2612.25160</id>
-    <updated>2026-12-17T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately</summary>
-  </entry>
-  <entry>
-    <title>A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction</title>
-    <link href="https://arxiv.org/abs/2612.25198"/>
-    <id>https://arxiv.org/abs/2612.25198</id>
-    <updated>2026-12-17T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creati</summary>
   </entry>
 </feed>
