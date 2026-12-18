@@ -5,15 +5,24 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-18T09:48:26.743Z</updated>
+  <updated>2026-12-18T14:08:47.314Z</updated>
   <entry>
-    <title>llama.cpp b13456 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13456"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13456</id>
-    <updated>2026-12-18T08:20:15.000Z</updated>
+    <title>llama.cpp b13464 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13464"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13464</id>
+    <updated>2026-12-18T11:25:20.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>sycl: Replace deprecated functions/forms with SYCL 2020 alternative (…</summary>
+    <summary>common : reduce compile time of arg.cpp ( #35051 )</summary>
+  </entry>
+  <entry>
+    <title>Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China</title>
+    <link href="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china"/>
+    <id>https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china</id>
+    <updated>2026-12-18T11:49:29.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a — Also covered by: Tom's Hardware</summary>
   </entry>
   <entry>
     <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
@@ -34,33 +43,6 @@
     <summary>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</summary>
   </entry>
   <entry>
-    <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-    <link href="https://huggingface.co/blog/allenai/molmo3-vllm"/>
-    <id>https://huggingface.co/blog/allenai/molmo3-vllm</id>
-    <updated>2026-12-17T19:24:18.000Z</updated>
-    <author><name>Hugging Face Blog</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Also covered by: Ai2 (Allen Institute)</summary>
-  </entry>
-  <entry>
-    <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-    <link href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"/>
-    <id>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</id>
-    <updated>2026-12-17T17:52:43.000Z</updated>
-    <author><name>Hugging Face Blog</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Also covered by: IBM Research Blog</summary>
-  </entry>
-  <entry>
-    <title>PerfectTed is making AI everyone’s advantage</title>
-    <link href="https://openai.com/business/customer-stories/perfectted"/>
-    <id>https://openai.com/business/customer-stories/perfectted</id>
-    <updated>2026-12-17T00:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</summary>
-  </entry>
-  <entry>
     <title>qwen-code v0.30.6 released</title>
     <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6"/>
     <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6</id>
@@ -68,6 +50,15 @@
     <author><name>QwenLM/qwen-code</name></author>
     <category term="GITHUB REPOS"/>
     <summary>Highlights Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ( #20565 ) Settings → Context now shows context.autoCompactThreshold as a percentage (85% by default), with Reset and a Compaction settings shortcut in the con — Also covered by: anthropics/claude-code</summary>
+  </entry>
+  <entry>
+    <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+    <link href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"/>
+    <id>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</id>
+    <updated>2026-12-17T17:52:43.000Z</updated>
+    <author><name>Hugging Face Blog</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>Also covered by: IBM Research Blog</summary>
   </entry>
   <entry>
     <title>Computers and feet</title>
@@ -88,13 +79,13 @@
     <summary>ggml-hrx : add RMS_NORM, L2_NORM, ROPE, GET_ROWS and SOFT_MAX Add F32 RMS_NORM, L2_NORM, ROPE and SOFT_MAX kernels and F32 and Q4_K GET_ROWS kernels to the HRX backend, perf tests for the Q4_K GET_ROWS and L2_NORM shapes of Qwen3.8 27B and the HRX column of the ops table. ggml-hrx : use the launch strides in the norm, </summary>
   </entry>
   <entry>
-    <title>Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans (Srinidhi Ragavendran/Bloomberg)</title>
-    <link href="https://www.techmeme.com/261218/p6"/>
-    <id>https://www.techmeme.com/261218/p6</id>
-    <updated>2026-12-18T07:35:02.000Z</updated>
+    <title>TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers (Jess Weatherbed/The Verge)</title>
+    <link href="https://www.techmeme.com/261218/p13"/>
+    <id>https://www.techmeme.com/261218/p13</id>
+    <updated>2026-12-18T13:45:00.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Srinidhi Ragavendran / Bloomberg : Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans — Singapore's top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November …</summary>
+    <summary>Jess Weatherbed / The Verge : TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers — It's keeping the TP-Link branding on products, however. … TP-Link Systems has changed its corporate name to Arqorem in an attempt …</summary>
   </entry>
   <entry>
     <title>ollama v0.40.24 released</title>
@@ -106,13 +97,13 @@
     <summary>MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page</summary>
   </entry>
   <entry>
-    <title>Abu Dhabi Bets on Guggenheim to Boost Its Global Standing</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-18/abu-dhabi-bets-on-guggenheim-to-boost-global-standing-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-18/abu-dhabi-bets-on-guggenheim-to-boost-global-standing-video</id>
-    <updated>2026-12-18T09:24:24.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>FT People of the Year: Dario and Daniela Amodei</title>
+    <link href="https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1</id>
+    <updated>2026-12-18T13:00:10.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI FINANCE"/>
-    <summary>After 20 years in the making, Guggenheim Abu Dhabi has finally opened its doors to the public. The $1 billion, Frank Gehry-designed museum forms part of Abu Dhabi’s ambitions to become a global center for arts and culture. Bloomberg’s Zainab Fattah explains on Horizons Middle East and Africa. (Source: Bloomberg)</summary>
+    <summary>Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI</summary>
   </entry>
   <entry>
     <title>Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</title>
@@ -124,31 +115,40 @@
     <summary>arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI age</summary>
   </entry>
   <entry>
-    <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
-    <link href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"/>
-    <id>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it</id>
-    <updated>2026-12-18T01:32:25.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>Perplexity wades into the AI coding wars with model-agnostic agents</title>
+    <link href="https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents"/>
+    <id>https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents</id>
+    <updated>2026-12-18T10:39:24.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="PRODUCTS"/>
-    <summary>After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</summary>
+    <summary>Perplexity is launching &quot;Perplexity for Engineering,&quot; a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .</summary>
   </entry>
   <entry>
-    <title>MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages</title>
-    <link href="https://arxiv.org/abs/2612.27322"/>
-    <id>https://arxiv.org/abs/2612.27322</id>
-    <updated>2026-12-18T05:00:00.000Z</updated>
-    <author><name>arXiv cs.CL</name></author>
+    <title>b13465: ggml-hip : compress the embedded device code by default (#35094)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</id>
+    <updated>2026-12-18T12:33:01.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="HARDWARE"/>
+    <summary>The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocations and linking libggml-hip.so started failing with &quot;relocation ou</summary>
+  </entry>
+  <entry>
+    <title>Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more</title>
+    <link href="https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more"/>
+    <id>https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more</id>
+    <updated>2026-12-18T10:03:32.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>arXiv:2612.27322v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training stra</summary>
+    <summary>Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The</summary>
   </entry>
   <entry>
-    <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
-    <link href="https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"/>
-    <id>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says</id>
-    <updated>2026-12-17T22:16:36.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
+    <link href="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"/>
+    <id>https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html</id>
+    <updated>2026-12-18T11:25:19.000Z</updated>
+    <author><name>The Hacker News</name></author>
     <category term="SAFETY &amp; POLICY"/>
-    <summary>The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.</summary>
+    <summary>Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and re</summary>
   </entry>
   <entry>
     <title>[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale</title>
@@ -169,22 +169,22 @@
     <summary>1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]</summary>
   </entry>
   <entry>
-    <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
-    <link href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"/>
-    <id>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks</id>
-    <updated>2026-12-18T09:16:32.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</title>
+    <link href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"/>
+    <id>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</id>
+    <updated>2026-12-18T11:13:35.000Z</updated>
+    <author><name>The Hacker News</name></author>
     <category term="CYBER DEFENSE"/>
-    <summary>SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]</summary>
+    <summary>The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x conf</summary>
   </entry>
   <entry>
-    <title>Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)</title>
-    <link href="https://www.techmeme.com/261218/p1"/>
-    <id>https://www.techmeme.com/261218/p1</id>
-    <updated>2026-12-18T05:40:02.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick</title>
+    <link href="https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson"/>
+    <id>https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson</id>
+    <updated>2026-12-18T12:00:56.000Z</updated>
+    <author><name>Crunchbase News AI</name></author>
     <category term="FUNDING &amp; DEALS"/>
-    <summary>Pimfha Chan / DealStreetAsia : Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs — Singapore-based robotics company LionsBot International has raised $84.4 million in a Series B2 funding round, with Germany's F</summary>
+    <summary>Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.</summary>
   </entry>
   <entry>
     <title>llm-openai-via-codex 0.1a1</title>
@@ -196,21 +196,22 @@
     <summary>Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm</summary>
   </entry>
   <entry>
-    <title>IBM, IonQ Make the Case for Enterprise Quantum Computing</title>
-    <link href="https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing"/>
-    <id>https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing</id>
-    <updated>2026-12-18T08:45:00.000Z</updated>
-    <author><name>EE Times</name></author>
-    <category term="QUANTUM"/>
-    <summary>Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Enterprise Quantum Computing appeared first on EE Times .</summary>
+    <title>New artificial muscles could finally give robots a human touch</title>
+    <link href="https://newatlas.com/robotics/self-sensing-artificial-muscles-robots"/>
+    <id>https://newatlas.com/robotics/self-sensing-artificial-muscles-robots</id>
+    <updated>2026-12-18T04:18:00.000Z</updated>
+    <author><name>New Atlas Robotics</name></author>
+    <category term="ROBOTICS"/>
+    <summary>Given some of the hilarious things we’ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed artificial muscles that can sense and regulate their own contrac</summary>
   </entry>
   <entry>
-    <title>Mistral 5. Nano and Flash</title>
-    <link href="https://mistral.ai/news/mistral-5"/>
-    <id>https://mistral.ai/news/mistral-5</id>
-    <updated>2026-12-17T12:00:06.000Z</updated>
-    <author><name>Mistral AI</name></author>
-    <category term="MODEL RELEASES"/>
+    <title>AI Scan adds alerts for weak and classical cryptography</title>
+    <link href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ"/>
+    <id>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</id>
+    <updated>2026-12-18T13:37:18.000Z</updated>
+    <author><name>GitHub Copilot Changelog</name></author>
+    <category term="QUANTUM"/>
+    <summary>You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .</summary>
   </entry>
   <entry>
     <title>b13452: opencl : update Adreno binary kernel library to 0.0.16 (#34979)</title>
@@ -222,49 +223,48 @@
     <summary>Assisted-by: Claude Opus 5.5</summary>
   </entry>
   <entry>
-    <title>Japanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration (Mayumi Negishi/Bloomberg)</title>
-    <link href="https://www.techmeme.com/261218/p2"/>
-    <id>https://www.techmeme.com/261218/p2</id>
-    <updated>2026-12-18T05:55:01.000Z</updated>
+    <title>Mistral 5. Nano and Flash</title>
+    <link href="https://mistral.ai/news/mistral-5"/>
+    <id>https://mistral.ai/news/mistral-5</id>
+    <updated>2026-12-17T12:00:06.000Z</updated>
+    <author><name>Mistral AI</name></author>
+    <category term="MODEL RELEASES"/>
+  </entry>
+  <entry>
+    <title>Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)</title>
+    <link href="https://www.techmeme.com/261218/p12"/>
+    <id>https://www.techmeme.com/261218/p12</id>
+    <updated>2026-12-18T13:40:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Mayumi Negishi / Bloomberg : Japanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration — Renesas Electronics Corp. is buying US software company Aras Corp. for $2.25 billion in a bid to accelerate efforts to better in</summary>
+    <summary>CNBC : Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …</summary>
   </entry>
   <entry>
-    <title>b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13458"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13458</id>
-    <updated>2026-12-18T08:30:41.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>hrx: statically link runtime and Loom compiler from source Assisted-by: Codex ggml-hrx : fetch HRX sources with CMake Use FetchContent to download and verify the pinned HRX release when GGML_HRX_SOURCE_DIR is unset. Remove the separate CI setup and obsolete SDK path handling. Assisted-by: Codex Improve documentation on</summary>
+    <title>London's High Court rejects Meta's challenge to Ofcom's OSA fine calculations; Meta argued that Ofcom used a broad definition of &quot;qualifying worldwide revenue&quot; (Sarah Young/Reuters)</title>
+    <link href="https://www.techmeme.com/261218/p11"/>
+    <id>https://www.techmeme.com/261218/p11</id>
+    <updated>2026-12-18T12:55:07.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Sarah Young / Reuters : London's High Court rejects Meta's challenge to Ofcom's OSA fine calculations; Meta argued that Ofcom used a broad definition of “qualifying worldwide revenue” — LONDON - London's High Court on Friday dismissed a legal challenge launched by Facebook and Instagram owner Meta …</summary>
   </entry>
   <entry>
-    <title>From Assistants to Coworkers: AI Agents in the Enterprise</title>
-    <link href="https://arxiv.org/abs/2612.27320"/>
-    <id>https://arxiv.org/abs/2612.27320</id>
-    <updated>2026-12-18T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organiza</summary>
-  </entry>
-  <entry>
-    <title>Europe Set to Cut Off Russian LNG Supplies on Jan. 1</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video</id>
-    <updated>2026-12-18T09:30:30.000Z</updated>
+    <title>BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video</id>
+    <updated>2026-12-18T13:40:29.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead. The ban is set to take effect Jan. 1. Bloomberg's Anthony di Paola reports. (Source: Bloomberg)</summary>
+    <summary>Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be “very challenging” for the Bank of Japan to spark a yen rally as the central bank raised interest rates to the highest level in nearly three decades. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>Trump-linked firm sets up vehicle to invest in Bezos AI venture</title>
-    <link href="https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1</id>
-    <updated>2026-12-18T05:00:23.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Canada Retail Sales Cool as Autos Fall, Gas Prices Ease</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease</id>
+    <updated>2026-12-18T13:30:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Dominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology</summary>
+    <summary>Canada retail sales are set for back-to-back monthly declines to start the fourth quarter amid a combination of fewer car sales and falling gas prices.</summary>
   </entry>
   <entry>
     <title>Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis</title>
