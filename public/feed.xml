@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-17T22:52:41.724Z</updated>
+  <updated>2026-12-18T01:01:01.924Z</updated>
   <entry>
-    <title>llama.cpp b13438 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13438"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13438</id>
-    <updated>2026-12-17T16:16:24.000Z</updated>
+    <title>llama.cpp b13448 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13448"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13448</id>
+    <updated>2026-12-18T00:21:20.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>server: realtime text deltas hold back an incomplete UTF-8 character …</summary>
+    <summary>model : support built-in MTP for NemoChonk ( #35052 )</summary>
   </entry>
   <entry>
     <title>Global post-election report</title>
@@ -52,6 +52,15 @@
     <summary>Also covered by: IBM Research Blog</summary>
   </entry>
   <entry>
+    <title>qwen-code v0.30.6 released</title>
+    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6"/>
+    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6</id>
+    <updated>2026-12-17T19:20:42.000Z</updated>
+    <author><name>QwenLM/qwen-code</name></author>
+    <category term="GITHUB REPOS"/>
+    <summary>Highlights Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ( #20565 ) Settings → Context now shows context.autoCompactThreshold as a percentage (85% by default), with Reset and a Compaction settings shortcut in the con — Also covered by: anthropics/claude-code</summary>
+  </entry>
+  <entry>
     <title>Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports</title>
     <link href="https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17"/>
     <id>https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17</id>
@@ -59,15 +68,6 @@
     <author><name>Reuters AI (Google News)</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports Reuters — Also covered by: The Information</summary>
-  </entry>
-  <entry>
-    <title>qwen-code v0.30.6 released</title>
-    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6"/>
-    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6</id>
-    <updated>2026-12-17T19:20:42.000Z</updated>
-    <author><name>QwenLM/qwen-code</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Highlights Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ( #20565 ) Settings → Context now shows context.autoCompactThreshold as a percentage (85% by default), with Reset and a Compaction settings shortcut in the con — Also covered by: anthropics/claude-code</summary>
   </entry>
   <entry>
     <title>PerfectTed is making AI everyone’s advantage</title>
@@ -114,13 +114,40 @@
     <category term="MODEL RELEASES"/>
   </entry>
   <entry>
-    <title>Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)</title>
-    <link href="https://www.techmeme.com/261217/p58"/>
-    <id>https://www.techmeme.com/261217/p58</id>
-    <updated>2026-12-17T21:20:00.000Z</updated>
+    <title>Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)</title>
+    <link href="https://www.techmeme.com/261217/p64"/>
+    <id>https://www.techmeme.com/261217/p64</id>
+    <updated>2026-12-18T00:25:03.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Perplexity : Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task — A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes. — 00Introduction</summary>
+    <summary>Thinking Machines Lab : Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents — In May, we shared a research preview of interaction models, built on a simple idea: interactivity should be part of the model itself rat</summary>
+  </entry>
+  <entry>
+    <title>b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13447"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13447</id>
+    <updated>2026-12-17T23:58:35.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other's rows. Fail at load time instead of running with degraded quality. Assisted-by: Claude Opus 5.5</summary>
+  </entry>
+  <entry>
+    <title>ollama v0.40.24 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</id>
+    <updated>2026-12-17T23:35:45.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page</summary>
+  </entry>
+  <entry>
+    <title>Toyota Looks to China Rivals to Revamp Production</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video</id>
+    <updated>2026-12-18T00:37:51.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Global carmakers have studied Toyota to master efficient auto production for decades. Now, Toyota is investing $2 billion in a new Lexus plant in Shanghai, taking lessons from Chinese rivals on building cars. Bloomberg’s Reed Stevenson has more. (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>Neon vs Opus: we measured what benchmarks can’t tell you</title>
@@ -128,26 +155,17 @@
     <id>https://devin.ai/blog/neon-vs-opus</id>
     <updated>2026-12-17T18:00:00.000Z</updated>
     <author><name>Devin (Cognition)</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
+    <category term="RESEARCH"/>
     <summary>Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.</summary>
   </entry>
   <entry>
-    <title>ETFs Just Had Their Biggest Year Ever</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever</id>
-    <updated>2026-12-17T20:48:01.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>In this episode, Trillions revisits the major stories of 2026 — from record-breaking launches to Corgis.</summary>
-  </entry>
-  <entry>
-    <title>b13436: CUDA : support the indexed bias in the FA MMA f16 kernel (#33180)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13436"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13436</id>
-    <updated>2026-12-17T14:42:12.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>langchain v1.8.11 released</title>
+    <link href="https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11"/>
+    <id>https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11</id>
+    <updated>2026-12-17T23:52:10.000Z</updated>
+    <author><name>langchain-ai/langchain</name></author>
     <category term="HARDWARE"/>
-    <summary>Add the bias in the mask loops of the mma kernel and use the kernel for large batches on all GPUs that can run it. The Q heads of a K/V head are not grouped because the bias has a head dimension. Assisted-by: Claude Code Co-authored-by: Flo5k5 Flo5k5@users.noreply.github.com Co-authored-by: praneshgo 227579474+praneshg</summary>
+    <summary>Changes since langchain-openai==1.8.10 release(openai): 1.8.11 ( #42522 ) feat(openai): stream Responses API custom tool call input deltas ( #42388 ) feat(openai): support persistent reasoning output items ( #42490 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,firewo</summary>
   </entry>
   <entry>
     <title>PyTorch 2.16 Release Blog</title>
@@ -157,6 +175,15 @@
     <author><name>PyTorch Blog</name></author>
     <category term="OPEN SOURCE"/>
     <summary>We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch .</summary>
+  </entry>
+  <entry>
+    <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
+    <link href="https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"/>
+    <id>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says</id>
+    <updated>2026-12-17T22:16:36.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.</summary>
   </entry>
   <entry>
     <title>[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale</title>
@@ -195,13 +222,13 @@
     <summary>Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company.</summary>
   </entry>
   <entry>
-    <title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title>
-    <link href="https://simonwillison.net/2026/Dec/17/datasette-paper"/>
-    <id>https://simonwillison.net/2026/Dec/17/datasette-paper</id>
-    <updated>2026-12-17T21:14:21.000Z</updated>
+    <title>UK mountains in the Grand Canyon</title>
+    <link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon"/>
+    <id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon</id>
+    <updated>2026-12-17T22:32:19.000Z</updated>
     <author><name>Simon Willison</name></author>
     <category term="ANALYSIS"/>
-    <summary>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You ca</summary>
+    <summary>Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Ast</summary>
   </entry>
   <entry>
     <title>Arm and Anthropic want one standard for AI agents in robotics and industry</title>
@@ -222,28 +249,19 @@
     <summary>Terra Quantum AG and Axiom Intelligence Acquisition Corp 1 have confidentially submitted a draft registration statement on Form F-4 to the U.S. Securities and Exchange Commission (SEC) as part of their proposed business combination. The implied pro forma enterprise value of the transaction remains approximately $3.5 bi</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.24 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</id>
-    <updated>2026-12-17T22:05:01.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="GITHUB REPOS"/>
-    <summary>What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: re</summary>
-  </entry>
-  <entry>
-    <title>Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)</title>
-    <link href="https://www.techmeme.com/261217/p62"/>
-    <id>https://www.techmeme.com/261217/p62</id>
-    <updated>2026-12-17T22:30:01.000Z</updated>
+    <title>A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)</title>
+    <link href="https://www.techmeme.com/261217/p63"/>
+    <id>https://www.techmeme.com/261217/p63</id>
+    <updated>2026-12-17T23:45:06.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Reuters : Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App — Jack Dorsey's payments firm Block (XYZ.N) agreed Thursday to a nearly $1 billion settlement with the Justice Department …</summary>
+    <summary>Julie Jargon / Wall Street Journal : A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok — The first known wrongful-death lawsuit involving SpaceX's Grok alleges the AI chatbot fueled a man's sports-betting addic</summary>
   </entry>
   <entry>
     <title>Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live</title>
     <link href="https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"/>
     <id>https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates</id>
-    <updated>2026-12-17T22:38:37.000Z</updated>
+    <updated>2026-12-18T00:37:46.000Z</updated>
     <author><name>The Guardian AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The Hou</summary>
@@ -255,24 +273,6 @@
     <updated>2026-12-17T20:19:20.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by BeefAndPoultry to localllama 20 points | 6 comments https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview This might be the best you can fit comfortably in 64GB RAM? Even if you need to go down to Q3 also 422b-a24b: huggingface.co/…/NemoChonk-Flash-422B-A24B-Previe… llama.cpp support github.com/g</summary>
-  </entry>
-  <entry>
-    <title>Can HEVC Work As An 8K Proxy Adobe in Premiere?</title>
-    <link href="https://www.pugetsystems.com/labs/articles/can-hevc-work-as-an-8k-proxy-adobe-in-premiere"/>
-    <id>https://www.pugetsystems.com/labs/articles/can-hevc-work-as-an-8k-proxy-adobe-in-premiere</id>
-    <updated>2026-12-17T22:43:39.000Z</updated>
-    <author><name>Puget Systems</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Peter tests whether HEVC or other codecs can be suitable to use as full 8K proxies for RAW video footage in Adobe Premiere. The post Can HEVC Work As An 8K Proxy Adobe in Premiere? appeared first on Puget Systems .</summary>
-  </entry>
-  <entry>
-    <title>FirstFT: Nasdaq soars as AI optimism returns</title>
-    <link href="https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1</id>
-    <updated>2026-12-17T21:43:48.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill</summary>
+    <summary>submitted by BeefAndPoultry to localllama 25 points | 6 comments https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview This might be the best you can fit comfortably in 64GB RAM? Even if you need to go down to Q3 also 422b-a24b: huggingface.co/…/NemoChonk-Flash-422B-A24B-Previe… llama.cpp support github.com/g</summary>
   </entry>
 </feed>
