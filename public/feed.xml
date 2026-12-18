@@ -5,15 +5,24 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-18T16:56:38.442Z</updated>
+  <updated>2026-12-18T21:08:51.683Z</updated>
   <entry>
-    <title>llama.cpp b13465 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</id>
-    <updated>2026-12-18T16:41:14.000Z</updated>
+    <title>llama.cpp b13467 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13467"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13467</id>
+    <updated>2026-12-18T19:01:24.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>ggml-hip : compress the embedded device code by default ( #35094 ) The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocat</summary>
+    <summary>tests : split test-backend-ops into one file per op group ( #35075 ) tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp, other.cpp and main.cpp. Each group file hol</summary>
+  </entry>
+  <entry>
+    <title>claude-code v2.1.353 released</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353"/>
+    <id>https://github.com/anthropics/claude-code/releases/tag/v2.1.353</id>
+    <updated>2026-12-18T20:34:55.000Z</updated>
+    <author><name>anthropics/claude-code</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen trans — Also covered by: QwenLM/qwen-code</summary>
   </entry>
   <entry>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -25,94 +34,67 @@
     <summary>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
   </entry>
   <entry>
-    <title>Global post-election report</title>
-    <link href="https://openai.com/index/global-post-election-report"/>
-    <id>https://openai.com/index/global-post-election-report</id>
-    <updated>2026-12-17T17:00:00.000Z</updated>
+    <title>How we built Intelligent UI in ChatGPT</title>
+    <link href="https://openai.com/index/how-we-built-intelligent-ui"/>
+    <id>https://openai.com/index/how-we-built-intelligent-ui</id>
+    <updated>2026-12-18T08:00:00.000Z</updated>
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</summary>
+    <summary>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</summary>
   </entry>
   <entry>
-    <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
-    <link href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"/>
-    <id>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite</id>
-    <updated>2026-12-18T01:02:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.</summary>
-  </entry>
-  <entry>
-    <title>qwen-code v0.30.6 released</title>
-    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6"/>
-    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6</id>
-    <updated>2026-12-17T19:20:42.000Z</updated>
-    <author><name>QwenLM/qwen-code</name></author>
-    <category term="GITHUB REPOS"/>
-    <summary>Highlights Clicking or tapping the context-usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ( #20565 ) Settings → Context now shows context.autoCompactThreshold as a percentage (85% by default), with Reset and a Compaction settings shortcut in the con — Also covered by: anthropics/claude-code</summary>
-  </entry>
-  <entry>
-    <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-    <link href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"/>
-    <id>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</id>
-    <updated>2026-12-17T17:52:43.000Z</updated>
-    <author><name>Hugging Face Blog</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Also covered by: IBM Research Blog</summary>
-  </entry>
-  <entry>
-    <title>b13457: ggml-hrx: NORM, ROPE, GET_ROWS, SOFTMAX (#34244)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13457"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13457</id>
-    <updated>2026-12-18T08:29:33.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+    <link href="https://openai.com/index/human-oversight-of-ai-research"/>
+    <id>https://openai.com/index/human-oversight-of-ai-research</id>
+    <updated>2026-12-18T11:30:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>ggml-hrx : add RMS_NORM, L2_NORM, ROPE, GET_ROWS and SOFT_MAX Add F32 RMS_NORM, L2_NORM, ROPE and SOFT_MAX kernels and F32 and Q4_K GET_ROWS kernels to the HRX backend, perf tests for the Q4_K GET_ROWS and L2_NORM shapes of Qwen3.8 27B and the HRX column of the ops table. ggml-hrx : use the launch strides in the norm, </summary>
+    <summary>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</summary>
   </entry>
   <entry>
-    <title>OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)</title>
-    <link href="https://www.techmeme.com/261218/p19"/>
-    <id>https://www.techmeme.com/261218/p19</id>
-    <updated>2026-12-18T16:22:30.000Z</updated>
+    <title>Control evals are pretty cursed</title>
+    <link href="https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"/>
+    <id>https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed</id>
+    <updated>2026-12-18T20:33:14.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols. It's mostly a bid to be clear about how weak the evidence is for justifying safety. System cards from all ma — Also covered by: AI Alignment Forum</summary>
+  </entry>
+  <entry>
+    <title>Google launches Gemini Helium, a fast new AI model for everyday work and AI agents</title>
+    <link href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents"/>
+    <id>https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents</id>
+    <updated>2026-12-18T18:34:29.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast</summary>
+  </entry>
+  <entry>
+    <title>A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 &quot;Flawed&quot;, and a new audit found issues in all five benchmarks it examined (Hamel's Blog)</title>
+    <link href="https://www.techmeme.com/261218/p34"/>
+    <id>https://www.techmeme.com/261218/p34</id>
+    <updated>2026-12-18T21:00:53.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We're introducing GPT-Live-1.2, our smartest …</summary>
+    <summary>Hamel's Blog : A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 “Flawed”, and a new audit found issues in all five benchmarks it examined — Don't use somebody else's score to choose a model. — AUTHORS — Table Of Contents — Background</summary>
   </entry>
   <entry>
-    <title>ollama v0.40.24 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.24"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.24</id>
-    <updated>2026-12-18T06:35:52.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page</summary>
-  </entry>
-  <entry>
-    <title>Venezuela Venture Fund Draws Investors in IPO With $1 Entry</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry</id>
-    <updated>2026-12-18T16:43:08.000Z</updated>
+    <title>‘Don’t Get Shaken Out’ When Volatility Hits: Colas</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/-don-t-get-shaken-out-when-volatility-hits-colas-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/-don-t-get-shaken-out-when-volatility-hits-colas-video</id>
+    <updated>2026-12-18T20:50:25.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Venezuela’s first venture capital fund dedicated to tech and transportation began trading on the Caracas Stock Exchange this week, the latest sign of a revival in the country’s capital markets after years of financial isolation.</summary>
+    <summary>Nick Colas, co-founder of DataTrek Research, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the volatility that hit across markets in 2026. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</title>
-    <link href="https://arxiv.org/abs/2612.27331"/>
-    <id>https://arxiv.org/abs/2612.27331</id>
-    <updated>2026-12-18T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI age</summary>
-  </entry>
-  <entry>
-    <title>Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more</title>
-    <link href="https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more"/>
-    <id>https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more</id>
-    <updated>2026-12-18T10:03:32.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>PyTorch and vLLM partner with Hugging Face on Xet-optimized container images</title>
+    <link href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images"/>
+    <id>https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images</id>
+    <updated>2026-12-18T18:57:04.000Z</updated>
+    <author><name>PyTorch Blog</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The</summary>
+    <summary>TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch .</summary>
   </entry>
   <entry>
     <title>Anthropic is starting to look like the bad guy</title>
@@ -142,22 +124,22 @@
     <summary>The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.</summary>
   </entry>
   <entry>
-    <title>The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</title>
-    <link href="https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement"/>
-    <id>https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement</id>
-    <updated>2026-12-18T15:00:21.000Z</updated>
-    <author><name>Palo Alto Unit 42</name></author>
-    <category term="CYBER DEFENSE"/>
-    <summary>Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .</summary>
+    <title>The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup</title>
+    <link href="https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence"/>
+    <id>https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence</id>
+    <updated>2026-12-18T20:53:14.000Z</updated>
+    <author><name>Crunchbase News AI</name></author>
+    <category term="FUNDING &amp; DEALS"/>
+    <summary>This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.</summary>
   </entry>
   <entry>
-    <title>llm-openai-via-codex 0.1a1</title>
-    <link href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex"/>
-    <id>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</id>
-    <updated>2026-12-18T07:10:13.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <title>The rapid pace of AI progress is a little bit illusory</title>
+    <link href="https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is"/>
+    <id>https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is</id>
+    <updated>2026-12-18T16:57:43.000Z</updated>
+    <author><name>Understanding AI (Timothy B. Lee)</name></author>
     <category term="ANALYSIS"/>
-    <summary>Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm</summary>
+    <summary>Models are completing longer-horizon tasks — but only some of them.</summary>
   </entry>
   <entry>
     <title>Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians</title>
@@ -169,48 +151,49 @@
     <summary>Plus, Big Pharma preps for magic mushrooms, a backlash over gentle parenting and the first blood test to screen for dozens of cancers.</summary>
   </entry>
   <entry>
-    <title>The Hidden Cost of Idle Qubits</title>
-    <link href="https://www.eetimes.com/the-hidden-cost-of-idle-qubits"/>
-    <id>https://www.eetimes.com/the-hidden-cost-of-idle-qubits</id>
-    <updated>2026-12-18T16:44:45.000Z</updated>
-    <author><name>EE Times</name></author>
+    <title>Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)</title>
+    <link href="https://www.techmeme.com/261218/p33"/>
+    <id>https://www.techmeme.com/261218/p33</id>
+    <updated>2026-12-18T20:40:03.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="QUANTUM"/>
-    <summary>Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .</summary>
+    <summary>Greg Otto / CyberScoop : Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 — Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation a</summary>
   </entry>
   <entry>
-    <title>Mistral 5. Nano and Flash</title>
-    <link href="https://mistral.ai/news/mistral-5"/>
-    <id>https://mistral.ai/news/mistral-5</id>
-    <updated>2026-12-17T12:00:06.000Z</updated>
-    <author><name>Mistral AI</name></author>
+    <title>Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</title>
+    <link href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being"/>
+    <id>https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being</id>
+    <updated>2026-12-18T20:00:47.000Z</updated>
+    <author><name>Meta AI Blog</name></author>
     <category term="MODEL RELEASES"/>
+    <summary>This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. </summary>
   </entry>
   <entry>
-    <title>b13452: opencl : update Adreno binary kernel library to 0.0.16 (#34979)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13452"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13452</id>
-    <updated>2026-12-18T06:04:42.000Z</updated>
+    <title>b13457: ggml-hrx: NORM, ROPE, GET_ROWS, SOFTMAX (#34244)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13457"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13457</id>
+    <updated>2026-12-18T08:29:33.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Assisted-by: Claude Opus 5.5</summary>
+    <summary>ggml-hrx : add RMS_NORM, L2_NORM, ROPE, GET_ROWS and SOFT_MAX Add F32 RMS_NORM, L2_NORM, ROPE and SOFT_MAX kernels and F32 and Q4_K GET_ROWS kernels to the HRX backend, perf tests for the Q4_K GET_ROWS and L2_NORM shapes of Qwen3.8 27B and the HRX column of the ops table. ggml-hrx : use the launch strides in the norm, </summary>
   </entry>
   <entry>
-    <title>Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)</title>
-    <link href="https://www.techmeme.com/261218/p20"/>
-    <id>https://www.techmeme.com/261218/p20</id>
-    <updated>2026-12-18T16:25:01.000Z</updated>
+    <title>Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg)</title>
+    <link href="https://www.techmeme.com/261218/p29"/>
+    <id>https://www.techmeme.com/261218/p29</id>
+    <updated>2026-12-18T19:40:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Sabrina Ortiz / The Deep View : Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more — If you thought Google was done with the periodic table for model naming, think again. — On Friday, Google announced Gemini He</summary>
+    <summary>Ben Weiss / Bloomberg : Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor — In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA …</summary>
   </entry>
   <entry>
-    <title>Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)</title>
-    <link href="https://www.techmeme.com/261218/p18"/>
-    <id>https://www.techmeme.com/261218/p18</id>
-    <updated>2026-12-18T16:17:32.000Z</updated>
+    <title>An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)</title>
+    <link href="https://www.techmeme.com/261218/p31"/>
+    <id>https://www.techmeme.com/261218/p31</id>
+    <updated>2026-12-18T20:00:49.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>MacKenzie Sigalos / CNBC : Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens — Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30% …</summary>
+    <summary>Allyson Versprille / Bloomberg : An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk — The Federal Aviation Administration's rapid rollout of a new artificial intelligence tool designed to reduce flight delays …</summary>
   </entry>
   <entry>
     <title>b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)</title>
@@ -222,57 +205,75 @@
     <summary>hrx: statically link runtime and Loom compiler from source Assisted-by: Codex ggml-hrx : fetch HRX sources with CMake Use FetchContent to download and verify the pinned HRX release when GGML_HRX_SOURCE_DIR is unset. Remove the separate CI setup and obsolete SDK path handling. Assisted-by: Codex Improve documentation on</summary>
   </entry>
   <entry>
-    <title>Perplexity wades into the AI coding wars with model-agnostic agents</title>
-    <link href="https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents"/>
-    <id>https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents</id>
-    <updated>2026-12-18T10:39:24.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Perplexity is launching &quot;Perplexity for Engineering,&quot; a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .</summary>
-  </entry>
-  <entry>
-    <title>Agents Are Going Async</title>
-    <link href="https://www.langchain.com/blog/agents-are-going-async"/>
-    <id>https://www.langchain.com/blog/agents-are-going-async</id>
-    <updated>2026-12-18T16:20:23.000Z</updated>
-    <author><name>LangChain Blog</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.</summary>
-  </entry>
-  <entry>
-    <title>Kagan: Lutnick's Comments Opens Up Doors For Further Investigation</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-18/fmr-ambassador-kagan-on-lutnick-s-testimony-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-18/fmr-ambassador-kagan-on-lutnick-s-testimony-video</id>
-    <updated>2026-12-18T16:31:55.000Z</updated>
+    <title>‘Cash Maxxers’ Chase Yields As Rates Rise</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/-cash-maxxers-chase-yields-as-rates-rise-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/-cash-maxxers-chase-yields-as-rates-rise-video</id>
+    <updated>2026-12-18T20:39:53.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Edgard Kagan, CSIS Senior Advisor and former US Ambassador to Malaysia, discusses Howard Lutnick's Congressional testimony and how this could affect negotiations for future trade deals involving the US. He speaks with Jonathan Ferro and Lisa Abramowicz on &quot;Bloomberg Surveillance.&quot; (Source: Bloomberg)</summary>
+    <summary>Bloomberg’s Sarah Foster joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Banks are offering high interest rates on savings accounts, prompting some savers to engage in “yield chasing” by opening new accounts and shifting their money to earn higher yields. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>FT People of the Year: Dario and Daniela Amodei</title>
-    <link href="https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1</id>
-    <updated>2026-12-18T13:00:10.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Have Trust, Don’t Freak Out: Shalett</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/have-trust-don-t-freak-out-shalett-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/have-trust-don-t-freak-out-shalett-video</id>
+    <updated>2026-12-18T20:24:15.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI</summary>
+    <summary>Lisa Shalett, CIO of Morgan Stanley Wealth Management, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Shalett gives advice for investors on how to build long-term wealth. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis</title>
-    <link href="https://arxiv.org/abs/2612.27266"/>
-    <id>https://arxiv.org/abs/2612.27266</id>
-    <updated>2026-12-18T05:00:00.000Z</updated>
-    <author><name>arXiv cs.LG</name></author>
-    <category term="RESEARCH"/>
-    <summary>arXiv:2612.27266v1 Announce Type: new Abstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analys</summary>
-  </entry>
-  <entry>
-    <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
-    <link href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"/>
-    <id>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer</id>
-    <updated>2026-12-18T16:53:57.000Z</updated>
+    <title>Mathematical proof discovery with Gemini</title>
+    <link href="https://research.google/blog/mathematical-proof-discovery-with-gemini"/>
+    <id>https://research.google/blog/mathematical-proof-discovery-with-gemini</id>
+    <updated>2026-12-18T19:40:00.000Z</updated>
     <author><name>Google Research Blog</name></author>
     <category term="RESEARCH"/>
-    <summary>Health &amp; Bioscience</summary>
+    <summary>Algorithms &amp; Theory</summary>
+  </entry>
+  <entry>
+    <title>I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda</title>
+    <link href="https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"/>
+    <id>https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development</id>
+    <updated>2026-12-18T19:38:03.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="RESEARCH"/>
+    <summary>I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the</summary>
+  </entry>
+  <entry>
+    <title>ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11</title>
+    <link href="https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11"/>
+    <id>https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11</id>
+    <updated>2026-12-18T21:00:51.000Z</updated>
+    <author><name>ServeTheHome</name></author>
+    <category term="HARDWARE"/>
+    <summary>Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference The post ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11 appeared first on ServeTheHome .</summary>
+  </entry>
+  <entry>
+    <title>Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing</title>
+    <link href="https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"/>
+    <id>https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028</id>
+    <updated>2026-12-18T21:00:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <category term="HARDWARE"/>
+    <summary>Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.</summary>
+  </entry>
+  <entry>
+    <title>Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China</title>
+    <link href="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china"/>
+    <id>https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china</id>
+    <updated>2026-12-18T11:49:29.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a</summary>
+  </entry>
+  <entry>
+    <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
+    <link href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"/>
+    <id>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</id>
+    <updated>2026-12-18T12:02:23.000Z</updated>
+    <author><name>The Hacker News</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a c</summary>
   </entry>
 </feed>
