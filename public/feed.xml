@@ -5,15 +5,15 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-18T16:21:23.197Z</updated>
+  <updated>2026-12-18T16:56:38.442Z</updated>
   <entry>
-    <title>llama.cpp b13464 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13464"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13464</id>
-    <updated>2026-12-18T11:25:20.000Z</updated>
+    <title>llama.cpp b13465 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</id>
+    <updated>2026-12-18T16:41:14.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>common : reduce compile time of arg.cpp ( #35051 )</summary>
+    <summary>ggml-hip : compress the embedded device code by default ( #35094 ) The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocat</summary>
   </entry>
   <entry>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -70,13 +70,13 @@
     <summary>ggml-hrx : add RMS_NORM, L2_NORM, ROPE, GET_ROWS and SOFT_MAX Add F32 RMS_NORM, L2_NORM, ROPE and SOFT_MAX kernels and F32 and Q4_K GET_ROWS kernels to the HRX backend, perf tests for the Q4_K GET_ROWS and L2_NORM shapes of Qwen3.8 27B and the HRX column of the ops table. ggml-hrx : use the launch strides in the norm, </summary>
   </entry>
   <entry>
-    <title>Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)</title>
-    <link href="https://www.techmeme.com/261218/p18"/>
-    <id>https://www.techmeme.com/261218/p18</id>
-    <updated>2026-12-18T16:17:32.000Z</updated>
+    <title>OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)</title>
+    <link href="https://www.techmeme.com/261218/p19"/>
+    <id>https://www.techmeme.com/261218/p19</id>
+    <updated>2026-12-18T16:22:30.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>MacKenzie Sigalos / CNBC : Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens — Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30% …</summary>
+    <summary>OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We're introducing GPT-Live-1.2, our smartest …</summary>
   </entry>
   <entry>
     <title>ollama v0.40.24 released</title>
@@ -88,13 +88,13 @@
     <summary>MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page</summary>
   </entry>
   <entry>
-    <title>Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video</id>
-    <updated>2026-12-18T15:47:04.000Z</updated>
+    <title>Venezuela Venture Fund Draws Investors in IPO With $1 Entry</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry</id>
+    <updated>2026-12-18T16:43:08.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>On this episode of Stock Movers: - Nike’s (NKE) sales slump deepened with weakness spreading beyond troubled areas to the company’s products for specific sports. Sales sank 11% in the fiscal second quarter to $11 billion, short of the average of analyst estimates compiled by Bloomberg. Earnings per share slightly misse</summary>
+    <summary>Venezuela’s first venture capital fund dedicated to tech and transportation began trading on the Caracas Stock Exchange this week, the latest sign of a revival in the country’s capital markets after years of financial isolation.</summary>
   </entry>
   <entry>
     <title>Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</title>
@@ -104,24 +104,6 @@
     <author><name>arXiv cs.AI</name></author>
     <category term="RESEARCH"/>
     <summary>arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI age</summary>
-  </entry>
-  <entry>
-    <title>Perplexity wades into the AI coding wars with model-agnostic agents</title>
-    <link href="https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents"/>
-    <id>https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents</id>
-    <updated>2026-12-18T10:39:24.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="PRODUCTS"/>
-    <summary>Perplexity is launching &quot;Perplexity for Engineering,&quot; a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .</summary>
-  </entry>
-  <entry>
-    <title>b13465: ggml-hip : compress the embedded device code by default (#35094)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</id>
-    <updated>2026-12-18T12:33:01.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="HARDWARE"/>
-    <summary>The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocations and linking libggml-hip.so started failing with &quot;relocation ou</summary>
   </entry>
   <entry>
     <title>Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more</title>
@@ -169,15 +151,6 @@
     <summary>Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .</summary>
   </entry>
   <entry>
-    <title>How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick</title>
-    <link href="https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson"/>
-    <id>https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson</id>
-    <updated>2026-12-18T12:00:56.000Z</updated>
-    <author><name>Crunchbase News AI</name></author>
-    <category term="FUNDING &amp; DEALS"/>
-    <summary>Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.</summary>
-  </entry>
-  <entry>
     <title>llm-openai-via-codex 0.1a1</title>
     <link href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex"/>
     <id>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</id>
@@ -187,22 +160,22 @@
     <summary>Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm</summary>
   </entry>
   <entry>
-    <title>Adding custom CodeQL queries to Code Scanning</title>
-    <link href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning"/>
-    <id>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</id>
-    <updated>2026-12-18T16:00:00.000Z</updated>
-    <author><name>GitHub Blog</name></author>
+    <title>Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians</title>
+    <link href="https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598?mod=rss_Technology</id>
+    <updated>2026-12-18T16:55:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
     <category term="ROBOTICS"/>
-    <summary>Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .</summary>
+    <summary>Plus, Big Pharma preps for magic mushrooms, a backlash over gentle parenting and the first blood test to screen for dozens of cancers.</summary>
   </entry>
   <entry>
-    <title>AI Scan adds alerts for weak and classical cryptography</title>
-    <link href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ"/>
-    <id>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</id>
-    <updated>2026-12-18T13:37:18.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
+    <title>The Hidden Cost of Idle Qubits</title>
+    <link href="https://www.eetimes.com/the-hidden-cost-of-idle-qubits"/>
+    <id>https://www.eetimes.com/the-hidden-cost-of-idle-qubits</id>
+    <updated>2026-12-18T16:44:45.000Z</updated>
+    <author><name>EE Times</name></author>
     <category term="QUANTUM"/>
-    <summary>You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .</summary>
+    <summary>Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post The Hidden Cost of Idle Qubits appeared first on EE Times .</summary>
   </entry>
   <entry>
     <title>Mistral 5. Nano and Flash</title>
@@ -222,22 +195,40 @@
     <summary>Assisted-by: Claude Opus 5.5</summary>
   </entry>
   <entry>
-    <title>OpenAI adds live video chat to ChatGPT</title>
-    <link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"/>
-    <id>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</id>
-    <updated>2026-12-18T16:00:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>The feature is powered by a new model called GPT-Live-1.2</summary>
-  </entry>
-  <entry>
-    <title>A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)</title>
-    <link href="https://www.techmeme.com/261218/p17"/>
-    <id>https://www.techmeme.com/261218/p17</id>
-    <updated>2026-12-18T15:51:00.000Z</updated>
+    <title>Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)</title>
+    <link href="https://www.techmeme.com/261218/p20"/>
+    <id>https://www.techmeme.com/261218/p20</id>
+    <updated>2026-12-18T16:25:01.000Z</updated>
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Steven Church / Bloomberg : A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids — Walt Disney Co. won court permission to license technology behind artificial-intelligence chatbots for children and to shield …</summary>
+    <summary>Sabrina Ortiz / The Deep View : Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more — If you thought Google was done with the periodic table for model naming, think again. — On Friday, Google announced Gemini He</summary>
+  </entry>
+  <entry>
+    <title>Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)</title>
+    <link href="https://www.techmeme.com/261218/p18"/>
+    <id>https://www.techmeme.com/261218/p18</id>
+    <updated>2026-12-18T16:17:32.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>MacKenzie Sigalos / CNBC : Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens — Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30% …</summary>
+  </entry>
+  <entry>
+    <title>b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13458"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13458</id>
+    <updated>2026-12-18T08:30:41.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>hrx: statically link runtime and Loom compiler from source Assisted-by: Codex ggml-hrx : fetch HRX sources with CMake Use FetchContent to download and verify the pinned HRX release when GGML_HRX_SOURCE_DIR is unset. Remove the separate CI setup and obsolete SDK path handling. Assisted-by: Codex Improve documentation on</summary>
+  </entry>
+  <entry>
+    <title>Perplexity wades into the AI coding wars with model-agnostic agents</title>
+    <link href="https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents"/>
+    <id>https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents</id>
+    <updated>2026-12-18T10:39:24.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Perplexity is launching &quot;Perplexity for Engineering,&quot; a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .</summary>
   </entry>
   <entry>
     <title>Agents Are Going Async</title>
@@ -249,13 +240,13 @@
     <summary>Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.</summary>
   </entry>
   <entry>
-    <title>US Senate Passes Long-Delayed Farm Bill in Win for Biofuels</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels</id>
-    <updated>2026-12-18T15:50:10.000Z</updated>
+    <title>Kagan: Lutnick's Comments Opens Up Doors For Further Investigation</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/fmr-ambassador-kagan-on-lutnick-s-testimony-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/fmr-ambassador-kagan-on-lutnick-s-testimony-video</id>
+    <updated>2026-12-18T16:31:55.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The US Senate passed the farm bill that allows year-round, nationwide sales of higher-ethanol gasoline in a long-awaited victory for agricultural groups eager to boost demand for swelling corn supplies.</summary>
+    <summary>Edgard Kagan, CSIS Senior Advisor and former US Ambassador to Malaysia, discusses Howard Lutnick's Congressional testimony and how this could affect negotiations for future trade deals involving the US. He speaks with Jonathan Ferro and Lisa Abramowicz on &quot;Bloomberg Surveillance.&quot; (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>FT People of the Year: Dario and Daniela Amodei</title>
@@ -274,5 +265,14 @@
     <author><name>arXiv cs.LG</name></author>
     <category term="RESEARCH"/>
     <summary>arXiv:2612.27266v1 Announce Type: new Abstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analys</summary>
+  </entry>
+  <entry>
+    <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+    <link href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"/>
+    <id>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer</id>
+    <updated>2026-12-18T16:53:57.000Z</updated>
+    <author><name>Google Research Blog</name></author>
+    <category term="RESEARCH"/>
+    <summary>Health &amp; Bioscience</summary>
   </entry>
 </feed>
