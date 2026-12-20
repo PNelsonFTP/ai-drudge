@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-20T13:30:13.781Z</updated>
+  <updated>2026-12-20T15:08:44.791Z</updated>
   <entry>
     <title>qwen-code v0.30.8 released</title>
     <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8"/>
@@ -79,13 +79,13 @@
     <summary>It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know wheth</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13547 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13547"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13547</id>
-    <updated>2026-12-20T13:02:38.000Z</updated>
+    <title>llama.cpp b13548 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13548"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13548</id>
+    <updated>2026-12-20T14:26:40.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/thread (72 * 1024 = 73728 &gt; 65536 registe</summary>
+    <summary>CUDA: MMQ re-quant iq2_xs to q8_0 on load ( #35243 ) cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestatio</summary>
   </entry>
   <entry>
     <title>Maybe your AI setup doesn't need a whole team of agents after all</title>
@@ -97,13 +97,13 @@
     <summary>Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three time</summary>
   </entry>
   <entry>
-    <title>Trump Enters 2027 as a Lame Duck With His GOP Pushing Back</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video</id>
-    <updated>2026-12-20T12:54:51.000Z</updated>
+    <title>US Senate Confirms New Wall Street Regulators, CFPB Director</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director</id>
+    <updated>2026-12-20T14:33:51.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Donald Trump is heading into next year with his political standing weakened at home and abroad, confronting for the first time as president a Congress fully controlled by Democrats and foreign leaders increasingly willing to buck him. Bloomberg White House Correspondent Jeff Mason joins Bloomberg This Weekend to discus</summary>
+    <summary>The US Senate confirmed a new head of the Consumer Financial Protection Bureau in addition to members of the Securities and Exchange Commission and the Commodity Futures Trading Commission, shoring up financial regulators that have been operating with some vacancies and temporary leadership.</summary>
   </entry>
   <entry>
     <title>Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</title>
@@ -124,13 +124,13 @@
     <summary>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</summary>
   </entry>
   <entry>
-    <title>AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip</title>
-    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"/>
-    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter</id>
-    <updated>2026-12-20T12:50:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
+    <title>OpenAI shows the AI self-optimization potential Anthropic warned about</title>
+    <link href="https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about"/>
+    <id>https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about</id>
+    <updated>2026-12-20T13:58:05.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="HARDWARE"/>
-    <summary>AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.</summary>
+    <summary>In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback l</summary>
   </entry>
   <entry>
     <title>The learning theory-many body correspondence: Part 5</title>
@@ -151,13 +151,13 @@
     <summary>Fender rewrites its AI shopping-agent file after prompt injection claims MLQ.ai</summary>
   </entry>
   <entry>
-    <title>Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor</title>
-    <link href="https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"/>
-    <id>https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse</id>
-    <updated>2026-12-20T02:27:23.000Z</updated>
+    <title>As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry</title>
+    <link href="https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"/>
+    <id>https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters</id>
+    <updated>2026-12-20T14:00:07.000Z</updated>
     <author><name>The Guardian AI</name></author>
     <category term="CYBER THREATS"/>
-    <summary>With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing yo</summary>
+    <summary>‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be pla</summary>
   </entry>
   <entry>
     <title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
@@ -205,33 +205,6 @@
     <summary>Merry Holidays! Hopefully not the world’s last! (Yes, that thought now crosses my mind with every holiday and every milestone.) We’re about to leave for winter break, for NYC and then Israel. I’m sure no further Mathocalypse or Cryptocalypse drops requiring my attention will arrive while I’m gone. In the meantime, plea</summary>
   </entry>
   <entry>
-    <title>Simple AI agents outperform complex analysis tools at detecting software logic bugs</title>
-    <link href="https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs"/>
-    <id>https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs</id>
-    <updated>2026-12-20T10:00:20.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple</summary>
-  </entry>
-  <entry>
-    <title>A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source &quot;world model of protein biology&quot; in May to advance AI-driven medical research (Harry McCracken/Fast Company)</title>
-    <link href="https://www.techmeme.com/261220/p10"/>
-    <id>https://www.techmeme.com/261220/p10</id>
-    <updated>2026-12-20T11:00:16.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Harry McCracken / Fast Company : A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research — “You've got to be joking!” — Priscilla Chan is remembering the stunned reaction to a video she and her husband …</summary>
-  </entry>
-  <entry>
-    <title>b13548: CUDA: MMQ re-quant iq2_xs to q8_0 on load (#35243)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13548"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13548</id>
-    <updated>2026-12-20T13:02:19.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking</summary>
-  </entry>
-  <entry>
     <title>ollama v0.40.25 released</title>
     <link href="https://github.com/ollama/ollama/releases/tag/v0.40.25"/>
     <id>https://github.com/ollama/ollama/releases/tag/v0.40.25</id>
@@ -239,6 +212,24 @@
     <author><name>ollama/ollama</name></author>
     <category term="LOCAL MODELS"/>
     <summary>What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a con</summary>
+  </entry>
+  <entry>
+    <title>Next Claude will block certain types of AI Research</title>
+    <link href="https://sh.itjust.works/post/71815873"/>
+    <id>https://sh.itjust.works/post/71815873</id>
+    <updated>2026-12-20T00:31:20.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by Shatur to localllama 91 points | 19 comments anthropic.com/…/expanding-safeguards-ai-research Anthropic really doesn’t like open weights models.</summary>
+  </entry>
+  <entry>
+    <title>Meta turns your Muse AI chats into personalized Instagram and Facebook ads</title>
+    <link href="https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads"/>
+    <id>https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads</id>
+    <updated>2026-12-20T13:38:00.000Z</updated>
+    <author><name>The Decoder</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads un</summary>
   </entry>
   <entry>
     <title>Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)</title>
@@ -250,22 +241,22 @@
     <summary>Charles Gorrivan / Bloomberg : Germany-based energy and environmental commodities marketplace Enmacc raised &amp;euro;75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades — Sixth Street has led a &amp;euro;75 million ($80.7 million) equity investment in Enmacc, a digital trading platform for energy and</summary>
   </entry>
   <entry>
-    <title>China Approves Arrests in Sick-Pig Meat Probe, Report Says</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says</id>
-    <updated>2026-12-20T11:31:22.000Z</updated>
+    <title>BTW: Headlines You May Have Missed</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video</id>
+    <updated>2026-12-20T14:10:22.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>China escalated its investigation into the alleged slaughter of sick and dying pigs in the northeastern city of Harbin for meat, with prosecutors approving the arrest of 15 people, according to a local news report.</summary>
+    <summary>The opening of the Guggenheim Abu Dhabi, the growing popularity of old fashioned cocktails in airport lounges, Pop Mart’s New York City retail expansion amid questions about Labubu’s staying power and the challenges parents face preparing second dinners. Join Christina Ruffini, David Gura and Lisa Mateo for a roundup o</summary>
   </entry>
   <entry>
-    <title>Miami’s Luxury Condo Boom Squeezes the Middle Class</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video</id>
-    <updated>2026-12-20T13:10:00.000Z</updated>
+    <title>Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027</id>
+    <updated>2026-12-20T14:00:01.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Related Group Founder and Executive Chairman Jorge Pérez joins Bloomberg This Weekend to discuss Miami’s resilient luxury condo market and how rising construction costs, higher interest rates and declining affordability are squeezing middle-income households. Speaking with host Christina Ruffini, Pérez calls for greate</summary>
+    <summary>In mid-September, as the S&amp;P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.</summary>
   </entry>
   <entry>
     <title>Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</title>
@@ -275,5 +266,14 @@
     <author><name>MarkTechPost</name></author>
     <category term="RESEARCH"/>
     <summary>A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .</summary>
+  </entry>
+  <entry>
+    <title>PyTorch and vLLM partner with Hugging Face on Xet-optimized container images</title>
+    <link href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images"/>
+    <id>https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images</id>
+    <updated>2026-12-18T18:57:04.000Z</updated>
+    <author><name>PyTorch Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch .</summary>
   </entry>
 </feed>
