@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-20T20:19:02.878Z</updated>
-  <entry>
-    <title>qwen-code v0.30.9 released</title>
-    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9"/>
-    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9</id>
-    <updated>2026-12-20T19:01:48.000Z</updated>
-    <author><name>QwenLM/qwen-code</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Highlights AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ( #21495 ) qwen serve now supports built-in DingTalk OAuth 2.0 login end to end, including the Web Shell login gate and 401 re-login banner on  — Also covered by: QwenLM/qwen-code, anthropics/claude-code</summary>
-  </entry>
+  <updated>2026-12-20T22:31:57.593Z</updated>
   <entry>
     <title>OpenAI faces harsher demands from lenders as doubts about its future grow</title>
     <link href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"/>
@@ -23,6 +14,15 @@
     <author><name>FT Artificial Intelligence</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>ChatGPT maker is being offered stricter terms because of ballooning losses and spending — Also covered by: Reuters AI (Google News)</summary>
+  </entry>
+  <entry>
+    <title>Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment</title>
+    <link href="https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not"/>
+    <id>https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not</id>
+    <updated>2026-12-20T13:51:02.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>Let me state the general problem first, then move to the specific challenge. Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’ We now have to deal with a new version of this, where the claim is t — Also covered by: Don't Worry About the Vase (Zvi)</summary>
   </entry>
   <entry>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -79,31 +79,40 @@
     <summary>Paul Sawers / The New Stack : Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each — We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler …</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13552 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13552"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13552</id>
-    <updated>2026-12-20T20:18:49.000Z</updated>
+    <title>llama.cpp b13559 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13559"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13559</id>
+    <updated>2026-12-20T22:24:03.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android relea</summary>
+    <summary>model : add Quark (QuarkForCausalLM) ( #34041 ) model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a gated residual from the values of layer 0</summary>
   </entry>
   <entry>
-    <title>Bookmarked: News Stories On Our Reading List</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video</id>
-    <updated>2026-12-20T17:01:56.000Z</updated>
+    <title>Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates</id>
+    <updated>2026-12-20T22:04:44.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant reservation platform Resy. Join hosts David Gura, Christina Ruffini and Lisa Mateo on Bloomberg This Weekend for Bookmarked, where they share </summary>
+    <summary>Asian stocks faced renewed headwinds as US legislation aimed at curbing China’s access to AI technology threatened to stall a tech rally heading into a holiday-shortened week.</summary>
   </entry>
   <entry>
-    <title>b13554: opencl: fuse the residual add into the following rms_norm * w (#30184)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13554"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13554</id>
-    <updated>2026-12-20T19:12:42.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</title>
+    <link href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning"/>
+    <id>https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning</id>
+    <updated>2026-12-20T06:17:58.000Z</updated>
+    <author><name>MarkTechPost</name></author>
     <category term="RESEARCH"/>
-    <summary>Every pre-norm in a transformer block is add(residual) -&gt; rms_norm -&gt; mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsnorm(s) * w. The matcher requires the norm to feed only the mul and all operands contiguous f32 rows of one shape. </summary>
+    <summary>Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTe</summary>
+  </entry>
+  <entry>
+    <title>qwen-code v0.30.9 released</title>
+    <link href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9"/>
+    <id>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9</id>
+    <updated>2026-12-20T19:01:48.000Z</updated>
+    <author><name>QwenLM/qwen-code</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Highlights AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ( #21495 ) qwen serve now supports built-in DingTalk OAuth 2.0 login end to end, including the Web Shell login gate and 401 re-login banner on </summary>
   </entry>
   <entry>
     <title>Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)</title>
@@ -125,8 +134,8 @@
   </entry>
   <entry>
     <title>Prompt injection in customer-facing AI: limit what it can do, not only what it can say</title>
-    <link href="https://www.cybersecurity-insiders.com/prompt-injection-in-customer-facing-ai-limit-what-it-can-do-not-only-what-it-can-say"/>
-    <id>https://www.cybersecurity-insiders.com/prompt-injection-in-customer-facing-ai-limit-what-it-can-do-not-only-what-it-can-say</id>
+    <link href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUtPT0p5U3ZzSVplRHNaNzYwRHJUUDFVUXFjMG4yS2RvWW5qclNxd0xQYjdLajJRX1hVdVA2YnVKN2I1aW1wSEIxbENiSTc3RXd2YmkwOFJ1RzZPY3MyM09NZmFWcFB2d2QwbkMxd3RCTlUycDJVRGZxZ25WNllKYTNkallBakRkN05Xam1oOGpqbmRHTUY5R09HZXBMbzF1NnJfU3YxY0NiLVJnenluaC03TEVsT0hEZVBkVlFZYWRhUQ"/>
+    <id>https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUtPT0p5U3ZzSVplRHNaNzYwRHJUUDFVUXFjMG4yS2RvWW5qclNxd0xQYjdLajJRX1hVdVA2YnVKN2I1aW1wSEIxbENiSTc3RXd2YmkwOFJ1RzZPY3MyM09NZmFWcFB2d2QwbkMxd3RCTlUycDJVRGZxZ25WNllKYTNkallBakRkN05Xam1oOGpqbmRHTUY5R09HZXBMbzF1NnJfU3YxY0NiLVJnenluaC03TEVsT0hEZVBkVlFZYWRhUQ</id>
     <updated>2026-12-20T17:28:42.000Z</updated>
     <author><name>GN: Prompt Injection</name></author>
     <category term="AI SECURITY"/>
@@ -142,6 +151,15 @@
     <summary>Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.</summary>
   </entry>
   <entry>
+    <title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
+    <link href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text"/>
+    <id>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text</id>
+    <updated>2026-12-19T18:34:00.000Z</updated>
+    <author><name>MarkTechPost</name></author>
+    <category term="CYBER DEFENSE"/>
+    <summary>Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost </summary>
+  </entry>
+  <entry>
     <title>Downing Street now agrees that Britain needs its own models</title>
     <link href="https://press.airstreet.com/p/britain-sovereign-ai-cyber-defense"/>
     <id>https://press.airstreet.com/p/britain-sovereign-ai-cyber-defense</id>
@@ -151,13 +169,13 @@
     <summary>Hitch a ride on the capability curve ASAP.</summary>
   </entry>
   <entry>
-    <title>Business Insider Details Turmoil Inside Foundation, Which Answers With a 30-Minute Walking Video</title>
-    <link href="https://www.humanoidsdaily.com/news/foundation-business-insider-report-phantom-mkii-walking-video"/>
-    <id>https://www.humanoidsdaily.com/news/foundation-business-insider-report-phantom-mkii-walking-video</id>
-    <updated>2026-12-20T11:14:39.000Z</updated>
+    <title>Physical Intelligence Raises $1.5 Billion at a $20.6 Billion Valuation, Reports Say</title>
+    <link href="https://www.humanoidsdaily.com/news/physical-intelligence-1-5-billion-20-6-billion-valuation"/>
+    <id>https://www.humanoidsdaily.com/news/physical-intelligence-1-5-billion-20-6-billion-valuation</id>
+    <updated>2026-12-20T21:02:23.000Z</updated>
     <author><name>Humanoids Daily</name></author>
     <category term="ROBOTICS"/>
-    <summary>A Business Insider report based on more than a dozen insiders describes missed MKII deliveries, a staff cut to a few dozen and a CEO who consulted Grok on technical decisions. Foundation responded with a video of the Phantom MKII walking for half an hour.</summary>
+    <summary>Avenir and Lux Capital led the round, according to Forbes and Reuters, as PI released its π1 model. The valuation is 3.7 times what PI was worth 13 months ago.</summary>
   </entry>
   <entry>
     <title>Dispatches</title>
@@ -178,13 +196,13 @@
     <summary>Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude — After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI mo</summary>
   </entry>
   <entry>
-    <title>SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool</title>
-    <link href="https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool"/>
-    <id>https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool</id>
-    <updated>2026-12-20T16:00:41.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX’s AI model, Grok, as the default in its popular AI coding tool. Very quickly, Grok went from zero usage inside Cursor in June to dominate model usage in August with around 39%, according to research f</summary>
+    <title>Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)</title>
+    <link href="https://www.techmeme.com/261220/p18"/>
+    <id>https://www.techmeme.com/261220/p18</id>
+    <updated>2026-12-20T21:05:01.000Z</updated>
+    <author><name>Techmeme</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more — On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …</summary>
   </entry>
   <entry>
     <title>ollama v0.40.25 released</title>
@@ -202,34 +220,34 @@
     <updated>2026-12-20T20:06:01.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by BeefAndPoultry to localllama 2 points | 0 comments https://github.com/ggml-org/llama.cpp/pull/35316 Interesting approach to save about 2.5GB of VRAM. A LoRa that coverts the model into its own diffusion block drafter?</summary>
+    <summary>submitted by BeefAndPoultry to localllama 6 points | 0 comments https://github.com/ggml-org/llama.cpp/pull/35316 Interesting approach to save about 2.5GB of VRAM. A LoRa that coverts the model into its own diffusion block drafter?</summary>
   </entry>
   <entry>
-    <title>Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video</id>
-    <updated>2026-12-20T16:41:45.000Z</updated>
+    <title>SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool</title>
+    <link href="https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool"/>
+    <id>https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool</id>
+    <updated>2026-12-20T16:00:41.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX’s AI model, Grok, as the default in its popular AI coding tool. Very quickly, Grok went from zero usage inside Cursor in June to dominate model usage in August with around 39%, according to research f</summary>
+  </entry>
+  <entry>
+    <title>Bookmarked: News Stories On Our Reading List</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video</id>
+    <updated>2026-12-20T17:01:56.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Rep. Glenn Ivey (D-MD) joins Bloomberg This Weekend to call for Commerce Secretary Howard Lutnick’s departure, stronger AI chip export controls and greater corporate accountability amid the Nvidia controversy. Speaking with hosts David Gura and Christina Ruffini, Ivey also calls for congressional oversight of US milita</summary>
+    <summary>Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant reservation platform Resy. Join hosts David Gura, Christina Ruffini and Lisa Mateo on Bloomberg This Weekend for Bookmarked, where they share </summary>
   </entry>
   <entry>
-    <title>South East Water Mulls Funding Options Including New Investors</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors</id>
-    <updated>2026-12-20T16:05:59.000Z</updated>
+    <title>Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify</id>
+    <updated>2026-12-20T20:36:26.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>South East Water’s shareholders are exploring options including introducing new investors into the business, the company said on Sunday.</summary>
-  </entry>
-  <entry>
-    <title>Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</title>
-    <link href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning"/>
-    <id>https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning</id>
-    <updated>2026-12-20T06:17:58.000Z</updated>
-    <author><name>MarkTechPost</name></author>
-    <category term="RESEARCH"/>
-    <summary>Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTe</summary>
+    <summary>Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC’s second-largest producer.</summary>
   </entry>
   <entry>
     <title>Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra</title>
@@ -241,15 +259,6 @@
     <summary>Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable executio</summary>
   </entry>
   <entry>
-    <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
-    <link href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"/>
-    <id>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension</id>
-    <updated>2026-12-18T22:19:44.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="PRODUCTS"/>
-    <summary>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</summary>
-  </entry>
-  <entry>
     <title>PyTorch and vLLM partner with Hugging Face on Xet-optimized container images</title>
     <link href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images"/>
     <id>https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images</id>
@@ -259,21 +268,12 @@
     <summary>TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch .</summary>
   </entry>
   <entry>
-    <title>OpenAI shows the AI self-optimization potential Anthropic warned about</title>
-    <link href="https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about"/>
-    <id>https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about</id>
-    <updated>2026-12-20T13:58:05.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="HARDWARE"/>
-    <summary>In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback l</summary>
-  </entry>
-  <entry>
-    <title>New PC power supplies include a built-in battery to keep your PC running during outages and blackouts</title>
-    <link href="https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out"/>
-    <id>https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out</id>
-    <updated>2026-12-20T16:25:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>Taiwanese power supply specialist FSP has released a new range of EnerXCube PC PSUs designed to keep your desktop running after a power outage or blackout using a built-in LiFePO4 battery backup.</summary>
+    <title>Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission</title>
+    <link href="https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission"/>
+    <id>https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission</id>
+    <updated>2026-12-19T16:10:51.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to begin in-orbit optical key exchanges following its May 2026 launch. Additionally, funding has been announced for the QUBE III follow-on mission, scheduled for 2029 to test operational space-based quantum communication technologies</summary>
   </entry>
 </feed>
