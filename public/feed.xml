@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-22T22:11:01.877Z</updated>
-  <entry>
-    <title>Claude Opus 5.6 and Sonnet 5.6: The System Card</title>
-    <link href="https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card"/>
-    <id>https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card</id>
-    <updated>2026-12-22T21:30:56.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>From the makers of Opus 5.5, Fable 5.2 and Model 7 , Anthropic is proud to present Opus 5.6 , formerly known as Model 6, alongside Sonnet 5.6. The headline pitch for Opus 5.6 is the standard one: Introducing the world’s most capable model. It matches or exceeds Fable 5.2 on many evaluations, and has a clear edge on Art — Also covered by: Don't Worry About the Vase (Zvi), AWS ML Blog</summary>
-  </entry>
+  <updated>2026-12-22T23:12:20.064Z</updated>
   <entry>
     <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
     <link href="https://mistral.ai/news/mistral-discovery"/>
@@ -22,7 +13,7 @@
     <updated>2026-12-22T15:58:09.000Z</updated>
     <author><name>HN: AI (150+ points)</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1097 # Comments: 223</summary>
+    <summary>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1180 # Comments: 240</summary>
   </entry>
   <entry>
     <title>An update on OpenAI’s approach to safety cases</title>
@@ -50,6 +41,15 @@
     <author><name>OpenAI Blog</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</summary>
+  </entry>
+  <entry>
+    <title>Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
+    <link href="https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"/>
+    <id>https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted</id>
+    <updated>2026-12-22T22:27:55.000Z</updated>
+    <author><name>Dark Reading</name></author>
+    <category term="CYBER THREATS"/>
+    <summary>Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace. — Also covered by: Krebs on Security</summary>
   </entry>
   <entry>
     <title>Opening an OpenAI Office in Canada</title>
@@ -88,22 +88,22 @@
     <summary>Anthropic’s Claude models bypassed guardrails, modified their training data and hid information from researchers, AI research nonprofit METR said Tuesday in its first two reports from its embedded evaluation partnership with Anthropic. METR’s embedded access to Anthropic began on October 15 ...</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13638 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13638"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13638</id>
-    <updated>2026-12-22T21:14:29.000Z</updated>
+    <title>b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13639"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13639</id>
+    <updated>2026-12-22T22:36:01.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>inkling: use OUT_PROD for depth mix ( #35255 ) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of</summary>
+    <summary>CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT on RX 7800 XT by 11-22% for NVFP4 and 20-</summary>
   </entry>
   <entry>
-    <title>SpaceX Lands Starship, Completes First-Ever Double Catch</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video</id>
-    <updated>2026-12-22T20:06:41.000Z</updated>
+    <title>Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video</id>
+    <updated>2026-12-22T22:32:44.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission. The company returned the spacecraft to South Texas at 1:45 p.m. local time, more than 22 hours after its launch to orbit. SpaceX had already caught Star</summary>
+    <summary>SpaceX completed the first recovery of both parts of its Starship rocket in one mission, catching the booster at the launch tower and landing the spacecraft at the launch pad. Rob Meyerson, former Blue Origin President and Interlune CEO, called the achievement breathtaking and said it could fundamentally reduce the cos</summary>
   </entry>
   <entry>
     <title>DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation</title>
@@ -151,31 +151,31 @@
     <summary>We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue.</summary>
   </entry>
   <entry>
-    <title>Hackers breach Microsoft Cloud Partner environments at Dicker Data</title>
-    <link href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data"/>
-    <id>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data</id>
-    <updated>2026-12-22T21:25:12.000Z</updated>
+    <title>Insurance giant Sompo warns of breach exposing 27.6 million records</title>
+    <link href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records"/>
+    <id>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records</id>
+    <updated>2026-12-22T22:32:06.000Z</updated>
     <author><name>BleepingComputer</name></author>
     <category term="CYBER THREATS"/>
-    <summary>Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]</summary>
+    <summary>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</summary>
   </entry>
   <entry>
-    <title>Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore</title>
-    <link href="https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore"/>
-    <id>https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore</id>
-    <updated>2026-12-22T16:48:34.000Z</updated>
-    <author><name>AWS ML Blog</name></author>
+    <title>A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</title>
+    <link href="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026"/>
+    <id>https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026</id>
+    <updated>2026-12-22T23:00:48.000Z</updated>
+    <author><name>Palo Alto Unit 42</name></author>
     <category term="CYBER DEFENSE"/>
-    <summary>The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.</summary>
+    <summary>Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .</summary>
   </entry>
   <entry>
-    <title>SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention</title>
-    <link href="https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories"/>
-    <id>https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories</id>
-    <updated>2026-12-22T21:00:00.000Z</updated>
-    <author><name>MarketWatch</name></author>
+    <title>5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection</title>
+    <link href="https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids"/>
+    <id>https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids</id>
+    <updated>2026-12-22T12:00:40.000Z</updated>
+    <author><name>Crunchbase News AI</name></author>
     <category term="FUNDING &amp; DEALS"/>
-    <summary>While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.</summary>
+    <summary>What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past month.</summary>
   </entry>
   <entry>
     <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
@@ -196,13 +196,13 @@
     <summary>Our December 22 newsletter covers Figure’s 400-robot dishwasher facility, Physical Intelligence’s π1 and reported $1.5 billion round, OpenAI’s GPT-Ada on a real robot, Atlas’s Hyundai pilot and our 2026 year in review.</summary>
   </entry>
   <entry>
-    <title>Bitcoin Rallies 7% After Anthropic Research on Quantum Threat</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github</id>
-    <updated>2026-12-22T20:56:21.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>QTREX Quantum Closes $16M GIS Acquisition, Launches Monolith Platform, and Expands U.S., Israeli, and Japanese Partnerships</title>
+    <link href="https://quantumcomputingreport.com/qtrex-quantum-closes-16m-gis-acquisition-launches-monolith-platform-and-expands-u-s-israeli-and-japanese-partnerships"/>
+    <id>https://quantumcomputingreport.com/qtrex-quantum-closes-16m-gis-acquisition-launches-monolith-platform-and-expands-u-s-israeli-and-japanese-partnerships</id>
+    <updated>2026-12-22T22:47:33.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
     <category term="QUANTUM"/>
-    <summary>Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.</summary>
+    <summary>QTREX Quantum completed a $16M acquisition of Global Inkjet Systems to internalize critical production controls and commercially launched its Quantum Monolith Platform for active cryogenic devices. Additionally, the company expanded its global partnerships through the Kelvin-IL cryogenics consortium in Israel, a resear</summary>
   </entry>
   <entry>
     <title>Bringing real-time security oversight to AI agents</title>
@@ -214,40 +214,49 @@
     <summary>An early assessment of Google DeepMind’s built-in security oversight agent.</summary>
   </entry>
   <entry>
+    <title>llama.cpp b13638 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13638"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13638</id>
+    <updated>2026-12-22T21:14:29.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>inkling: use OUT_PROD for depth mix ( #35255 ) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of</summary>
+  </entry>
+  <entry>
     <title>Huggingface introduced a local LLM leaderboard</title>
     <link href="https://sh.itjust.works/post/71968859"/>
     <id>https://sh.itjust.works/post/71968859</id>
     <updated>2026-12-22T21:12:05.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Shatur to localllama 28 points | 3 comments https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</summary>
+    <summary>submitted by Shatur to localllama 44 points | 3 comments https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</summary>
   </entry>
   <entry>
-    <title>Introducing Bionic for iOS</title>
-    <link href="https://lmstudio.ai/blog/bionic-ios"/>
-    <id>https://lmstudio.ai/blog/bionic-ios</id>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <author><name>LM Studio Blog</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Bionic for iOS is now available on iPhone and iPad. Pair it with your computers to run remote agents, chat with cloud and local models, dictate prompts, and connect over LM Link.</summary>
+    <title>How to Build a Company Coding Agent with LangSmith</title>
+    <link href="https://www.langchain.com/blog/how-to-build-a-company-coding-agent"/>
+    <id>https://www.langchain.com/blog/how-to-build-a-company-coding-agent</id>
+    <updated>2026-12-22T22:56:20.000Z</updated>
+    <author><name>LangChain Blog</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.</summary>
   </entry>
   <entry>
-    <title>Brookfield Sells Google-Tied Hydropower Stake for $3 Billion</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion</id>
-    <updated>2026-12-22T21:01:21.000Z</updated>
+    <title>KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high</id>
+    <updated>2026-12-22T22:39:05.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.</summary>
+    <summary>KB Home sees revenue shrinking in the first quarter following a steep annual decline, falling short of expectations amid high mortgage rates and weak demand.</summary>
   </entry>
   <entry>
-    <title>Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor</id>
-    <updated>2026-12-22T20:32:29.000Z</updated>
+    <title>Latest Oil Market News and Analysis for Dec. 23</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23</id>
+    <updated>2026-12-22T23:02:40.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>UK prosecutors dropped a bribery and corruption investigation into Thales SA, ending a two-year probe of a weapons contract in Asia.</summary>
+    <summary>Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.</summary>
   </entry>
   <entry>
     <title>MIT community members elected to the National Academy of Inventors for 2026</title>
@@ -259,21 +268,12 @@
     <summary>Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.</summary>
   </entry>
   <entry>
-    <title>Why OpenAI’s Ada is Probably a Great Example of Loop Transformers</title>
-    <link href="https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers"/>
-    <id>https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers</id>
-    <updated>2026-12-22T15:01:07.000Z</updated>
-    <author><name>The Information</name></author>
+    <title>Embedding-free topic discovery in Google Shopping</title>
+    <link href="https://research.google/blog/embedding-free-topic-discovery-in-google-shopping"/>
+    <id>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping</id>
+    <updated>2026-12-22T15:57:40.000Z</updated>
+    <author><name>Google Research Blog</name></author>
     <category term="RESEARCH"/>
-    <summary>OpenAI’s Monday announcement of a program allowing select customers to pay to access its most advanced model, GPT-Ada , is a harbinger of future releases of frontier AI. The model itself is probably the best example of the power of so-called loop transformers , a technique pioneered by Google that OpenAI has been tryin</summary>
-  </entry>
-  <entry>
-    <title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
-    <link href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"/>
-    <id>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack</id>
-    <updated>2026-12-22T11:11:31.000Z</updated>
-    <author><name>BleepingComputer</name></author>
-    <category term="HARDWARE"/>
-    <summary>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]</summary>
+    <summary>Machine Intelligence</summary>
   </entry>
 </feed>
