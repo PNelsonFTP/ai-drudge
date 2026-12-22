@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-22T18:08:35.063Z</updated>
+  <updated>2026-12-22T18:18:12.299Z</updated>
   <entry>
     <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
     <link href="https://mistral.ai/news/mistral-discovery"/>
@@ -13,7 +13,7 @@
     <updated>2026-12-22T15:58:09.000Z</updated>
     <author><name>HN: AI (150+ points)</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 503 # Comments: 103</summary>
+    <summary>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 542 # Comments: 109</summary>
   </entry>
   <entry>
     <title>Opening an OpenAI Office in Canada</title>
@@ -32,6 +32,15 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
+  </entry>
+  <entry>
+    <title>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction</title>
+    <link href="https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction"/>
+    <id>https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction</id>
+    <updated>2026-12-22T16:56:07.000Z</updated>
+    <author><name>NVIDIA Research</name></author>
+    <category term="RESEARCH"/>
+    <summary>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every detector even when few events occur. To add</summary>
   </entry>
   <entry>
     <title>claude-code v2.1.355 released</title>
@@ -70,22 +79,22 @@
     <summary>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</summary>
   </entry>
   <entry>
-    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6"/>
-    <id>https://simonwillison.net/2026/Dec/21/claude-5-6</id>
-    <updated>2026-12-21T23:47:39.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <title>b13630: ui: keep Llama Chat's settings in ~/.config/llama/ui.json (#34711)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13630"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13630</id>
+    <updated>2026-12-22T15:44:52.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use d</summary>
+    <summary>ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settings store reads it at start and on focus, and writes it shortly after a setting changes; the first time, the f</summary>
   </entry>
   <entry>
     <title>llama.cpp b13628 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13628"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13628</id>
-    <updated>2026-12-22T15:40:11.000Z</updated>
+    <updated>2026-12-22T18:17:24.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices …</summary>
+    <summary>vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices ( #27332 ) Replace the fixed 8-token cutoff with the #25356 density gate (n_tokens * experts_per_token &lt;= 2 * n_experts, capped at 64 tokens, 32 on NVIDIA) on devices without coopmat2. Keep the &lt;= 8 rule additive, check the token cap before multiplyin</summary>
   </entry>
   <entry>
     <title>Bringing real-time security oversight to AI agents</title>
@@ -178,6 +187,15 @@
     <summary>Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump host</summary>
   </entry>
   <entry>
+    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6"/>
+    <id>https://simonwillison.net/2026/Dec/21/claude-5-6</id>
+    <updated>2026-12-21T23:47:39.000Z</updated>
+    <author><name>Simon Willison</name></author>
+    <category term="ANALYSIS"/>
+    <summary>Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use d</summary>
+  </entry>
+  <entry>
     <title>The Year in Humanoids: What Happened in Humanoid Robotics and Physical AI in 2026</title>
     <link href="https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review"/>
     <id>https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review</id>
@@ -185,15 +203,6 @@
     <author><name>Humanoids Daily</name></author>
     <category term="ROBOTICS"/>
     <summary>Production lines, two listings, more than $11 billion in closed rounds, frontier AI labs moving into robotics and new barriers between the US and China: the twelve stories that defined humanoid robotics in 2026, with the year's numbers and records, a month-by-month timeline and where each major company ends the year.</summary>
-  </entry>
-  <entry>
-    <title>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction</title>
-    <link href="https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction"/>
-    <id>https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction</id>
-    <updated>2026-12-22T16:56:07.000Z</updated>
-    <author><name>NVIDIA Research</name></author>
-    <category term="QUANTUM"/>
-    <summary>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every detector even when few events occur. To add</summary>
   </entry>
   <entry>
     <title>DeepSeek prices may be causing Anthropic to influence government regulations</title>
@@ -232,22 +241,22 @@
     <summary>Confidential AI enables your enterprise to run AI on sensitive data while protecting your private information from unauthorized access during inference.</summary>
   </entry>
   <entry>
-    <title>Kast Scores Another Win as Chile Passes Capital Markets Overhaul</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul</id>
-    <updated>2026-12-22T16:44:27.000Z</updated>
+    <title>Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video</id>
+    <updated>2026-12-22T18:11:01.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Chile President José Antonio Kast’s administration steamrolled another flagship economic bill through Congress on Tuesday when the Lower House gave final approval to an overhaul of capital markets.</summary>
+    <summary>Todd Tillemans, CEO of Rip Van and Former President of Hershey US, discusses the brand’s strategy for offering indulgent snacks with nutritional benefits, including low-sugar, high-fiber waffles, wafers and cookies. He says consumers want to reduce or eliminate sugar without giving up treat rituals, especially during t</summary>
   </entry>
   <entry>
-    <title>Nvidia’s Credit Rating Cut by S&amp;P on Senior Management ‘Failure’</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure</id>
-    <updated>2026-12-22T17:29:40.000Z</updated>
+    <title>Mexico to Monitor Viva, Volaris on Americas’ Lowest-Fare Rule</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule</id>
+    <updated>2026-12-22T18:01:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>S&amp;P Global Ratings cut Nvidia Corp.’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling.</summary>
+    <summary>Mexico’s antitrust regulator will tap an independent auditor to ensure airlines Volaris and Viva Aerobus comply with merger conditions, including a requirement to maintain the lowest average fare per seat in the continent.</summary>
   </entry>
   <entry>
     <title>Embedding-free topic discovery in Google Shopping</title>
@@ -266,14 +275,5 @@
     <author><name>The Information</name></author>
     <category term="PRODUCTS"/>
     <summary>Moonshot AI on Tuesday announced Kimi K3.2 Flash, a new lightweight, low-cost model that will likely compete against DeepSeek’s similar affordable model. Moonshot described the new model as its “first attempt to build a smaller model with a focus on speed and cost efficiency.” The model will ...</summary>
-  </entry>
-  <entry>
-    <title>Secret scanning adds a detector for Confluent</title>
-    <link href="https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent"/>
-    <id>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</id>
-    <updated>2026-12-22T17:07:53.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="PRODUCTS"/>
-    <summary>This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .</summary>
   </entry>
 </feed>
