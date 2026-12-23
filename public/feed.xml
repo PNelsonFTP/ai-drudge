@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-23T03:22:03.207Z</updated>
+  <updated>2026-12-23T03:40:25.816Z</updated>
   <entry>
     <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]</title>
     <link href="https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"/>
@@ -40,7 +40,7 @@
     <updated>2026-12-22T15:58:09.000Z</updated>
     <author><name>HN: AI (150+ points)</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1337 # Comments: 271</summary>
+    <summary>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1342 # Comments: 272</summary>
   </entry>
   <entry>
     <title>An update on OpenAI’s approach to safety cases</title>
@@ -88,6 +88,15 @@
     <summary>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</summary>
   </entry>
   <entry>
+    <title>My personal takes on METR’s alignment assessment of Anthropic models</title>
+    <link href="https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of"/>
+    <id>https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of</id>
+    <updated>2026-12-23T03:38:42.000Z</updated>
+    <author><name>LessWrong</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a pict — Also covered by: AI Alignment Forum</summary>
+  </entry>
+  <entry>
     <title>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction</title>
     <link href="https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction"/>
     <id>https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction</id>
@@ -115,13 +124,13 @@
     <summary>Victoria Eavis / Montana Free Press : Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors — The Montana Online Safety Council could control $11.1 million, but a judge is first asking questions.</summary>
   </entry>
   <entry>
-    <title>b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)</title>
+    <title>llama.cpp b13639 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13639"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13639</id>
-    <updated>2026-12-22T22:36:01.000Z</updated>
+    <updated>2026-12-23T03:40:08.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT on RX 7800 XT by 11-22% for NVFP4 and 20-</summary>
+    <summary>CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP ( #33149 ) CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all</summary>
   </entry>
   <entry>
     <title>India Rupee Extends Slide as Oil Rebounds, Inflows Slow</title>
@@ -241,22 +250,22 @@
     <summary>Washington Post : Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants — Dozens of insider interviews and thousands of pages of records reveal how executives forged an $8 billion empire while ignoring concerns about</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13638 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13638"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13638</id>
-    <updated>2026-12-22T21:14:29.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>inkling: use OUT_PROD for depth mix ( #35255 ) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of</summary>
-  </entry>
-  <entry>
     <title>Huggingface introduced a local LLM leaderboard</title>
     <link href="https://sh.itjust.works/post/71968859"/>
     <id>https://sh.itjust.works/post/71968859</id>
     <updated>2026-12-22T21:12:05.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Shatur to localllama 84 points | 15 comments https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</summary>
+    <summary>submitted by Shatur to localllama 85 points | 15 comments https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA Nemotron Labs-Dory2.0 4B</title>
+    <link href="https://sh.itjust.works/post/71976110"/>
+    <id>https://sh.itjust.works/post/71976110</id>
+    <updated>2026-12-22T23:59:43.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by BeefAndPoultry to localllama 14 points | 2 comments https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 is a 4B-parameter looped language model developed by NVIDIA. Built on a hybrid Gated DeltaProduct (GDP) and attention architecture and trained with Ela</summary>
   </entry>
   <entry>
     <title>The Tech M&amp;A Deals That Died This Year</title>
@@ -266,14 +275,5 @@
     <author><name>The Information</name></author>
     <category term="AGENTS &amp; TOOLS"/>
     <summary>The year 2026 turned out to be a booming one for tech mergers and acquisitions, from SpaceX’s $60 billion acquisition of coding startup Cursor to DoorDash’s $17 billion deal for Instacart and CrowdStrike’s $44 billion agreement to buy Zscaler. But plenty of deals never reached the finish line. The dead deals are worth </summary>
-  </entry>
-  <entry>
-    <title>Building Persistent Agents</title>
-    <link href="https://www.langchain.com/blog/building-persistent-agents"/>
-    <id>https://www.langchain.com/blog/building-persistent-agents</id>
-    <updated>2026-12-23T00:58:55.000Z</updated>
-    <author><name>LangChain Blog</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.</summary>
   </entry>
 </feed>
