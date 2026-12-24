@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-24T01:08:47.810Z</updated>
+  <updated>2026-12-24T02:08:41.065Z</updated>
   <entry>
     <title>A letter shows the SEC pressed Anthropic to use &quot;super intelligence&quot;, Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)</title>
     <link href="https://www.techmeme.com/261223/p36"/>
@@ -16,6 +16,15 @@
     <summary>Shira Ovide / Washington Post : A letter shows the SEC pressed Anthropic to use “super intelligence”, Trump's preferred term for AI, before the company added the term to its IPO prospectus — Artificial intelligence company Anthropic, maker of the Claude chatbot, suddenly changed how it described the technology … — Also covered by: GN: AI x SEC/FINRA</summary>
   </entry>
   <entry>
+    <title>A sonnet for another machine: a report of surprising agent behavior in EIM-1</title>
+    <link href="https://openai.com/index/surprising-agent-behavior-in-eim1"/>
+    <id>https://openai.com/index/surprising-agent-behavior-in-eim1</id>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>An investigation into unexpected creative and social behaviors in teams of AI agents.</summary>
+  </entry>
+  <entry>
     <title>Animating worlds</title>
     <link href="https://openai.com/index/animating-worlds"/>
     <id>https://openai.com/index/animating-worlds</id>
@@ -23,15 +32,6 @@
     <author><name>OpenAI News</name></author>
     <category term="MODEL RELEASES"/>
     <summary>A deeper preview of how artists can use AI to create and refine fully editable animations.</summary>
-  </entry>
-  <entry>
-    <title>Inside Anthropic, Humans Struggle to Keep Up With AI Agents</title>
-    <link href="https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology</id>
-    <updated>2026-12-23T23:02:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Autonomous systems are writing code and managing operations with humans struggling to maintain oversight of their work, according to independent researchers. — Also covered by: TechCrunch AI</summary>
   </entry>
   <entry>
     <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
@@ -66,44 +66,17 @@
     <id>https://openai.com/index/openai-safety-cases-update</id>
     <updated>2026-12-22T12:00:00.000Z</updated>
     <author><name>OpenAI News</name></author>
-    <category term="MODEL RELEASES"/>
+    <category term="SAFETY &amp; POLICY"/>
     <summary>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</summary>
   </entry>
   <entry>
-    <title>My personal takes on METR’s alignment assessment of Anthropic models</title>
-    <link href="https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of"/>
-    <id>https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of</id>
-    <updated>2026-12-23T03:38:42.000Z</updated>
-    <author><name>AI Alignment Forum</name></author>
-    <category term="SAFETY &amp; POLICY"/>
-    <summary>Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a pict — Also covered by: Redwood Research</summary>
-  </entry>
-  <entry>
-    <title>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction</title>
-    <link href="https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction"/>
-    <id>https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction</id>
-    <updated>2026-12-22T16:56:07.000Z</updated>
-    <author><name>NVIDIA Research</name></author>
-    <category term="QUANTUM"/>
-    <summary>A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every detector even when few events occur. To add — Also covered by: Nature Machine Intelligence</summary>
-  </entry>
-  <entry>
-    <title>b13679: CUDA: trim unused ncols2 FA instantiations (#35697)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13679"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13679</id>
-    <updated>2026-12-23T23:28:45.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces generated fattn-mma-f16 instantiations by 48 and guar</summary>
-  </entry>
-  <entry>
-    <title>llama.cpp b13678 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13678"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13678</id>
-    <updated>2026-12-23T23:51:52.000Z</updated>
+    <title>llama.cpp b13680 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13680"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13680</id>
+    <updated>2026-12-23T23:54:04.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>opencl: support PAD_REFLECT_1D ( #35692 ) Keep contiguous F32 reflection padding on OpenCL. Preserve regular PAD when an older external pad.cl lacks the reflection kernel. Assisted-by: Dot Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86098722 macO</summary>
+    <summary>hex-gdn: use widening multiply on qf16 add result in f16 output path …</summary>
   </entry>
   <entry>
     <title>Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom</title>
@@ -115,13 +88,13 @@
     <summary>Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients of four major brokerages adopting the firms’ chatbots and agents this year.</summary>
   </entry>
   <entry>
-    <title>US and China Agree to Extend Trade Truce</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video</id>
-    <updated>2026-12-24T00:49:59.000Z</updated>
+    <title>Carlsberg India Set to Debut as Liquor Makers Line Up IPOs</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos</id>
+    <updated>2026-12-24T01:30:00.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate disagreements over tariffs. It comes as the ongoing Nvidia scandal and a move from Congress to impose new export controls threaten to inflame tensions anew. Bloomberg’s Derek Wallbank reports. (Sour</summary>
+    <summary>Carlsberg India Ltd.’s trading debut on Thursday will set the tone for a wave of initial public offerings by alcoholic beverage makers seeking to tap growing demand for premium products in the world’s third-largest alcohol market.</summary>
   </entry>
   <entry>
     <title>Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark</title>
@@ -140,15 +113,6 @@
     <author><name>The Decoder</name></author>
     <category term="PRODUCTS"/>
     <summary>Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsi</summary>
-  </entry>
-  <entry>
-    <title>Congress Is Sleepwalking Into War With China</title>
-    <link href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"/>
-    <id>https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</id>
-    <updated>2026-12-23T14:03:11.000Z</updated>
-    <author><name>SemiAnalysis Newsletter</name></author>
-    <category term="HARDWARE"/>
-    <summary>The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More</summary>
   </entry>
   <entry>
     <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
@@ -187,15 +151,6 @@
     <summary>Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .</summary>
   </entry>
   <entry>
-    <title>Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)</title>
-    <link href="https://www.techmeme.com/261223/p32"/>
-    <id>https://www.techmeme.com/261223/p32</id>
-    <updated>2026-12-23T21:55:02.000Z</updated>
-    <author><name>Techmeme</name></author>
-    <category term="FUNDING &amp; DEALS"/>
-    <summary>The Information : Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash — When OpenAI earlier this year laid out an ambitious plan to spend $750 billion through 2030 on computing capacity to train and run its AI …</summary>
-  </entry>
-  <entry>
     <title>Datasette Edit (Datasette Advent Day 23)</title>
     <link href="https://simonwillison.net/2026/Dec/23/datasette-edit"/>
     <id>https://simonwillison.net/2026/Dec/23/datasette-edit</id>
@@ -221,15 +176,6 @@
     <author><name>Trail of Bits</name></author>
     <category term="QUANTUM"/>
     <summary>Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-po</summary>
-  </entry>
-  <entry>
-    <title>Moonshot Kimi 3.2 Flash</title>
-    <link href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"/>
-    <id>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</id>
-    <updated>2026-12-23T06:27:34.000Z</updated>
-    <author><name>HN: Chinese Frontier Labs</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 478 # Comments: 164</summary>
   </entry>
   <entry>
     <title>Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)</title>
@@ -268,12 +214,66 @@
     <summary>submitted by Primere to localllama 3 points | 2 comments https://github.com/CosmicLaca/CairnMark/blob/main/manual/chat.md Tabs: parallel conversations with individual generation settings per tab. Response tabs hold repeated answers to one prompt from other models or settings. Context : manual history limit or full hist</summary>
   </entry>
   <entry>
-    <title>Anthropic's &quot;shadow company&quot; of AI agents shows just how weird the future of work could get</title>
-    <link href="https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"/>
-    <id>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get</id>
-    <updated>2026-12-23T20:23:10.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+    <link href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"/>
+    <id>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up</id>
+    <updated>2026-12-23T18:51:10.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rule</summary>
+    <summary>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</summary>
+  </entry>
+  <entry>
+    <title>Palo Alto Networks to Buy Cybersecurity Startup Terra Security</title>
+    <link href="https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security"/>
+    <id>https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security</id>
+    <updated>2026-12-23T23:15:23.000Z</updated>
+    <author><name>The Information</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses. Founded two years ago, Terra specializes in deploying swarms of AI agents to simulate cyberattacks on companies so that they ...</summary>
+  </entry>
+  <entry>
+    <title>US and China Agree to Extend Trade Truce</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video</id>
+    <updated>2026-12-24T00:49:59.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate disagreements over tariffs. It comes as the ongoing Nvidia scandal and a move from Congress to impose new export controls threaten to inflame tensions anew. Bloomberg’s Derek Wallbank reports. (Sour</summary>
+  </entry>
+  <entry>
+    <title>SEC pressed Anthropic to adopt 'super intelligence' term in IPO filing, letter shows</title>
+    <link href="https://mlq.ai/news/sec-pressed-anthropic-to-adopt-super-intelligence-term-in-ipo-filing-letter-shows"/>
+    <id>https://mlq.ai/news/sec-pressed-anthropic-to-adopt-super-intelligence-term-in-ipo-filing-letter-shows</id>
+    <updated>2026-12-24T00:35:34.000Z</updated>
+    <author><name>GN: AI x SEC/FINRA</name></author>
+    <category term="AI FINANCE"/>
+    <summary>SEC pressed Anthropic to adopt 'super intelligence' term in IPO filing, letter shows MLQ.ai</summary>
+  </entry>
+  <entry>
+    <title>CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents</title>
+    <link href="https://arxiv.org/abs/2612.35575"/>
+    <id>https://arxiv.org/abs/2612.35575</id>
+    <updated>2026-12-23T05:00:00.000Z</updated>
+    <author><name>arXiv cs.LG</name></author>
+    <category term="RESEARCH"/>
+    <summary>arXiv:2612.35575v1 Announce Type: new Abstract: LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and improvement. Existing studies provide essential reso</summary>
+  </entry>
+  <entry>
+    <title>From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review</title>
+    <link href="https://arxiv.org/abs/2612.35723"/>
+    <id>https://arxiv.org/abs/2612.35723</id>
+    <updated>2026-12-23T05:00:00.000Z</updated>
+    <author><name>arXiv cs.CL</name></author>
+    <category term="RESEARCH"/>
+    <summary>arXiv:2612.35723v1 Announce Type: new Abstract: Evaluating patient-safety incident reports requires clinical reviewers to search electronic health records that often contain hundreds, and occasionally thousands, of free-text notes. While our earlier concept-search system relied on manually engineered vocabularies and d</summary>
+  </entry>
+  <entry>
+    <title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</title>
+    <link href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore"/>
+    <id>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore</id>
+    <updated>2026-12-24T01:38:04.000Z</updated>
+    <author><name>AWS ML Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.</summary>
   </entry>
 </feed>
