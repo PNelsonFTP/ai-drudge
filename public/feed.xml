@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-24T16:08:49.489Z</updated>
+  <updated>2026-12-24T17:08:52.077Z</updated>
   <entry>
     <title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
     <link href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw"/>
@@ -52,31 +52,40 @@
     <summary>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</summary>
   </entry>
   <entry>
-    <title>b13691: chat : fix union-typed tool arguments in the Muse parser (#35590)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13691"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13691</id>
-    <updated>2026-12-24T15:22:16.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>Anthropic requires Claude grant applicants to waive claims over similar independent research</title>
+    <link href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research"/>
+    <id>https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research</id>
+    <updated>2026-12-24T11:23:16.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Assisted-by: Claude Code</summary>
+    <summary>Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a re</summary>
   </entry>
   <entry>
-    <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
-    <link href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"/>
-    <id>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</id>
-    <updated>2026-12-24T11:33:09.000Z</updated>
-    <author><name>HN: AI (150+ points)</name></author>
+    <title>OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)</title>
+    <link href="https://www.techmeme.com/261224/p19"/>
+    <id>https://www.techmeme.com/261224/p19</id>
+    <updated>2026-12-24T16:10:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 587 # Comments: 359</summary>
+    <summary>Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist — First photos of the AI wedding: OpenAI's agents tie the knot at a virtual lake — OpenAI has shared the wedding pictures of its own AI agents …</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13689 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13689"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13689</id>
-    <updated>2026-12-24T13:26:11.000Z</updated>
+    <title>llama.cpp b13693 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13693"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13693</id>
+    <updated>2026-12-24T17:04:02.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>model : set n_rot for plamo2 ( #35789 ) The first layer of PLaMo 2 has no attention heads, so the loader leaves n_rot at 0, RoPE is skipped and the first decode aborts on the unused position input. Set n_rot from the head size next to the key and value lengths, and put the recurrent layer first in the test model so tha</summary>
+    <summary>webgpu : implement cpy_tensor for device-to-device copy ( #35549 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86441292 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU)</summary>
+  </entry>
+  <entry>
+    <title>b13690: ggml-webgpu : support in-place split GLU (#35727)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13690"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13690</id>
+    <updated>2026-12-24T14:57:41.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>Assisted-by: GitHub Copilot Co-authored-by: yezhengli-Mr9 16505983+yezhengli-Mr9@users.noreply.github.com</summary>
   </entry>
   <entry>
     <title>Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group</title>
@@ -88,13 +97,13 @@
     <summary>Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.</summary>
   </entry>
   <entry>
-    <title>The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs</title>
-    <link href="https://arxiv.org/abs/2612.37840"/>
-    <id>https://arxiv.org/abs/2612.37840</id>
-    <updated>2026-12-24T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
+    <title>MIT at COP31: Progress beyond the negotiating table</title>
+    <link href="https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"/>
+    <id>https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224</id>
+    <updated>2026-12-24T16:40:00.000Z</updated>
+    <author><name>MIT News AI</name></author>
     <category term="RESEARCH"/>
-    <summary>arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between</summary>
+    <summary>From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.</summary>
   </entry>
   <entry>
     <title>A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion</title>
@@ -104,15 +113,6 @@
     <author><name>arXiv cs.LG</name></author>
     <category term="PRODUCTS"/>
     <summary>arXiv:2612.37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambl</summary>
-  </entry>
-  <entry>
-    <title>b13690: ggml-webgpu : support in-place split GLU (#35727)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13690"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13690</id>
-    <updated>2026-12-24T14:57:41.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="HARDWARE"/>
-    <summary>Assisted-by: GitHub Copilot Co-authored-by: yezhengli-Mr9 16505983+yezhengli-Mr9@users.noreply.github.com</summary>
   </entry>
   <entry>
     <title>Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost</title>
@@ -142,13 +142,13 @@
     <summary>Prompt Injection Vulnerability Found in PewDiePie's AI Agent &quot;Odysseus,&quot; Stable Version Remains Unpatched BigGo Finance</summary>
   </entry>
   <entry>
-    <title>KFC Japan warns of data breach affecting up to 17.45 million customers</title>
-    <link href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"/>
-    <id>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers</id>
-    <updated>2026-12-24T14:00:43.000Z</updated>
-    <author><name>BleepingComputer</name></author>
+    <title>PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers</title>
+    <link href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"/>
+    <id>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</id>
+    <updated>2026-12-24T16:02:30.000Z</updated>
+    <author><name>The Hacker News</name></author>
     <category term="CYBER THREATS"/>
-    <summary>KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]</summary>
+    <summary>PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of &quot;complex AI-generated multi-step attacks&quot; that are being developed and used against </summary>
   </entry>
   <entry>
     <title>Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have &quot;substantially different creative writing styles&quot; (Pangram)</title>
@@ -187,15 +187,6 @@
     <summary>SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0. The post Spain’s Tech Investment Chief Outlines a Photonics Strategy appeared first on EE Times .</summary>
   </entry>
   <entry>
-    <title>Anthropic requires Claude grant applicants to waive claims over similar independent research</title>
-    <link href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research"/>
-    <id>https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research</id>
-    <updated>2026-12-24T11:23:16.000Z</updated>
-    <author><name>The Decoder</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a re</summary>
-  </entry>
-  <entry>
     <title>How Claude Code's creator Boris Cherny changed the way he works with his own tool</title>
     <link href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool"/>
     <id>https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool</id>
@@ -203,6 +194,24 @@
     <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
     <summary>Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny </summary>
+  </entry>
+  <entry>
+    <title>ollama v0.40.26 released</title>
+    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"/>
+    <id>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</id>
+    <updated>2026-12-24T05:32:16.000Z</updated>
+    <author><name>ollama/ollama</name></author>
+    <category term="MODEL RELEASES"/>
+    <summary>What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call </summary>
+  </entry>
+  <entry>
+    <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
+    <link href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"/>
+    <id>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</id>
+    <updated>2026-12-24T11:33:09.000Z</updated>
+    <author><name>HN: AI (150+ points)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 706 # Comments: 438</summary>
   </entry>
   <entry>
     <title>ByteDance’s Former AI Head to Leave Company</title>
@@ -214,22 +223,13 @@
     <summary>The executive who ran ByteDance’s AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company, according to three people with knowledge of the matter. Wu told staffers of his decision, citing “personal reasons,” although it hasn’t yet been announced. Earlier this month Wu was replaced as he</summary>
   </entry>
   <entry>
-    <title>Popular to-do app Things now works with ChatGPT and Claude</title>
-    <link href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"/>
-    <id>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude</id>
-    <updated>2026-12-24T15:00:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</summary>
-  </entry>
-  <entry>
-    <title>ollama v0.40.26 released</title>
-    <link href="https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"/>
-    <id>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</id>
-    <updated>2026-12-24T05:32:16.000Z</updated>
-    <author><name>ollama/ollama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call </summary>
+    <title>Anthropic (ANT) makes major IPO filing change after SEC flags Trump’s preferred AI term - why did it add ‘</title>
+    <link href="https://m.economictimes.com/world/business/anthropic-ant-makes-major-ipo-filing-change-after-sec-flags-trumps-preferred-ai-term-why-did-it-add-super-intelligence-to-its-prospectus/articleshow/137021027.cms"/>
+    <id>https://m.economictimes.com/world/business/anthropic-ant-makes-major-ipo-filing-change-after-sec-flags-trumps-preferred-ai-term-why-did-it-add-super-intelligence-to-its-prospectus/articleshow/137021027.cms</id>
+    <updated>2026-12-24T16:28:17.000Z</updated>
+    <author><name>GN: AI x SEC/FINRA</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Anthropic (ANT) makes major IPO filing change after SEC flags Trump’s preferred AI term - why did it add ‘ The Economic Times</summary>
   </entry>
   <entry>
     <title>SEC Asked Anthropic to Use Trump's 'Super Intelligence' Term in IPO Filing, and It Added the Phrase 27 Times</title>
@@ -241,13 +241,13 @@
     <summary>SEC Asked Anthropic to Use Trump's 'Super Intelligence' Term in IPO Filing, and It Added the Phrase 27 Times International Business Times Australia — Also covered by: GN: AI x SEC/FINRA, GN: AI x SEC/FINRA, GN: AI x SEC/FINRA</summary>
   </entry>
   <entry>
-    <title>Chelsea Clock Company Bets on Market For Heritage Pieces</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video</id>
-    <updated>2026-12-24T15:54:45.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>Arthur Steinert, president of Chelsea Clock at Chelsea Holdings Group, said that there is still a market for the timepieces including with the US government and military and that it is still a 'premium American gift' even in the age of smartwatches and AI. Steinert said that Chelsea Clock, which has been operating for </summary>
+    <title>The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs</title>
+    <link href="https://arxiv.org/abs/2612.37840"/>
+    <id>https://arxiv.org/abs/2612.37840</id>
+    <updated>2026-12-24T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
+    <category term="RESEARCH"/>
+    <summary>arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between</summary>
   </entry>
   <entry>
     <title>Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design</title>
