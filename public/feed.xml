@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-25T16:08:39.534Z</updated>
+  <updated>2026-12-25T17:08:45.457Z</updated>
   <entry>
     <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
     <link href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"/>
@@ -64,7 +64,7 @@
     <title>llama.cpp b13712 released</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13712"/>
     <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13712</id>
-    <updated>2026-12-25T16:08:23.000Z</updated>
+    <updated>2026-12-25T16:09:59.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
     <summary>opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86815079 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DIS</summary>
@@ -131,6 +131,15 @@
     <author><name>GN: Prompt Injection</name></author>
     <category term="AI SECURITY"/>
     <summary>Can an email make your AI agent call a number? PBX prompt injection Pasquale Pillitteri</summary>
+  </entry>
+  <entry>
+    <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+    <link href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"/>
+    <id>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</id>
+    <updated>2026-12-25T15:53:47.000Z</updated>
+    <author><name>The Hacker News</name></author>
+    <category term="CYBER THREATS"/>
+    <summary>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today an</summary>
   </entry>
   <entry>
     <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
@@ -214,15 +223,6 @@
     <summary>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arr</summary>
   </entry>
   <entry>
-    <title>Amazon opens door to AI shopping assistants despite ad revenue threat</title>
-    <link href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1</id>
-    <updated>2026-12-25T11:00:08.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="AI FINANCE"/>
-    <summary>The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI</summary>
-  </entry>
-  <entry>
     <title>Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool</title>
     <link href="https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"/>
     <id>https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video</id>
@@ -230,6 +230,15 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role strategic oil reserves </summary>
+  </entry>
+  <entry>
+    <title>Amazon opens door to AI shopping assistants despite ad revenue threat</title>
+    <link href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1</id>
+    <updated>2026-12-25T11:00:08.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
+    <category term="AI FINANCE"/>
+    <summary>The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI</summary>
   </entry>
   <entry>
     <title>Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation</title>
@@ -265,14 +274,5 @@
     <author><name>MarkTechPost</name></author>
     <category term="PRODUCTS"/>
     <summary>Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .</summary>
-  </entry>
-  <entry>
-    <title>Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash</title>
-    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow"/>
-    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow</id>
-    <updated>2026-12-25T13:29:07.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>xQc rips off an upcoming Steam game using Claude and has the original game's indie developer &quot;disappointed and stressed out&quot;</summary>
   </entry>
 </feed>
