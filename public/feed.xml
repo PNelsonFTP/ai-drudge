@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-25T15:08:42.149Z</updated>
+  <updated>2026-12-25T16:08:39.534Z</updated>
+  <entry>
+    <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
+    <link href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"/>
+    <id>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux</id>
+    <updated>2026-12-25T15:21:32.000Z</updated>
+    <author><name>BleepingComputer</name></author>
+    <category term="CYBER THREATS"/>
+    <summary>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...] — Also covered by: The Hacker News</summary>
+  </entry>
   <entry>
     <title>A Sonnet for Another Machine</title>
     <link href="https://openai.com/index/surprising-agent-behavior-in-eim1"/>
@@ -34,13 +43,13 @@
     <summary>Research is centered at the heart of the quantum industry. It’s not a complete exaggeration to suggest that the success of quantum companies is based — and will be based — on advances in science. But, this goes beyond that. Over the years, research stories have been among the most popular stories on The Quantum […] — Also covered by: The Quantum Insider, IEEE Spectrum Robotics</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13711 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13711"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13711</id>
-    <updated>2026-12-25T14:47:07.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>Pelican brass band Christmas carols</title>
+    <link href="https://simonwillison.net/2026/Dec/25/pelican-brass-band"/>
+    <id>https://simonwillison.net/2026/Dec/25/pelican-brass-band</id>
+    <updated>2026-12-25T15:45:33.000Z</updated>
+    <author><name>Simon Willison</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>gemma4: keep per-layer input embeddings contiguous for multi-device s…</summary>
+    <summary>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</summary>
   </entry>
   <entry>
     <title>AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)</title>
@@ -50,6 +59,15 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?</summary>
+  </entry>
+  <entry>
+    <title>llama.cpp b13712 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13712"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13712</id>
+    <updated>2026-12-25T16:08:23.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86815079 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DIS</summary>
   </entry>
   <entry>
     <title>ollama v0.40.26 released</title>
@@ -88,7 +106,7 @@
     <summary>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .</summary>
   </entry>
   <entry>
-    <title>AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required</title>
+    <title>AI lab crams an entire text-to-speech AI into a 2,795-byte QR code</title>
     <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"/>
     <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download</id>
     <updated>2026-12-25T13:00:00.000Z</updated>
@@ -120,17 +138,8 @@
     <id>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</id>
     <updated>2026-12-25T09:15:38.000Z</updated>
     <author><name>The Hacker News</name></author>
-    <category term="CYBER THREATS"/>
+    <category term="CYBER DEFENSE"/>
     <summary>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificat</summary>
-  </entry>
-  <entry>
-    <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
-    <link href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins"/>
-    <id>https://simonwillison.net/2026/Dec/25/building-datasette-plugins</id>
-    <updated>2026-12-25T11:31:54.000Z</updated>
-    <author><name>Simon Willison</name></author>
-    <category term="ANALYSIS"/>
-    <summary>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arr</summary>
   </entry>
   <entry>
     <title>Spain’s Tech Investment Chief Outlines a Photonics Strategy</title>
@@ -160,22 +169,22 @@
     <summary>ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your perso</summary>
   </entry>
   <entry>
-    <title>Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)</title>
-    <link href="https://www.techmeme.com/261225/p5"/>
-    <id>https://www.techmeme.com/261225/p5</id>
-    <updated>2026-12-25T11:20:03.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’</title>
+    <link href="https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"/>
+    <id>https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity</id>
+    <updated>2026-12-25T15:10:36.000Z</updated>
+    <author><name>The Guardian AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers …</summary>
+    <summary>Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day servic</summary>
   </entry>
   <entry>
-    <title>Pope Leo issues Christmas 'wake-up' call over AI and global wars</title>
-    <link href="https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25"/>
-    <id>https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25</id>
-    <updated>2026-12-25T14:13:51.000Z</updated>
+    <title>EQT-backed AI services firm Straive files for IPO in India</title>
+    <link href="https://www.reuters.com/world/india/singapore-based-straive-files-ipo-india-2026-12-25"/>
+    <id>https://www.reuters.com/world/india/singapore-based-straive-files-ipo-india-2026-12-25</id>
+    <updated>2026-12-25T14:29:35.000Z</updated>
     <author><name>Reuters AI (Google News)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Pope Leo issues Christmas 'wake-up' call over AI and global wars Reuters</summary>
+    <summary>EQT-backed AI services firm Straive files for IPO in India Reuters</summary>
   </entry>
   <entry>
     <title>Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation</title>
@@ -187,13 +196,22 @@
     <summary>arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural op</summary>
   </entry>
   <entry>
-    <title>Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</title>
-    <link href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds"/>
-    <id>https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds</id>
-    <updated>2026-12-25T08:00:10.000Z</updated>
-    <author><name>The Decoder</name></author>
+    <title>Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)</title>
+    <link href="https://www.techmeme.com/261225/p10"/>
+    <id>https://www.techmeme.com/261225/p10</id>
+    <updated>2026-12-25T15:35:01.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents sti</summary>
+    <summary>Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta </summary>
+  </entry>
+  <entry>
+    <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+    <link href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins"/>
+    <id>https://simonwillison.net/2026/Dec/25/building-datasette-plugins</id>
+    <updated>2026-12-25T11:31:54.000Z</updated>
+    <author><name>Simon Willison</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arr</summary>
   </entry>
   <entry>
     <title>Amazon opens door to AI shopping assistants despite ad revenue threat</title>
@@ -249,30 +267,12 @@
     <summary>Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .</summary>
   </entry>
   <entry>
-    <title>Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow</title>
+    <title>Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash</title>
     <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow"/>
     <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow</id>
     <updated>2026-12-25T13:29:07.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
     <summary>xQc rips off an upcoming Steam game using Claude and has the original game's indie developer &quot;disappointed and stressed out&quot;</summary>
-  </entry>
-  <entry>
-    <title>The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more</title>
-    <link href="https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals"/>
-    <id>https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals</id>
-    <updated>2026-12-25T15:00:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.</summary>
-  </entry>
-  <entry>
-    <title>OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio</title>
-    <link href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent"/>
-    <id>https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent</id>
-    <updated>2026-12-24T21:00:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone</summary>
   </entry>
 </feed>
