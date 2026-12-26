@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-26T22:08:46.780Z</updated>
+  <updated>2026-12-26T23:09:04.071Z</updated>
   <entry>
     <title>Power-Hungry Data Centers Welcome Analog Chips in 2027</title>
     <link href="https://spectrum.ieee.org/analog-ai-chips"/>
@@ -52,22 +52,22 @@
     <summary>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13723 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13723"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13723</id>
-    <updated>2026-12-26T18:55:49.000Z</updated>
+    <title>llama.cpp b13724 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13724"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13724</id>
+    <updated>2026-12-26T23:03:29.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>vulkan: use one subgroup reduction per token in GATED_DELTA_NET ( #35618 ) The state update of a token is s' = g s + k delta, where delta needs sum(g s k), and the attention output is sum(q s'). The shader reduced the two sums one after the other. Since sum(q s') = sum(g s q) + delta sum(k q), all sums can go through o</summary>
+    <summary>sycl: use DPAS for F16 KV decode on Xe2 at head size 128 ( #35447 )</summary>
   </entry>
   <entry>
-    <title>crewAI v1.15.55 released</title>
-    <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.55"/>
-    <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.55</id>
-    <updated>2026-12-26T22:01:52.000Z</updated>
-    <author><name>crewAIInc/crewAI</name></author>
+    <title>langchain v1.9.7 released</title>
+    <link href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"/>
+    <id>https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7</id>
+    <updated>2026-12-26T22:43:12.000Z</updated>
+    <author><name>langchain-ai/langchain</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>What's Changed Features Add XLSXSearchTool for semantic search over Excel files Implement reasoning_effort for GPT-6 Luna when it uses tools Strengthen the standalone kickoff loop for agents Allow agents to read the files of an always-on skill Export spans with CrewAI's own OTLP encoder Replace the MCP SDK with CrewAI'</summary>
+    <summary>Changes since langchain-core==1.9.6 release(core): 1.9.7 ( #42663 ) fix(core): default to empty properties in BaseTool.args ( #39916 ) chore(core): add OverRide annotations ( #42582 ) chore(core): bump mypy to 2.5 ( #42538 )</summary>
   </entry>
   <entry>
     <title>More Than Dozen Air Force Tankers Land in Florida: Miami Herald</title>
@@ -95,6 +95,15 @@
     <author><name>GitHub Copilot Changelog</name></author>
     <category term="PRODUCTS"/>
     <summary>This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .</summary>
+  </entry>
+  <entry>
+    <title>Dell Pro 7 Rechargeable Compact Keyboard &amp; Mouse Quick Look</title>
+    <link href="https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look"/>
+    <id>https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look</id>
+    <updated>2026-12-26T15:34:48.000Z</updated>
+    <author><name>ServeTheHome</name></author>
+    <category term="HARDWARE"/>
+    <summary>Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals The post Dell Pro 7 Rechargeable Compact Keyboard &amp; Mouse Quick Look appeared first on ServeTheHome .</summary>
   </entry>
   <entry>
     <title>AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)</title>
@@ -193,7 +202,7 @@
     <updated>2026-12-26T16:19:19.000Z</updated>
     <author><name>HN: AI (150+ points)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 598 # Comments: 244</summary>
+    <summary>Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 656 # Comments: 267</summary>
   </entry>
   <entry>
     <title>ollama v0.40.26 released</title>
@@ -205,6 +214,15 @@
     <summary>What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #2073</summary>
   </entry>
   <entry>
+    <title>crewAI v1.15.55 released</title>
+    <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.55"/>
+    <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.55</id>
+    <updated>2026-12-26T22:01:52.000Z</updated>
+    <author><name>crewAIInc/crewAI</name></author>
+    <category term="AGENTS &amp; TOOLS"/>
+    <summary>What's Changed Features Add XLSXSearchTool for semantic search over Excel files Implement reasoning_effort for GPT-6 Luna when it uses tools Strengthen the standalone kickoff loop for agents Allow agents to read the files of an always-on skill Export spans with CrewAI's own OTLP encoder Replace the MCP SDK with CrewAI'</summary>
+  </entry>
+  <entry>
     <title>Netflix at QCon AI NY 2026: One Infrastructure, Every Model</title>
     <link href="https://www.infoq.com/news/2026/12/netflix-ml-inference-platform"/>
     <id>https://www.infoq.com/news/2026/12/netflix-ml-inference-platform</id>
@@ -212,15 +230,6 @@
     <author><name>InfoQ AI/ML</name></author>
     <category term="AGENTS &amp; TOOLS"/>
     <summary>At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kube</summary>
-  </entry>
-  <entry>
-    <title>Amazon in Talks With Meta, OpenAI on Agent Access, Report Says</title>
-    <link href="https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says"/>
-    <id>https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says</id>
-    <updated>2026-12-26T14:04:12.000Z</updated>
-    <author><name>The Information</name></author>
-    <category term="AGENTS &amp; TOOLS"/>
-    <summary>Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday. The report follows Amazon’s partnership with Instinct , an independent AI agent, last week. That partnership lets ...</summary>
   </entry>
   <entry>
     <title>Russian LNG Rushes to Make It to EU Before Looming Import Ban</title>
@@ -266,14 +275,5 @@
     <author><name>WSJ Tech</name></author>
     <category term="PRODUCTS"/>
     <summary>Plus, North Korean hackers used American AI to steal faces, files and crypto, and the year ahead in cars looks stranger than you might think.</summary>
-  </entry>
-  <entry>
-    <title>Automations cron trigger and more in Copilot for JetBrains</title>
-    <link href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains"/>
-    <id>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains</id>
-    <updated>2026-12-24T19:35:18.000Z</updated>
-    <author><name>GitHub Copilot Changelog</name></author>
-    <category term="PRODUCTS"/>
-    <summary>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .</summary>
   </entry>
 </feed>
