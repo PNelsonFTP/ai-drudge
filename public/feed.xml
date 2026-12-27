@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-27T17:31:07.792Z</updated>
+  <updated>2026-12-27T18:08:42.974Z</updated>
   <entry>
     <title>Power-Hungry Data Centers Welcome Analog Chips in 2027</title>
     <link href="https://spectrum.ieee.org/analog-ai-chips"/>
@@ -51,13 +51,13 @@
     <summary>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13733 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13733"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13733</id>
-    <updated>2026-12-27T15:01:05.000Z</updated>
+    <title>llama.cpp b13735 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13735"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13735</id>
+    <updated>2026-12-27T18:07:07.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>llama : opt-in BF16 activations ( --act-type bf16 ) ( #33975 ) llama : build the reserve graph in graph_build_reserve, without the scheduler llama : add type_act for BF16 activations, used for llama when the devices support it llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 common : a</summary>
+    <summary>sampling: take top-k candidates straight from the logits when possible ( #32458 ) sampling: take top-k candidates straight from the logits when possible sampling: pass k to set_logits at both call sites sampling: keep tied logits on the top-k fast path gemma-3-270m logits rounded to f16, k = 40: 486 -&gt; 105 us per posit</summary>
   </entry>
   <entry>
     <title>Endings and Beginnings</title>
@@ -96,22 +96,13 @@
     <summary>This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .</summary>
   </entry>
   <entry>
-    <title>Asus server motherboard ditches onboard PCIe slots entirely for copper cables</title>
-    <link href="https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"/>
-    <id>https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead</id>
-    <updated>2026-12-27T15:20:00.000Z</updated>
+    <title>Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser</title>
+    <link href="https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync"/>
+    <id>https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync</id>
+    <updated>2026-12-27T17:58:07.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</title>
-    <link href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference"/>
-    <id>https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference</id>
-    <updated>2026-12-26T10:00:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference imple</summary>
+    <summary>Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich lighting and animations. It supports annotations, multi-device syncing, and works offline without an account. Users can also self-host Bookworm, though the official web-based version stores data in the browser, not in a serv</summary>
   </entry>
   <entry>
     <title>Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)</title>
@@ -204,13 +195,13 @@
     <summary>Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy — Preventing the use of Gemini for breaking widely used cryptographic schemes — Modern cryptography underpins the security of the internet …</summary>
   </entry>
   <entry>
-    <title>b13734: CUDA: workaround for unroll bug in nvcc &lt;= 12.6 (#36042)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13734"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13734</id>
-    <updated>2026-12-27T13:49:43.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0</title>
+    <link href="https://github.com/MuhammadSadiyev/zllm"/>
+    <id>https://github.com/MuhammadSadiyev/zllm</id>
+    <updated>2026-12-26T20:11:08.000Z</updated>
+    <author><name>HN: local LLM</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>On CUDA &lt;= 12.6 (fixed in CUDA 12.8), cudafe++ drops #pragma unroll on a loop when it immediately follows a discarded last branch of an if constexpr. Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda.</summary>
+    <summary>Article URL: https://github.com/MuhammadSadiyev/zllm Comments URL: https://news.ycombinator.com/item?id=51066020 Points: 28 # Comments: 3</summary>
   </entry>
   <entry>
     <title>ollama v0.40.26 released</title>
@@ -274,5 +265,14 @@
     <author><name>MarkTechPost</name></author>
     <category term="RESEARCH"/>
     <summary>We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .</summary>
+  </entry>
+  <entry>
+    <title>Auto Routing is now available on AI Gateway</title>
+    <link href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"/>
+    <id>https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway</id>
+    <updated>2026-12-26T23:44:00.000Z</updated>
+    <author><name>Vercel Blog</name></author>
+    <category term="PRODUCTS"/>
+    <summary>Also covered by: Vercel Blog</summary>
   </entry>
 </feed>
