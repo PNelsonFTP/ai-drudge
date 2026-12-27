@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-27T13:33:25.209Z</updated>
+  <updated>2026-12-27T14:08:36.138Z</updated>
   <entry>
     <title>Power-Hungry Data Centers Welcome Analog Chips in 2027</title>
     <link href="https://spectrum.ieee.org/analog-ai-chips"/>
@@ -106,13 +106,13 @@
     <summary>Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a tur</summary>
   </entry>
   <entry>
-    <title>Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</title>
-    <link href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference"/>
-    <id>https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference</id>
-    <updated>2026-12-26T10:00:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
+    <title>zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0</title>
+    <link href="https://github.com/MuhammadSadiyev/zllm"/>
+    <id>https://github.com/MuhammadSadiyev/zllm</id>
+    <updated>2026-12-26T20:11:08.000Z</updated>
+    <author><name>HN: local LLM</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference imple</summary>
+    <summary>Article URL: https://github.com/MuhammadSadiyev/zllm Comments URL: https://news.ycombinator.com/item?id=51066020 Points: 27 # Comments: 2</summary>
   </entry>
   <entry>
     <title>Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox</title>
@@ -124,7 +124,7 @@
     <summary>Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox Towards Data Science</summary>
   </entry>
   <entry>
-    <title>Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs</title>
+    <title>Modders break Windows 11’s ‘unbreakable’ CPU requirement</title>
     <link href="https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus"/>
     <id>https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus</id>
     <updated>2026-12-27T12:20:00.000Z</updated>
@@ -169,6 +169,15 @@
     <summary>Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training. Designated as a national quantum computing cluster, the city's strategy focuses on &quot;Quantum Transformation&quot; (QX) across sectors like drug</summary>
   </entry>
   <entry>
+    <title>b13732: CUDA: add mul_mat kernels for skinny matrices at few columns (#36014)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13732"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13732</id>
+    <updated>2026-12-27T13:40:23.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="GITHUB REPOS"/>
+    <summary>CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than SMs. gemv16: one src1 column with BF16 w</summary>
+  </entry>
+  <entry>
     <title>Tencent's Hy World 3 turns text or images into editable 3D worlds</title>
     <link href="https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds"/>
     <id>https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds</id>
@@ -187,6 +196,15 @@
     <summary>In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pa</summary>
   </entry>
   <entry>
+    <title>Can we just not? A manifesto on defeating the AI apocalypse with laziness</title>
+    <link href="https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"/>
+    <id>https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not</id>
+    <updated>2026-12-27T14:00:53.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-bog</summary>
+  </entry>
+  <entry>
     <title>ollama v0.40.26 released</title>
     <link href="https://github.com/ollama/ollama/releases/tag/v0.40.26"/>
     <id>https://github.com/ollama/ollama/releases/tag/v0.40.26</id>
@@ -194,15 +212,6 @@
     <author><name>ollama/ollama</name></author>
     <category term="LOCAL MODELS"/>
     <summary>What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #2073</summary>
-  </entry>
-  <entry>
-    <title>Private from whom? Writing the guest list for a self-hosted LLM</title>
-    <link href="https://medium.com/@ashutosh_veriprajna/private-from-whom-writing-the-guest-list-for-a-self-hosted-llm-e76b3cbe5f97"/>
-    <id>https://medium.com/@ashutosh_veriprajna/private-from-whom-writing-the-guest-list-for-a-self-hosted-llm-e76b3cbe5f97</id>
-    <updated>2026-12-26T14:03:12.000Z</updated>
-    <author><name>GN: Prompt Injection</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>Private from whom? Writing the guest list for a self-hosted LLM Medium</summary>
   </entry>
   <entry>
     <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
@@ -259,21 +268,12 @@
     <summary>Plus, North Korean hackers used American AI to steal faces, files and crypto, and the year ahead in cars looks stranger than you might think.</summary>
   </entry>
   <entry>
-    <title>Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety</title>
-    <link href="https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety"/>
-    <id>https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety</id>
-    <updated>2026-12-27T13:12:08.000Z</updated>
+    <title>Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers</title>
+    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"/>
+    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers</id>
+    <updated>2026-12-27T14:00:00.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.</summary>
-  </entry>
-  <entry>
-    <title>Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99</title>
-    <link href="https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99"/>
-    <id>https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99</id>
-    <updated>2026-12-27T13:00:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.</summary>
+    <summary>Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.</summary>
   </entry>
 </feed>
