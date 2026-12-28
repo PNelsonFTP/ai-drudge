@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2026-12-28T22:08:43.420Z</updated>
+  <updated>2026-12-28T22:38:33.886Z</updated>
   <entry>
     <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
     <link href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"/>
@@ -65,8 +65,8 @@
     <link href="https://spectrum.ieee.org/analog-ai-chips"/>
     <id>https://spectrum.ieee.org/analog-ai-chips</id>
     <updated>2026-12-26T15:00:02.000Z</updated>
-    <author><name>IEEE Spectrum Semiconductors</name></author>
-    <category term="HARDWARE"/>
+    <author><name>IEEE Spectrum AI</name></author>
+    <category term="INDUSTRY NEWS"/>
     <summary>In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It</summary>
   </entry>
   <entry>
@@ -88,13 +88,13 @@
     <summary>Lava : An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates — Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting organizations worldwide …</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13762 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13762"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13762</id>
-    <updated>2026-12-28T22:06:19.000Z</updated>
+    <title>llama.cpp b13773 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13773"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13773</id>
+    <updated>2026-12-28T22:37:44.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>model: Support MiniCPM-o 5.5 (text and vision) ( #35686 ) gguf-py : add MiniCPM-o 5.5 tensor names and projector type Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : add MiniCPM-o 5.5 text and vision converters Signed-off-by: geo-ghost geo_ghost@icloud.com mtmd : add MiniCPM-o 5.5 vision support Signed-off-b</summary>
+    <summary>vulkan: run ARGMAX as TOP_K with k = 1 ( #35992 ) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader c</summary>
   </entry>
   <entry>
     <title>Vague prompts are holding your AI coding agent back, new benchmark shows</title>
@@ -122,15 +122,6 @@
     <author><name>AWS ML Blog</name></author>
     <category term="PRODUCTS"/>
     <summary>Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your fi</summary>
-  </entry>
-  <entry>
-    <title>b13773: vulkan: run ARGMAX as TOP_K with k = 1 (#35992)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13773"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13773</id>
-    <updated>2026-12-28T21:49:47.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="HARDWARE"/>
-    <summary>vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test-backend-ops perf -o ARGMAX, us: | size </summary>
   </entry>
   <entry>
     <title>Unitree Open-Sources Pen Spinning for Its $6,500 Robot Hand, Trained With SuperMimic</title>
@@ -187,13 +178,13 @@
     <summary>From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smashed this year.</summary>
   </entry>
   <entry>
-    <title>Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney</title>
-    <link href="https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026"/>
-    <id>https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026</id>
-    <updated>2026-12-28T14:00:23.000Z</updated>
-    <author><name>The Guardian AI</name></author>
+    <title>What Is a Token Factory? How It Works, Costs and Limits</title>
+    <link href="https://www.marktechpost.com/2026/12/28/what-is-a-token-factory"/>
+    <id>https://www.marktechpost.com/2026/12/28/what-is-a-token-factory</id>
+    <updated>2026-12-28T21:47:17.000Z</updated>
+    <author><name>MarkTechPost</name></author>
     <category term="ANALYSIS"/>
-    <summary>The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constan</summary>
+    <summary>A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Co — Also covered by: MarkTechPost</summary>
   </entry>
   <entry>
     <title>1X CEO Posts Photo of a Giant Christmas Present as NEO Update Nears</title>
@@ -223,6 +214,15 @@
     <summary>Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]</summary>
   </entry>
   <entry>
+    <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+    <link href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"/>
+    <id>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch</id>
+    <updated>2026-12-28T22:30:28.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</summary>
+  </entry>
+  <entry>
     <title>Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)</title>
     <link href="https://www.techmeme.com/261228/p19"/>
     <id>https://www.techmeme.com/261228/p19</id>
@@ -230,15 +230,6 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Politico : Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress — Silicon Valley-backed defense tech companies expected to cash out under the Trump administration.</summary>
-  </entry>
-  <entry>
-    <title>Can a word-guessing game keep AI under control?</title>
-    <link href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"/>
-    <id>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots</id>
-    <updated>2026-12-28T21:27:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.</summary>
   </entry>
   <entry>
     <title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
@@ -275,5 +266,14 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years to come. (Source: Bloomberg)</summary>
+  </entry>
+  <entry>
+    <title>Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term</id>
+    <updated>2026-12-28T20:21:17.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.</summary>
   </entry>
 </feed>
