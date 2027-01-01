@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2027-01-01T21:08:34.879Z</updated>
-  <entry>
-    <title>2027 Predictions</title>
-    <link href="https://www.lesswrong.com/posts/WwCJBiyEqQ8PJWvTy/2027-predictions"/>
-    <id>https://www.lesswrong.com/posts/WwCJBiyEqQ8PJWvTy/2027-predictions</id>
-    <updated>2027-01-01T18:41:40.000Z</updated>
-    <author><name>LessWrong</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Month by month guesses about some key AI related events in 2027. Jan: OpenAI, Anthropic and Google are all capable of internally releasing a major new model iteration roughly every 4 weeks. The public however doesn’t get new things anywhere near this fast. We get more incremental releases. Many of these models never en — Also covered by: The Information</summary>
-  </entry>
+  <updated>2027-01-01T22:08:54.456Z</updated>
   <entry>
     <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
     <link href="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"/>
@@ -25,13 +16,13 @@
     <summary>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</summary>
   </entry>
   <entry>
-    <title>b13894: CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13894"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13894</id>
-    <updated>2027-01-01T19:41:06.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
+    <title>SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</title>
+    <link href="https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic"/>
+    <id>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic</id>
+    <updated>2027-01-01T16:01:51.000Z</updated>
+    <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comment in ggml_cuda_load_mxfp4_block use __ldg for the five aligned 32-bit weight loads Assisted-by: Gemini 4 Ne</summary>
+    <summary>Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on T</summary>
   </entry>
   <entry>
     <title>US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)</title>
@@ -41,6 +32,15 @@
     <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our training pipeline since we released the Tri</summary>
+  </entry>
+  <entry>
+    <title>llama.cpp b13895 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13895"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13895</id>
+    <updated>2027-01-01T21:57:01.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>chat : pass add_generation_prompt to Jinja when false ( #36520 ) chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex tests : remove Co-authored-by: Alde Rojas hello@alde.dev Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89904142 macOS/iOS: macOS </summary>
   </entry>
   <entry>
     <title>Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</title>
@@ -160,31 +160,22 @@
     <summary>In December 2026, Canton Network and Zcash became the first major blockchain networks to activate post-quantum digital signatures on their mainnets to defend against future quantum computing threats. Canton integrated NIST-standardized ML-DSA-65 keys via a Logical Synchronizer Upgrade, while Zcash introduced custom Bon</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13893 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13893"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13893</id>
-    <updated>2027-01-01T19:04:22.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>jinja : unify string default filter with default_value ( #36493 ) Replace the duplicate string default handler with default_value so keyword arguments and undefined fallbacks work on strings too, and validate kwargs. Assisted-by: Gemini Hydrogen Website: https://llama.app Attestations: https://github.com/ggml-org/llama</summary>
-  </entry>
-  <entry>
-    <title>SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</title>
-    <link href="https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic"/>
-    <id>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic</id>
-    <updated>2027-01-01T16:01:51.000Z</updated>
+    <title>Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training</title>
+    <link href="https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training"/>
+    <id>https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training</id>
+    <updated>2027-01-01T14:58:32.000Z</updated>
     <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on T</summary>
+    <summary>The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI</summary>
   </entry>
   <entry>
-    <title>Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)</title>
-    <link href="https://www.techmeme.com/270101/p10"/>
-    <id>https://www.techmeme.com/270101/p10</id>
-    <updated>2027-01-01T17:35:01.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>Silicon Valley's obsession with AI looks a lot like religion (2024)</title>
+    <link href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion"/>
+    <id>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion</id>
+    <updated>2027-01-01T15:04:49.000Z</updated>
+    <author><name>HN: AI (150+ points)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Claude Support : Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases — We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and </summary>
+    <summary>Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 415 # Comments: 355</summary>
   </entry>
   <entry>
     <title>Pewdiepie's Finetune Published</title>
@@ -193,7 +184,16 @@
     <updated>2027-01-01T18:55:46.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by General_Effort to localllama 3 points | 0 comments https://huggingface.co/pewdsiepie/Ajax-9B Despite the spelling, it’s legit. Confirmation by link via the Youtube channel: www.youtube.com/watch?v=49tQU4oochw</summary>
+    <summary>submitted by General_Effort to localllama 2 points | 0 comments https://huggingface.co/pewdsiepie/Ajax-9B Despite the spelling, it’s legit. Confirmation by link via the Youtube channel: www.youtube.com/watch?v=49tQU4oochw</summary>
+  </entry>
+  <entry>
+    <title>Mistral 5 Nano on six RTX 2080 Ti - five cards averaged 13% utilization each and drew 67% of the power</title>
+    <link href="https://sh.itjust.works/post/72466615"/>
+    <id>https://sh.itjust.works/post/72466615</id>
+    <updated>2027-01-01T12:41:29.000Z</updated>
+    <author><name>Lemmy c/localllama</name></author>
+    <category term="LOCAL MODELS"/>
+    <summary>submitted by mddb to localllama 6 points | 0 comments GPU 0 averaged 91% utilization and drew 176 W. The five other cards drew 355 W between them. That’s two thirds of the GPU power going to the cards that looked almost idle. The cards were modified to 22 GB each. NInfer spread the experts across all six. I averaged nv</summary>
   </entry>
   <entry>
     <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
@@ -205,13 +205,13 @@
     <summary>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cyberse</summary>
   </entry>
   <entry>
-    <title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
-    <link href="https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition"/>
-    <id>https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</id>
-    <updated>2027-01-01T15:00:23.000Z</updated>
-    <author><name>The Guardian AI</name></author>
+    <title>Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</title>
+    <link href="https://arxiv.org/abs/2612.49295"/>
+    <id>https://arxiv.org/abs/2612.49295</id>
+    <updated>2027-01-01T05:00:00.000Z</updated>
+    <author><name>arXiv cs.AI</name></author>
     <category term="AGENTS &amp; TOOLS"/>
-    <summary>A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless</summary>
+    <summary>arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compare</summary>
   </entry>
   <entry>
     <title>Ghana Picks Chinese Firm to Build $3 Billion Expressway</title>
@@ -221,15 +221,6 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
     <summary>Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.</summary>
-  </entry>
-  <entry>
-    <title>Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</title>
-    <link href="https://arxiv.org/abs/2612.49295"/>
-    <id>https://arxiv.org/abs/2612.49295</id>
-    <updated>2027-01-01T05:00:00.000Z</updated>
-    <author><name>arXiv cs.AI</name></author>
-    <category term="RESEARCH"/>
-    <summary>arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compare</summary>
   </entry>
   <entry>
     <title>Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs</title>
@@ -258,21 +249,30 @@
     <summary>The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.</summary>
   </entry>
   <entry>
-    <title>AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192</title>
-    <link href="https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"/>
-    <id>https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192</id>
-    <updated>2027-01-01T19:10:18.000Z</updated>
+    <title>Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon</title>
+    <link href="https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide"/>
+    <id>https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide</id>
+    <updated>2027-01-01T21:43:18.000Z</updated>
     <author><name>Tom's Hardware</name></author>
     <category term="HARDWARE"/>
-    <summary>AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.</summary>
+    <summary>With a 43% price drop, it's hard to say no to this enormous Samsung display.</summary>
   </entry>
   <entry>
-    <title>unkernel</title>
-    <link href="https://simonwillison.net/2026/Dec/31/unkernel"/>
-    <id>https://simonwillison.net/2026/Dec/31/unkernel</id>
-    <updated>2026-12-31T23:47:39.000Z</updated>
-    <author><name>Simon Willison</name></author>
+    <title>2026 in AI predictions</title>
+    <link href="https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"/>
+    <id>https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions</id>
+    <updated>2027-01-01T21:50:52.000Z</updated>
+    <author><name>LessWrong</name></author>
     <category term="OPEN SOURCE"/>
-    <summary>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire</summary>
+    <summary>Past years — 2023 , 2024 , 2025 I continue a yearly tradition of assessing predictions made about a year, and recording predictions made in that year. The predictions are a convenience sample. As an example, on September 12, 2027, I’m supposed to check whether you can still download frontier open source models; Andrew </summary>
+  </entry>
+  <entry>
+    <title>Prompt Injection Hijacks Amazon’s Health AI: 58 Internal Tools Exposed Without Exploits + Video</title>
+    <link href="https://t.co/LVS6j6jiDD"/>
+    <id>https://t.co/LVS6j6jiDD</id>
+    <updated>2027-01-01T09:45:51.000Z</updated>
+    <author><name>GN: Prompt Injection</name></author>
+    <category term="AI SECURITY"/>
+    <summary>Prompt Injection Hijacks Amazon’s Health AI: 58 Internal Tools Exposed Without Exploits + Video Howl.Link</summary>
   </entry>
 </feed>
