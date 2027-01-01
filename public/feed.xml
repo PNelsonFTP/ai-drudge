@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2027-01-01T14:08:48.325Z</updated>
+  <updated>2027-01-01T15:08:43.029Z</updated>
   <entry>
     <title>The Odd Lots 2026 AMA Episode</title>
     <link href="https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode"/>
@@ -14,15 +14,6 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Joe and Tracy answer listener questions. — Also covered by: Bloomberg Tech</summary>
-  </entry>
-  <entry>
-    <title>2026’s biggest power play</title>
-    <link href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"/>
-    <id>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</id>
-    <updated>2026-12-31T12:00:00.000Z</updated>
-    <author><name>The Verge AI</name></author>
-    <category term="MODEL RELEASES"/>
-    <summary>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […] — Also covered by: Google AI Blog</summary>
   </entry>
   <entry>
     <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
@@ -43,31 +34,22 @@
     <summary>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</summary>
   </entry>
   <entry>
-    <title>b13883: vulkan : use more matmul split-k on Intel (#36411)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13883"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13883</id>
-    <updated>2027-01-01T12:27:54.000Z</updated>
+    <title>llama.cpp b13885 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13885"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13885</id>
+    <updated>2027-01-01T15:03:41.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>Assisted-by: Claude Opus 5.6</summary>
+    <summary>mtmd : limit audio duration in helper decode ( #36168 ) mtmd : limit audio duration in helper decode Reject audio longer than audio_max_seconds (default 600) before allocating the PCM buffer. Assisted-by: deepseek-v4.1-flash mtmd : raise default audio duration limit Assisted-by: GPT-6.3 Astra mtmd : keep audio duration</summary>
   </entry>
   <entry>
-    <title>Some US data center developers are offering cash payments and &quot;rebates&quot; to residents to back their projects, as well as hiring &quot;local liaisons&quot; to persuade them (Zehra Munir/Financial Times)</title>
-    <link href="https://www.techmeme.com/270101/p7"/>
-    <id>https://www.techmeme.com/270101/p7</id>
-    <updated>2027-01-01T14:01:22.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026</title>
+    <link href="https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit"/>
+    <id>https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit</id>
+    <updated>2027-01-01T12:00:19.000Z</updated>
+    <author><name>The Guardian AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Zehra Munir / Financial Times : Some US data center developers are offering cash payments and “rebates” to residents to back their projects, as well as hiring “local liaisons” to persuade them — Groups are increasingly offering cheques to households or bringing residents on payroll as advocates</summary>
-  </entry>
-  <entry>
-    <title>llama.cpp b13882 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13882"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13882</id>
-    <updated>2027-01-01T14:08:14.000Z</updated>
-    <author><name>ggml-org/llama.cpp</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>CUDA: multiply the Q8_1 tile scales in FP32 without MMA ( #36369 ) Since #35431 , Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so most of its precision is lost. The K-quan</summary>
+    <summary>Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, child</summary>
   </entry>
   <entry>
     <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
@@ -79,13 +61,13 @@
     <summary>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &quot;Hugging Face moment&quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cyberse</summary>
   </entry>
   <entry>
-    <title>Indonesia Launches New Export System to Boost Trade Oversight</title>
-    <link href="https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight"/>
-    <id>https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight</id>
-    <updated>2027-01-01T10:06:54.000Z</updated>
+    <title>Ghana Picks Chinese Firm to Build $3 Billion Expressway</title>
+    <link href="https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway"/>
+    <id>https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway</id>
+    <updated>2027-01-01T13:44:10.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI FINANCE"/>
-    <summary>Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.</summary>
+    <summary>Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.</summary>
   </entry>
   <entry>
     <title>Akili: Recognition of Prior Exposure Under Bounded Language Model Memory</title>
@@ -106,13 +88,13 @@
     <summary>Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.</summary>
   </entry>
   <entry>
-    <title>Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp'</title>
-    <link href="https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp"/>
-    <id>https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp</id>
-    <updated>2027-01-01T13:20:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
+    <title>Some US data center developers are offering cash payments and &quot;rebates&quot; to residents to back their projects, as well as hiring &quot;local liaisons&quot; to persuade them (Zehra Munir/Financial Times)</title>
+    <link href="https://www.techmeme.com/270101/p7"/>
+    <id>https://www.techmeme.com/270101/p7</id>
+    <updated>2027-01-01T14:01:22.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="HARDWARE"/>
-    <summary>Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds — BN254 hashing &quot;cooked, even burnt to a crisp.&quot;</summary>
+    <summary>Zehra Munir / Financial Times : Some US data center developers are offering cash payments and “rebates” to residents to back their projects, as well as hiring “local liaisons” to persuade them — Groups are increasingly offering cheques to households or bringing residents on payroll as advocates</summary>
   </entry>
   <entry>
     <title>Becoming an AI Hacker and Breaking the Frontier</title>
@@ -160,13 +142,13 @@
     <summary>Clone says its redesigned upper-body robot is hardware ready, with new muscles, valves, joints and sensors. Video shows it mirroring an operator and passing a ball between its hands.</summary>
   </entry>
   <entry>
-    <title>User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief</title>
-    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"/>
-    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief</id>
-    <updated>2027-01-01T12:40:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
+    <title>Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet</title>
+    <link href="https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet"/>
+    <id>https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet</id>
+    <updated>2026-12-31T12:14:47.000Z</updated>
+    <author><name>Quantum Computing Report</name></author>
     <category term="QUANTUM"/>
-    <summary>Fedia user QuantumEraser says they posed as an admin, then took about $960 in TRON from a spam network’s AI agents.</summary>
+    <summary>In December 2026, Canton Network and Zcash became the first major blockchain networks to activate post-quantum digital signatures on their mainnets to defend against future quantum computing threats. Canton integrated NIST-standardized ML-DSA-65 keys via a Logical Synchronizer Upgrade, while Zcash introduced custom Bon</summary>
   </entry>
   <entry>
     <title>SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</title>
@@ -178,22 +160,31 @@
     <summary>Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on T</summary>
   </entry>
   <entry>
-    <title>Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</title>
-    <link href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift"/>
-    <id>https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift</id>
-    <updated>2027-01-01T08:01:11.000Z</updated>
+    <title>Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training</title>
+    <link href="https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training"/>
+    <id>https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training</id>
+    <updated>2027-01-01T14:58:32.000Z</updated>
     <author><name>The Decoder</name></author>
     <category term="MODEL RELEASES"/>
-    <summary>The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak invol</summary>
+    <summary>The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI</summary>
   </entry>
   <entry>
-    <title>Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)</title>
-    <link href="https://www.techmeme.com/270101/p3"/>
-    <id>https://www.techmeme.com/270101/p3</id>
-    <updated>2027-01-01T06:55:04.000Z</updated>
-    <author><name>Techmeme</name></author>
+    <title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
+    <link href="https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition"/>
+    <id>https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</id>
+    <updated>2027-01-01T15:00:23.000Z</updated>
+    <author><name>The Guardian AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years — President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years …</summary>
+    <summary>A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless</summary>
+  </entry>
+  <entry>
+    <title>Inside the lobbying war over the US AI laws</title>
+    <link href="https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists"/>
+    <id>https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists</id>
+    <updated>2027-01-01T15:00:22.000Z</updated>
+    <author><name>The Guardian AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business &amp; my customers. We can’t afford it,” said one of Gav</summary>
   </entry>
   <entry>
     <title>Mistral 5 Nano on six RTX 2080 Ti - five cards averaged 13% utilization each and drew 67% of the power</title>
@@ -202,7 +193,7 @@
     <updated>2027-01-01T12:41:29.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by mddb to localllama 0 points | 0 comments GPU 0 averaged 91% utilization and drew 176 W. The five other cards drew 355 W between them. That’s two thirds of the GPU power going to the cards that looked almost idle. The cards were modified to 22 GB each. NInfer spread the experts across all six. I averaged nv</summary>
+    <summary>submitted by mddb to localllama 1 points | 0 comments GPU 0 averaged 91% utilization and drew 176 W. The five other cards drew 355 W between them. That’s two thirds of the GPU power going to the cards that looked almost idle. The cards were modified to 22 GB each. NInfer spread the experts across all six. I averaged nv</summary>
   </entry>
   <entry>
     <title>Cloud vs Local: a conversation</title>
@@ -211,7 +202,7 @@
     <updated>2027-01-01T08:09:50.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Spite_By_Design_LLC to localllama 35 points | 7 comments Local: “Turns out my car manufacturer tracks everywhere I drive. Glad I switched to my bicycle.” Cloud: “Oh yeah? That’s cool, I guess.” Local: “Yeah. Frankly, for getting around my neighbourhood, a bicycle is plenty good. I might need to borrow a ma</summary>
+    <summary>submitted by Spite_By_Design_LLC to localllama 40 points | 8 comments Local: “Turns out my car manufacturer tracks everywhere I drive. Glad I switched to my bicycle.” Cloud: “Oh yeah? That’s cool, I guess.” Local: “Yeah. Frankly, for getting around my neighbourhood, a bicycle is plenty good. I might need to borrow a ma</summary>
   </entry>
   <entry>
     <title>Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</title>
@@ -223,6 +214,15 @@
     <summary>arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compare</summary>
   </entry>
   <entry>
+    <title>Indonesia Launches New Export System to Boost Trade Oversight</title>
+    <link href="https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight"/>
+    <id>https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight</id>
+    <updated>2027-01-01T10:06:54.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI FINANCE"/>
+    <summary>Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.</summary>
+  </entry>
+  <entry>
     <title>Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs</title>
     <link href="https://arxiv.org/abs/2612.49306"/>
     <id>https://arxiv.org/abs/2612.49306</id>
@@ -230,6 +230,15 @@
     <author><name>arXiv cs.AI</name></author>
     <category term="RESEARCH"/>
     <summary>arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discoveri</summary>
+  </entry>
+  <entry>
+    <title>Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads</title>
+    <link href="https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads"/>
+    <id>https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads</id>
+    <updated>2027-01-01T14:40:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <category term="HARDWARE"/>
+    <summary>A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.</summary>
   </entry>
   <entry>
     <title>Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap</title>
@@ -248,15 +257,6 @@
     <author><name>Simon Willison</name></author>
     <category term="OPEN SOURCE"/>
     <summary>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire</summary>
-  </entry>
-  <entry>
-    <title>DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics</title>
-    <link href="https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics"/>
-    <id>https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics</id>
-    <updated>2026-12-31T19:52:00.000Z</updated>
-    <author><name>InfoQ AI/ML</name></author>
-    <category term="OPEN SOURCE"/>
-    <summary>DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio</summary>
   </entry>
   <entry>
     <title>The promise of AI in 2027</title>
