@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/ai-drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/ai-drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/ai-drudge/</id>
-  <updated>2027-01-01T12:08:58.295Z</updated>
+  <updated>2027-01-01T12:55:34.320Z</updated>
   <entry>
     <title>The Odd Lots 2026 AMA Episode</title>
     <link href="https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode"/>
@@ -52,22 +52,22 @@
     <summary>The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak invol</summary>
   </entry>
   <entry>
-    <title>‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026</title>
-    <link href="https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit"/>
-    <id>https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit</id>
-    <updated>2027-01-01T12:00:19.000Z</updated>
-    <author><name>The Guardian AI</name></author>
+    <title>Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)</title>
+    <link href="https://www.techmeme.com/270101/p3"/>
+    <id>https://www.techmeme.com/270101/p3</id>
+    <updated>2027-01-01T06:55:04.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, child</summary>
+    <summary>Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years — President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years …</summary>
   </entry>
   <entry>
-    <title>llama.cpp b13880 released</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13880"/>
-    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13880</id>
-    <updated>2027-01-01T04:22:57.000Z</updated>
+    <title>b13882: CUDA: multiply the Q8_1 tile scales in FP32 without MMA (#36369)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13882"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13882</id>
+    <updated>2027-01-01T12:27:28.000Z</updated>
     <author><name>ggml-org/llama.cpp</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Lin</summary>
+    <summary>Since #35431 , Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so most of its precision is lost. The K-quant kernels before #35431 and the MMA kernels multiply in FP32. Multi</summary>
   </entry>
   <entry>
     <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
@@ -106,6 +106,15 @@
     <summary>Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.</summary>
   </entry>
   <entry>
+    <title>llama.cpp b13880 released</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13880"/>
+    <id>https://github.com/ggml-org/llama.cpp/releases/tag/b13880</id>
+    <updated>2027-01-01T04:22:57.000Z</updated>
+    <author><name>ggml-org/llama.cpp</name></author>
+    <category term="HARDWARE"/>
+    <summary>opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Lin</summary>
+  </entry>
+  <entry>
     <title>Becoming an AI Hacker and Breaking the Frontier</title>
     <link href="https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"/>
     <id>https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier</id>
@@ -124,13 +133,13 @@
     <summary>Anthropic has confirmed that it &quot;unintentionally&quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. &quot;We recently discovered that we unintentionally sent chat, project, and artifact titles to Sif</summary>
   </entry>
   <entry>
-    <title>Nearly 190 new unicorns were minted in 2026 — here they are</title>
-    <link href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are"/>
-    <id>https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are</id>
-    <updated>2026-12-31T16:00:00.000Z</updated>
-    <author><name>TechCrunch Startups</name></author>
+    <title>Indian Companies Raise $33.9 Billion Under RBI’s Swap Window</title>
+    <link href="https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window"/>
+    <id>https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window</id>
+    <updated>2027-01-01T12:04:56.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="FUNDING &amp; DEALS"/>
-    <summary>In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.</summary>
+    <summary>Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.</summary>
   </entry>
   <entry>
     <title>Grok 5 and River-1-Base</title>
@@ -151,13 +160,13 @@
     <summary>Tesla has shown Optimus Gen 3 for the first time, in a video of robots playing soccer, carrying a sofa and sorting groceries. It says everything is autonomous, but gives no specs, price or delivery date.</summary>
   </entry>
   <entry>
-    <title>Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet</title>
-    <link href="https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet"/>
-    <id>https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet</id>
-    <updated>2026-12-31T12:14:47.000Z</updated>
-    <author><name>Quantum Computing Report</name></author>
+    <title>User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief</title>
+    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief"/>
+    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief</id>
+    <updated>2027-01-01T12:40:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
     <category term="QUANTUM"/>
-    <summary>In December 2026, Canton Network and Zcash became the first major blockchain networks to activate post-quantum digital signatures on their mainnets to defend against future quantum computing threats. Canton integrated NIST-standardized ML-DSA-65 keys via a Logical Synchronizer Upgrade, while Zcash introduced custom Bon</summary>
+    <summary>Fedia user QuantumEraser says they posed as an admin, then took about $960 in TRON from a spam network’s AI agents.</summary>
   </entry>
   <entry>
     <title>OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs</title>
@@ -169,40 +178,31 @@
     <summary>OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, t</summary>
   </entry>
   <entry>
-    <title>Secondhand electronics marketplaces boomed in 2026 as device prices soared</title>
-    <link href="https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics"/>
-    <id>https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics</id>
-    <updated>2027-01-01T11:00:17.000Z</updated>
-    <author><name>The Guardian AI</name></author>
+    <title>A draft for China's new AI law says &quot;critical AI&quot;, or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)</title>
+    <link href="https://www.techmeme.com/270101/p6"/>
+    <id>https://www.techmeme.com/270101/p6</id>
+    <updated>2027-01-01T11:00:59.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces </summary>
+    <summary>Huizhong Wu / Associated Press : A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government — China released a draft proposal Friday for a new comprehensive law addressing the use of artificial intelligence …</summary>
   </entry>
   <entry>
-    <title>US school group that educates children using AI prepares to open London branch</title>
-    <link href="https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london"/>
-    <id>https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london</id>
-    <updated>2027-01-01T12:00:19.000Z</updated>
-    <author><name>The Guardian AI</name></author>
+    <title>Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)</title>
+    <link href="https://www.techmeme.com/270101/p5"/>
+    <id>https://www.techmeme.com/270101/p5</id>
+    <updated>2027-01-01T10:25:11.000Z</updated>
+    <author><name>Techmeme</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which r</summary>
+    <summary>Kieran Smith / Financial Times : Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 — Tinder, Bumble and Feeld are bringing singles together at gigs and socials rather than arranging one-on-one meets</summary>
   </entry>
   <entry>
-    <title>Cloud vs Local: a conversation</title>
-    <link href="https://sh.itjust.works/post/72455280"/>
-    <id>https://sh.itjust.works/post/72455280</id>
-    <updated>2027-01-01T08:09:50.000Z</updated>
+    <title>Mistral 5 Nano on six RTX 2080 Ti - five cards averaged 13% utilization each and drew 67% of the power</title>
+    <link href="https://sh.itjust.works/post/72466615"/>
+    <id>https://sh.itjust.works/post/72466615</id>
+    <updated>2027-01-01T12:41:29.000Z</updated>
     <author><name>Lemmy c/localllama</name></author>
     <category term="LOCAL MODELS"/>
-    <summary>submitted by Spite_By_Design_LLC to localllama 28 points | 5 comments Local: “Turns out my car manufacturer tracks everywhere I drive. Glad I switched to my bicycle.” Cloud: “Oh yeah? That’s cool, I guess.” Local: “Yeah. Frankly, for getting around my neighbourhood, a bicycle is plenty good. I might need to borrow a ma</summary>
-  </entry>
-  <entry>
-    <title>llama.cpp v1.3.0 adds support for many more models, expands MoE caching, and much more!</title>
-    <link href="https://sh.itjust.works/post/72426993"/>
-    <id>https://sh.itjust.works/post/72426993</id>
-    <updated>2026-12-31T18:02:02.000Z</updated>
-    <author><name>Lemmy c/localllama</name></author>
-    <category term="LOCAL MODELS"/>
-    <summary>submitted by BeefAndPoultry to localllama 37 points | 3 comments https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0 llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed</summary>
+    <summary>submitted by mddb to localllama 1 points | 0 comments GPU 0 averaged 91% utilization and drew 176 W. The five other cards drew 355 W between them. That’s two thirds of the GPU power going to the cards that looked almost idle. The cards were modified to 22 GB each. NInfer spread the experts across all six. I averaged nv</summary>
   </entry>
   <entry>
     <title>Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</title>
@@ -214,22 +214,13 @@
     <summary>arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compare</summary>
   </entry>
   <entry>
-    <title>China calls on AI developers to ‘control extreme risks’</title>
-    <link href="https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1</id>
-    <updated>2027-01-01T09:18:00.000Z</updated>
+    <title>AI giants must rapidly report safety breaches under US states’ new laws</title>
+    <link href="https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1</id>
+    <updated>2027-01-01T11:17:08.000Z</updated>
     <author><name>FT Artificial Intelligence</name></author>
     <category term="AI FINANCE"/>
-    <summary>Beijing publishes draft of its first comprehensive law governing the technology</summary>
-  </entry>
-  <entry>
-    <title>India Deploys Rescue Helicopters in Kashmir Avalanche</title>
-    <link href="https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video"/>
-    <id>https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video</id>
-    <updated>2027-01-01T11:32:47.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI FINANCE"/>
-    <summary>The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)</summary>
+    <summary>Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry</summary>
   </entry>
   <entry>
     <title>Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs</title>
@@ -259,15 +250,6 @@
     <summary>arXiv:2612.49345v1 Announce Type: new Abstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\pi_\theta$ can drive its own improvement by judging the quality of its</summary>
   </entry>
   <entry>
-    <title>$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan is added</title>
-    <link href="https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"/>
-    <id>https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added</id>
-    <updated>2027-01-01T12:00:00.000Z</updated>
-    <author><name>Tom's Hardware</name></author>
-    <category term="HARDWARE"/>
-    <summary>The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.</summary>
-  </entry>
-  <entry>
     <title>unkernel</title>
     <link href="https://simonwillison.net/2026/Dec/31/unkernel"/>
     <id>https://simonwillison.net/2026/Dec/31/unkernel</id>
@@ -275,5 +257,23 @@
     <author><name>Simon Willison</name></author>
     <category term="OPEN SOURCE"/>
     <summary>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire</summary>
+  </entry>
+  <entry>
+    <title>DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics</title>
+    <link href="https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics"/>
+    <id>https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics</id>
+    <updated>2026-12-31T19:52:00.000Z</updated>
+    <author><name>InfoQ AI/ML</name></author>
+    <category term="OPEN SOURCE"/>
+    <summary>DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio</summary>
+  </entry>
+  <entry>
+    <title>The promise of AI in 2027</title>
+    <link href="https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1</id>
+    <updated>2027-01-01T11:00:09.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
+    <category term="SAFETY &amp; POLICY"/>
+    <summary>Frontier models are transforming science, if we can manage the risks</summary>
   </entry>
 </feed>
